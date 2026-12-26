@@ -15,6 +15,7 @@ import { noteSale } from './_lib/centrale-sales.js';
 import { markMailed } from './_lib/drip.js';
 import { clubJoined, clubLeft, clubCharged, noteBuyer, noteReceipt } from './_lib/club.js';
 import { agentStripe } from './_lib/agents.js';
+import { clientMail } from './_lib/client-files.js';
 
 // Omnya City upsell (6/11/2026): these products move the buyer (client_reference_id = username, dots sent as dashes).
 const CITY = { 'Omnya City · The penthouse': 'penthouse', 'Omnya City · The best villa in Omnyawood': 'villa', 'Omnya City · A house by the fountain': 'fountain',
@@ -105,8 +106,23 @@ export async function POST(request) {
   // tells Nico (api/_lib/agents.js). Once per session, never throws, nothing else below changes.
   if (event.type === 'checkout.session.completed' || event.type === 'checkout.session.async_payment_succeeded') await agentStripe(event.data.object);
   const clubPaid = event.type === 'checkout.session.async_payment_succeeded' && event.data.object?.metadata?.club;
-  if (event.type !== 'checkout.session.completed' && !clubPaid) return new Response('ok');
+  const clientPaid = event.type === 'checkout.session.async_payment_succeeded' && event.data.object?.metadata?.client_file;
+  if (event.type !== 'checkout.session.completed' && !clubPaid && !clientPaid) return new Response('ok');
   const session = event.data.object;
+
+  // 26/12 (Nico): a client paid for files made for them (metadata.client_file on the payment link): their own email with
+  // their own links, and nothing of the guides below (no Meta purchase, no club, no offers). If it fails Stripe tries again.
+  if (session.metadata?.client_file) {
+    if (session.payment_status !== 'paid') return new Response('ok');
+    try {
+      await sendMail(clientMail(session, { copyTo: host.email }));
+    } catch (e) {
+      console.error('[stripe-webhook] client file', e.message);
+      return new Response('client file failed', { status: 502 });
+    }
+    try { noteSale(event, session, [session.metadata.client_file]); } catch {}
+    return new Response('ok');
+  }
 
   // 20/11 (Nico): someone joined THE 3D FUTURE (our club checkout, api/club.js): the member in Redis, the Skool list for
   // Nico, the welcome email W1 with the House Builder skill. Nothing of the guide delivery below runs for them.
