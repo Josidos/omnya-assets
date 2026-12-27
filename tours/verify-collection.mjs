@@ -24,7 +24,7 @@ try{
  const ui=JSON.parse(readFileSync(here+'locales.json','utf8'));
  assert(Object.values(ui).every(a=>a.length===3&&a.every(s=>s.trim())));
  const list=await (await read('/projects.json')).json();
- const installed=projects.filter(p=>p.index>=14&&list.some(q=>q.index===p.index)&&(!args.length||args.includes(p.group)));
+ const installed=projects.filter(p=>p.index>=14&&p.index<=19&&list.some(q=>q.index===p.index)&&(!args.length||args.includes(p.group)));
  assert(installed.length,'None of the chosen groups are installed');
  for(const p of installed){
    for(const lang of ['de','fr','it','en']){

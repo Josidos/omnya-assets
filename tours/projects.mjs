@@ -1,3 +1,4 @@
+import { entries as folios } from './folios/routes.mjs';
 import { names, displayKey } from './identity.mjs';
 
 // Keep the publisher's internal routes for scene state. Use the display title in the address bar.
@@ -23,9 +24,10 @@ export const projects = [
   ['yacht','Yacht & 360° cabin','/yacht/','/yacht/views/thumb_bay.webp','yacht/index.html'],
   ['the-helix','Tower · levels & 360°','/the-helix/','/the-helix/media/hero_day_hd.jpg','the-helix/index.html'],
   ['the-canyon-house','House · 3D plan & 360°','/the-canyon-house/','/the-canyon-house/media/hero_day_hd.jpg','the-canyon-house/index.html'],
-  ['snowline-house','Scroll to build','/snowline-house/','/snowline-house/media/06_finished.jpg','snowline-house/index.html']
+  ['snowline-house','Scroll to build','/snowline-house/','/snowline-house/media/06_finished.jpg','snowline-house/index.html'],
+  ...folios.map(p=>['folios',p.subtitle,'/folio-'+p.index+'/','/folio-media'+p.cover,'folios'+p.cover])
 ].map(([group,subtitle,path,image,entry],i)=>{
-  const title=names[displayKey(path)];
+  const title=group==='folios'?folios.find(p=>p.index===i+1).title:names[displayKey(path)];
   return {group,title,subtitle,path,publicPath:publicPath(title),image,entry,index:i+1};
 });
 export const interiors=[visit5,visit7].map((path,i)=>({

@@ -1,0 +1,567 @@
+{
+  "Explore project": [
+    "Projekt öffnen",
+    "Voir le projet",
+    "Apri il progetto"
+  ],
+  "View gallery": [
+    "Galerie öffnen",
+    "Voir la galerie",
+    "Apri la galleria"
+  ],
+  "Gallery": [
+    "Galerie",
+    "Galerie",
+    "Galleria"
+  ],
+  "Project images": [
+    "Projektbilder",
+    "Images du projet",
+    "Immagini del progetto"
+  ],
+  "Architecture film": [
+    "Architekturfilm",
+    "Film d’architecture",
+    "Film di architettura"
+  ],
+  "Play the film": [
+    "Film starten",
+    "Voir le film",
+    "Avvia il film"
+  ],
+  "Restart film": [
+    "Film neu starten",
+    "Revoir le film",
+    "Riavvia il film"
+  ],
+  "Next project": [
+    "Nächstes Projekt",
+    "Projet suivant",
+    "Progetto successivo"
+  ],
+  "Film": [
+    "Film",
+    "Film",
+    "Film"
+  ],
+  "Projects": [
+    "Projekte",
+    "Projets",
+    "Progetti"
+  ],
+  "Open project in a new tab": [
+    "Projekt in neuem Tab öffnen",
+    "Ouvrir le projet dans un nouvel onglet",
+    "Apri il progetto in una nuova scheda"
+  ],
+  "Back to portfolio": [
+    "Zurück zum Portfolio",
+    "Retour au portfolio",
+    "Torna al portfolio"
+  ],
+  "Skip to gallery": [
+    "Zur Galerie",
+    "Aller à la galerie",
+    "Vai alla galleria"
+  ],
+  "German": [
+    "Deutsch",
+    "Allemand",
+    "Tedesco"
+  ],
+  "French": [
+    "Französisch",
+    "Français",
+    "Francese"
+  ],
+  "Italian": [
+    "Italienisch",
+    "Italien",
+    "Italiano"
+  ],
+  "English": [
+    "Englisch",
+    "Anglais",
+    "Inglese"
+  ],
+  "Play clip": [
+    "Clip abspielen",
+    "Lire la séquence",
+    "Riproduci il video"
+  ],
+  "Pause clip": [
+    "Clip anhalten",
+    "Mettre en pause",
+    "Pausa"
+  ],
+  "Film controls": [
+    "Filmsteuerung",
+    "Commandes vidéo",
+    "Controlli video"
+  ],
+  "Next clip": [
+    "Nächster Clip",
+    "Séquence suivante",
+    "Video successivo"
+  ],
+  "Island retreat": [
+    "Inselvilla",
+    "Villa insulaire",
+    "Villa sull’isola"
+  ],
+  "From the white shore, a curved pool leads into a villa of coral stone. Inside, the blue floor and quartzite island catch the light from above.": [
+    "Vom weissen Strand führt ein geschwungenes Becken zur Villa aus Korallenstein. In der Küche fällt Licht von oben auf den blauen Boden und die Insel aus Quarzit.",
+    "Depuis la plage de sable blanc, la courbe du bassin mène à la villa en pierre de corail. Dans la cuisine, la lumière zénithale éclaire le sol bleu et l’îlot en quartzite.",
+    "Dalla spiaggia bianca, la curva della piscina conduce alla villa in pietra corallina. In cucina, la luce dall’alto illumina il pavimento blu e l’isola in quarzite."
+  ],
+  "Lobby & lounge": [
+    "Empfang und Lounge",
+    "Accueil et salon",
+    "Ingresso e salotto"
+  ],
+  "Marina tower": [
+    "Wohnturm am Hafen",
+    "Tour sur le port",
+    "Torre sul porto"
+  ],
+  "Follow the path from the boat to the apartment. By dusk, the curve of the waterfront reappears in the line of the terrace.": [
+    "Vom Boot führt der Weg über die Promenade bis in die Wohnung. In der Dämmerung zeichnet die Terrasse den Bogen des Hafenbeckens nach.",
+    "Du bateau à l’appartement, le parcours longe les quais. Au crépuscule, la terrasse reprend la courbe du port.",
+    "Dalla barca all’appartamento, il percorso segue il lungomare. All’imbrunire la terrazza riprende la curva del porto."
+  ],
+  "Lagoon residences": [
+    "Wohnen an der Lagune",
+    "Résidences sur la lagune",
+    "Residenze sulla laguna"
+  ],
+  "Three stepped towers face the lagoon. The views follow the light from the entrance under the palms to the pool after dark.": [
+    "Drei gestaffelte Türme öffnen sich zur Lagune. Die Bilder führen vom Eingang unter Palmen bis zum Pool, in dem sich nachts die Stadt spiegelt.",
+    "Trois tours en gradins s’ouvrent sur la lagune. Les vues se succèdent de l’entrée sous les palmiers à la piscine où se reflète la ville de nuit.",
+    "Tre torri a gradoni si affacciano sulla laguna. Le immagini conducono dall’ingresso sotto le palme alla piscina in cui di notte si specchia la città."
+  ],
+  "Oceanfront villa": [
+    "Villa am Meer",
+    "Villa en bord de mer",
+    "Villa sul mare"
+  ],
+  "Vineyard retreat": [
+    "Landhaus im Weinberg",
+    "Maison dans les vignes",
+    "Casale tra i vigneti"
+  ],
+  "Woodland house": [
+    "Waldhaus",
+    "Maison en forêt",
+    "Casa nel bosco"
+  ],
+  "House on the shore": [
+    "Haus am Ufer",
+    "Maison sur la rive",
+    "Casa sulla riva"
+  ],
+  "the villa on the beach in the Maldives, the curved pool among the palms": [
+    "Strandvilla mit geschwungenem Pool zwischen Palmen",
+    "Villa sur la plage et piscine incurvée entre les palmiers",
+    "la villa sulla spiaggia alle Maldive, la piscina curva tra le palme"
+  ],
+  "the villa from above, the pool and the white beach on the lagoon": [
+    "Blick von oben auf Villa, Pool und weissen Sandstrand",
+    "Vue aérienne de la villa, de la piscine et de la plage de sable blanc",
+    "la villa dall’alto, la piscina e la spiaggia bianca sulla laguna"
+  ],
+  "the pool seen from the terrace, palms and the sea": [
+    "Blick von der Terrasse über den Pool zum Meer",
+    "Vue depuis la terrasse sur la piscine et la mer",
+    "la piscina vista dalla terrazza, le palme e il mare"
+  ],
+  "a coral stone column and the plunge pool on the terrace": [
+    "Säule aus Korallenstein neben dem Tauchbecken",
+    "Colonne en pierre de corail au bord du bassin",
+    "una colonna in pietra corallina e la vasca sulla terrazza"
+  ],
+  "the curved edge of the pool in the sun": [
+    "Geschwungener Beckenrand im Sonnenlicht",
+    "Courbe du bassin au soleil",
+    "il bordo curvo della piscina al sole"
+  ],
+  "the entrance with a floating staircase under a skylight": [
+    "Frei schwebende Treppe unter dem Oberlicht am Eingang",
+    "Escalier suspendu sous la verrière de l’entrée",
+    "l’ingresso con la scala sospesa sotto un lucernario"
+  ],
+  "the kitchen with a quartzite island and a blue tiled floor": [
+    "Küche mit Quarzitinsel und blauen Bodenfliesen",
+    "Cuisine avec îlot en quartzite et carrelage bleu",
+    "la cucina con l’isola in quarzite e il pavimento di piastrelle blu"
+  ],
+  "the quartzite worktop and the brass tap": [
+    "Messingarmatur über der Arbeitsplatte aus Quarzit",
+    "Robinet en laiton au-dessus du plan de travail en quartzite",
+    "il piano in quarzite e il rubinetto in ottone"
+  ],
+  "the dining table by the glass, the palms beyond": [
+    "Esstisch an der Fensterfront mit Blick auf die Palmen",
+    "Table devant la baie vitrée donnant sur les palmiers",
+    "il tavolo da pranzo vicino alle vetrate, le palme oltre"
+  ],
+  "the bedroom opening onto the terrace and the sea": [
+    "Schlafzimmer mit Zugang zur Terrasse und Meerblick",
+    "Chambre ouverte sur la terrasse et la mer",
+    "la camera aperta sulla terrazza e sul mare"
+  ],
+  "the walk-in wardrobe under a skylight": [
+    "Ankleide unter dem Oberlicht",
+    "Dressing sous le puits de lumière",
+    "la cabina armadio sotto un lucernario"
+  ],
+  "the coral stone bathroom with two basins": [
+    "Bad aus Korallenstein mit zwei Waschbecken",
+    "Salle de bains en pierre de corail avec deux vasques",
+    "il bagno in pietra corallina con due lavabi"
+  ],
+  "the stone bathtub by the window": [
+    "Badewanne aus Stein am Fenster",
+    "Baignoire en pierre près de la fenêtre",
+    "la vasca in pietra accanto alla finestra"
+  ],
+  "lobby with a marble reception desk and a view of the city": [
+    "Empfangstheke aus Marmor vor der Stadtkulisse",
+    "Comptoir en marbre avec vue sur la ville",
+    "lobby con reception in marmo e vista sulla città"
+  ],
+  "lounge with library shelves and a round rug overlooking the skyline": [
+    "Lounge mit Bücherwand und rundem Teppich am Fenster",
+    "Salon avec bibliothèque et tapis rond face à la ville",
+    "lounge con libreria e tappeto rotondo affacciata sullo skyline"
+  ],
+  "coffee bar with a green marble counter": [
+    "Kaffeebar mit einer Theke aus grünem Marmor",
+    "Bar à café avec comptoir en marbre vert",
+    "caffetteria con bancone in marmo verde"
+  ],
+  "informal meeting area with a video call on a large screen": [
+    "Offener Besprechungsbereich mit Videokonferenz auf dem Grossbildschirm",
+    "Coin de réunion ouvert avec visioconférence sur grand écran",
+    "area riunioni informale con una videochiamata su grande schermo"
+  ],
+  "workspace with glass offices and armchairs in the sun": [
+    "Sessel im Sonnenlicht vor verglasten Büros",
+    "Fauteuils au soleil devant des bureaux vitrés",
+    "spazio di lavoro con uffici vetrati e poltrone al sole"
+  ],
+  "curved terraces of the tower above the marina at sunset, Dubai Marina skyline behind": [
+    "Geschwungene Terrassen über dem Jachthafen bei Sonnenuntergang",
+    "Terrasses incurvées au-dessus du port de plaisance au coucher du soleil",
+    "terrazze curve della torre sopra la marina al tramonto, con lo skyline di Dubai Marina dietro"
+  ],
+  "a man setting two glasses on the terrace table, skyline in the haze": [
+    "Ein Mann stellt zwei Gläser auf den Terrassentisch",
+    "Un homme pose deux verres sur la table de la terrasse",
+    "un uomo prepara due calici sul tavolo della terrazza, skyline nella foschia"
+  ],
+  "a glass of champagne set down on the stone table": [
+    "Champagnerglas auf der Steinplatte",
+    "Flûte de champagne sur la table en pierre",
+    "un calice di champagne appoggiato sul tavolo in pietra"
+  ],
+  "the sun low over the skyline, seen past the glass balustrade": [
+    "Tief stehende Sonne hinter der Glasbrüstung",
+    "Soleil rasant derrière le garde-corps vitré",
+    "il sole basso sullo skyline, visto oltre il parapetto in vetro"
+  ],
+  "the marina from above, a boat heading out between the yachts": [
+    "Blick von oben auf ein Boot zwischen den Jachten",
+    "Vue aérienne d’un bateau entre les yachts",
+    "la marina dall'alto, una barca che esce tra gli yacht"
+  ],
+  "a woman sitting on the bow, the tower behind her": [
+    "Eine Frau sitzt am Bug, dahinter der Wohnturm",
+    "Une femme assise à la proue, la tour en arrière-plan",
+    "una donna seduta a prua, con la torre alle spalle"
+  ],
+  "close-up of her hair in a low bun, the tower out of focus": [
+    "Tief gebundener Haarknoten vor dem unscharfen Turm",
+    "Chignon bas devant la tour floue",
+    "primo piano dello chignon, con la torre sfocata dietro"
+  ],
+  "her heels left on the white cushions of the boat": [
+    "Absatzschuhe auf den weissen Bootspolstern",
+    "Chaussures à talons sur les coussins blancs du bateau",
+    "i tacchi lasciati sui cuscini bianchi della barca"
+  ],
+  "stepping off the boat onto the wooden pier, shoes in hand": [
+    "Mit den Schuhen in der Hand vom Boot auf den Holzsteg",
+    "Descente du bateau sur le ponton, chaussures à la main",
+    "scende dalla barca sul pontile di legno, con le scarpe in mano"
+  ],
+  "a bare foot on the teak deck, the mooring rope beside it": [
+    "Barfuss auf dem Teakdeck neben einer Festmacherleine",
+    "Pied nu sur le pont en teck près d’une amarre",
+    "un piede nudo sul ponte in teak, accanto alla cima d'ormeggio"
+  ],
+  "walking barefoot along the waterfront promenade": [
+    "Barfuss am Wasser entlang",
+    "Marche pieds nus au bord de l’eau",
+    "cammina scalza lungo la passeggiata sull'acqua"
+  ],
+  "her heels in hand along the travertine promenade": [
+    "Schuhe in der Hand auf der Promenade aus Travertin",
+    "Chaussures à la main sur la promenade en travertin",
+    "i tacchi in mano lungo la passeggiata in travertino"
+  ],
+  "the living room with full-height glazing over the marina": [
+    "Raumhohe Fenster im Wohnzimmer über dem Hafen",
+    "Baies toute hauteur du séjour donnant sur le port",
+    "il soggiorno con le vetrate a tutta altezza sulla marina"
+  ],
+  "her fingers on the glass, a bouclé chair in the foreground": [
+    "Finger an der Scheibe, davor ein Sessel aus Bouclé",
+    "Doigts sur la vitre et fauteuil en bouclé au premier plan",
+    "le dita sul vetro, con una poltrona in bouclé in primo piano"
+  ],
+  "her heels left on the teal rug of the living room": [
+    "Schuhe auf dem petrolfarbenen Teppich im Wohnzimmer",
+    "Chaussures sur le tapis bleu canard du salon",
+    "i tacchi lasciati sul tappeto verde petrolio del soggiorno"
+  ],
+  "a sheer curtain moving in front of the open glass wall": [
+    "Leichter Vorhang vor der offenen Glasfront",
+    "Voilage devant la baie vitrée ouverte",
+    "una tenda leggera che si muove davanti alla vetrata aperta"
+  ],
+  "the curtain backlit by the sun, her silhouette behind it": [
+    "Silhouette hinter dem Vorhang im Gegenlicht",
+    "Silhouette derrière le rideau à contre-jour",
+    "la tenda in controluce, con la sua sagoma dietro"
+  ],
+  "the bedroom facing the skyline": [
+    "Schlafzimmer mit Blick auf die Hochhäuser",
+    "Chambre avec vue sur les tours",
+    "la camera da letto affacciata sullo skyline"
+  ],
+  "the bed and the bedside lamp, the skyline through the window": [
+    "Bett und Nachttischleuchte vor der Stadtkulisse",
+    "Lit et lampe de chevet avec la ville en arrière-plan",
+    "il letto e la lampada sul comodino, con lo skyline dalla finestra"
+  ],
+  "a toast on the terrace at dusk": [
+    "Anstossen auf der Terrasse in der Dämmerung",
+    "Toast sur la terrasse à la tombée du jour",
+    "un brindisi in terrazza al crepuscolo"
+  ],
+  "close-up of the toast, her hand on his arm": [
+    "Nahaufnahme der Gläser und einer Hand am Arm",
+    "Gros plan sur les verres et une main posée sur un bras",
+    "primo piano del brindisi, la sua mano sul braccio di lui"
+  ],
+  "two glasses meeting in front of the skyline": [
+    "Zwei Gläser treffen sich vor der Skyline",
+    "Deux verres se rejoignent devant les tours",
+    "due calici che si toccano davanti allo skyline"
+  ],
+  "the curved terrace edge at blue hour, the marina below": [
+    "Terrassenbogen über dem Hafen in der blauen Stunde",
+    "Courbe de la terrasse au-dessus du port à l’heure bleue",
+    "il bordo curvo della terrazza all'ora blu, con la marina sotto"
+  ],
+  "three stepped towers on the lagoon at sunset, the beach and dune grass in front": [
+    "Drei gestaffelte Türme an der Lagune hinter Strand und Dünengras",
+    "Trois tours en gradins sur la lagune derrière la plage et les herbes des dunes",
+    "tre torri a gradoni sulla laguna al tramonto, con la spiaggia e l’erba delle dune davanti"
+  ],
+  "the podium entrance from the street, with palms on the terraces above": [
+    "Eingang an der Strasse unter palmenbestandenen Terrassen",
+    "Entrée côté rue sous les terrasses plantées de palmiers",
+    "l’ingresso del podio dalla strada, con le palme sulle terrazze sopra"
+  ],
+  "the pool terrace at night, the skyline lit across the water": [
+    "Poolterrasse vor der beleuchteten Stadt am anderen Ufer",
+    "Piscine de nuit face à la ville illuminée sur l’autre rive",
+    "la terrazza con piscina di notte, lo skyline acceso oltre l’acqua"
+  ],
+  "a living room under an oak coffered ceiling, glass walls onto the sea": [
+    "Wohnzimmer mit Kassettendecke aus Eichenholz und Meerblick",
+    "Séjour avec plafond à caissons en chêne et vue sur la mer",
+    "un soggiorno sotto un soffitto a cassettoni in rovere, vetrate sul mare"
+  ],
+  "the rooftop lounge at sunset, with a fire pit and palms": [
+    "Dachterrasse mit Feuerstelle und Palmen bei Sonnenuntergang",
+    "Salon en toiture avec brasero et palmiers au soleil couchant",
+    "il lounge sul tetto al tramonto, con il braciere e le palme"
+  ],
+  "open-plan living room facing the ocean at sunset": [
+    "Offener Wohnbereich mit Meerblick im Abendlicht",
+    "Séjour ouvert sur l’océan au coucher du soleil",
+    "soggiorno open space affacciato sull'oceano al tramonto"
+  ],
+  "aerial view of the villa with pool, terraces and mountains behind": [
+    "Villa und Pool von oben, Berge im Hintergrund",
+    "Vue aérienne de la villa et de la piscine au pied des montagnes",
+    "vista dall'alto della villa con piscina, terrazze e montagne alle spalle"
+  ],
+  "living room with stone walls, a woman arriving with her bag": [
+    "Eine Frau betritt das Wohnzimmer mit Natursteinwänden",
+    "Une femme entre dans le salon aux murs de pierre",
+    "soggiorno con pareti in pietra, una donna appena arrivata con la borsa"
+  ],
+  "bedroom with stone walls and a view of the sea": [
+    "Schlafzimmer mit Steinwänden und Meerblick",
+    "Chambre aux murs de pierre avec vue sur la mer",
+    "camera da letto con pareti in pietra e vista sul mare"
+  ],
+  "freestanding bathtub with a brass tap against a stone wall": [
+    "Freistehende Wanne und Messingarmatur an einer Steinwand",
+    "Baignoire îlot et robinet en laiton devant un mur de pierre",
+    "vasca freestanding con rubinetto in ottone davanti a una parete in pietra"
+  ],
+  "two friends laughing on the terrace by the pool": [
+    "Zwei Freundinnen lachen auf der Poolterrasse",
+    "Deux amies rient sur la terrasse près de la piscine",
+    "due amiche ridono sulla terrazza accanto alla piscina"
+  ],
+  "guests in the infinity pool at golden hour": [
+    "Gäste im Überlaufpool in der Abendsonne",
+    "Baignade dans la piscine à débordement au soleil couchant",
+    "ospiti nella piscina a sfioro nella luce del tramonto"
+  ],
+  "front of the villa with stone walls and the driveway": [
+    "Natursteinfassade an der Zufahrt",
+    "Façade en pierre naturelle côté accès",
+    "facciata della villa con muri in pietra e vialetto d'ingresso"
+  ],
+  "pool terrace with loungers above the Prosecco hills": [
+    "Poolterrasse mit Liegestühlen über den Weinbergen",
+    "Terrasse de la piscine et chaises longues au-dessus des vignes",
+    "terrazza con piscina e lettini sopra le colline del Prosecco"
+  ],
+  "living room with arched windows looking onto the vineyards": [
+    "Rundbogenfenster im Wohnzimmer mit Blick auf die Reben",
+    "Fenêtres cintrées du séjour donnant sur les vignes",
+    "soggiorno con finestre ad arco aperte sui vigneti"
+  ],
+  "couple walking out of the stone farmhouse with a bottle of wine": [
+    "Ein Paar verlässt das Steinhaus mit einer Flasche Wein",
+    "Un couple quitte la maison en pierre avec une bouteille de vin",
+    "coppia esce dal casale in pietra con una bottiglia di vino"
+  ],
+  "prosecco poured into two glasses above the vineyards at sunset": [
+    "Zwei Gläser werden über den Reben im Abendlicht gefüllt",
+    "Deux verres se remplissent au-dessus des vignes au soleil couchant",
+    "prosecco versato in due calici sopra i vigneti al tramonto"
+  ],
+  "aerial view of the hills, vineyards and morning mist": [
+    "Weinberge im Morgennebel aus der Luft",
+    "Vue aérienne des vignes dans la brume matinale",
+    "vista aerea delle colline con vigneti e nebbia del mattino"
+  ],
+  "a curly dog resting on the brick terrace": [
+    "Ein Hund ruht auf der Backsteinterrasse",
+    "Un chien se repose sur la terrasse en briques",
+    "un cane dal pelo riccio riposa sulla terrazza in cotto"
+  ],
+  "woman smiling from a car window among the vineyards": [
+    "Eine Frau lächelt aus dem Autofenster in den Weinbergen",
+    "Une femme sourit à la fenêtre d’une voiture dans les vignes",
+    "donna sorride dal finestrino dell'auto tra i vigneti"
+  ],
+  "open window with a white curtain, vineyards and a bell tower outside": [
+    "Offenes Fenster mit weissem Vorhang, Reben und Kirchturm",
+    "Fenêtre ouverte et rideau blanc face aux vignes et au clocher",
+    "finestra aperta con tenda bianca, fuori vigneti e un campanile"
+  ],
+  "aerial view of the house among the redwoods": [
+    "Haus zwischen hohen Mammutbäumen aus der Luft",
+    "Vue aérienne de la maison parmi les séquoias",
+    "vista dall'alto della casa tra le sequoie"
+  ],
+  "double-height living room with a stone fireplace and a glass staircase": [
+    "Zweigeschossiger Wohnraum mit Steinkamin und Glastreppe",
+    "Séjour en double hauteur avec cheminée en pierre et escalier vitré",
+    "soggiorno a doppia altezza con camino in pietra e scala in vetro"
+  ],
+  "lap pool along the glazed wing, surrounded by forest": [
+    "Schwimmbecken am verglasten Gebäudeflügel im Wald",
+    "Bassin de nage le long de l’aile vitrée en forêt",
+    "piscina lunga accanto all'ala vetrata, circondata dal bosco"
+  ],
+  "bedroom with full-height glazing onto the forest": [
+    "Schlafzimmer mit raumhohen Fenstern zum Wald",
+    "Chambre avec baies toute hauteur ouvertes sur la forêt",
+    "camera da letto con vetrate a tutta altezza sul bosco"
+  ],
+  "walk-in wardrobe with lit display cabinets and a central island": [
+    "Ankleide mit beleuchteten Vitrinen und Mittelinsel",
+    "Dressing avec vitrines éclairées et îlot central",
+    "cabina armadio con vetrine illuminate e isola centrale"
+  ],
+  "bar with a green stone counter and a patterned rug": [
+    "Bar mit grüner Steintheke und gemustertem Teppich",
+    "Bar avec comptoir en pierre verte et tapis à motifs",
+    "bar con bancone in pietra verde e tappeto decorato"
+  ],
+  "dining nook with a round table facing the redwoods": [
+    "Runder Esstisch am Fenster mit Blick auf die Mammutbäume",
+    "Table ronde devant la fenêtre face aux séquoias",
+    "angolo pranzo con tavolo rotondo affacciato sulle sequoie"
+  ],
+  "the house reflected in a pond among the trees": [
+    "Haus und Bäume spiegeln sich im Teich",
+    "Reflet de la maison et des arbres dans l’étang",
+    "la casa riflessa in uno specchio d'acqua tra gli alberi"
+  ],
+  "aerial view of the concrete house on the wooded shore, with its jetty": [
+    "Betonhaus und Steg am bewaldeten Ufer aus der Luft",
+    "Maison en béton et ponton sur la rive boisée vus du ciel",
+    "vista aerea della casa in cemento sulla riva boscosa, con il suo pontile"
+  ],
+  "aerial view of the coastal road, the house and the jetty": [
+    "Küstenstrasse, Haus und Steg aus der Vogelperspektive",
+    "Vue aérienne de la route côtière, de la maison et du ponton",
+    "vista aerea della strada costiera, della casa e del pontile"
+  ],
+  "road through the pines leading to the house": [
+    "Zufahrt durch den Kiefernwald",
+    "Route d’accès à travers les pins",
+    "strada tra i pini che porta alla casa"
+  ],
+  "driveway along the water to the concrete house": [
+    "Einfahrt zum Betonhaus am Wasser",
+    "Allée longeant l’eau jusqu’à la maison en béton",
+    "viale lungo l'acqua fino alla casa in cemento"
+  ],
+  "a woman opening the tall dark wooden front door": [
+    "Eine Frau öffnet die hohe Eingangstür aus dunklem Holz",
+    "Une femme ouvre la haute porte en bois sombre",
+    "una donna apre l'alto portone in legno scuro"
+  ],
+  "bedroom with wooden slats, marble and soft lighting": [
+    "Schlafzimmer mit Holzlamellen, Marmor und indirektem Licht",
+    "Chambre avec lames de bois, marbre et lumière indirecte",
+    "camera da letto con listelli in legno, marmo e luce soffusa"
+  ],
+  "close-up of the bed with linen and a wooden bedside table": [
+    "Leinenbettwäsche und Nachttisch aus Holz im Detail",
+    "Détail du linge en lin et de la table de chevet en bois",
+    "dettaglio del letto con lenzuola di lino e comodino in legno"
+  ],
+  "Full screen": [
+    "Vollbild",
+    "Plein écran",
+    "Schermo intero"
+  ],
+  "Exit full screen": [
+    "Vollbild beenden",
+    "Quitter le plein écran",
+    "Esci da schermo intero"
+  ],
+  "Playback position": [
+    "Abspielposition",
+    "Position de lecture",
+    "Posizione di riproduzione"
+  ],
+  "Silent film · Localised subtitles": [
+    "Film ohne Ton · Deutsche Untertitel",
+    "Film sans son · Sous-titres français",
+    "Film senza audio · Sottotitoli italiani"
+  ]
+}

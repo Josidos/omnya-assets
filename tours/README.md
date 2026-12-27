@@ -1,6 +1,14 @@
 # Swisseroo
 
-**Joss Schürmann** · 19 Portfolioeinträge · 18 lokal bereitgestellte Ansichten und eine externe 3D-Anprobe
+**Joss Schürmann** · 27 Portfolioeinträge · 26 lokal bereitgestellte Ansichten und eine externe 3D-Anprobe
+
+## Erweiterung 20–27
+
+Acht Architekturprojekte aus der vorhandenen Astro-Website mit 77 Bildmotiven und sieben Filmen. Die Projektseiten sind in Deutsch, Französisch, Italienisch und Englisch verfügbar. Deutsch öffnet sich zuerst. Die lokalen Filme verwenden die unveränderten H.264-Bildspuren ohne Ton. Die vier Präsentationen mit alten Titeln erhalten im lokalen Player eigene Titelkarten. Casa Vineluce enthält zusätzlich 19 zeitlich abgestimmte Untertitel. Der Bestand von Villa Lärchenrain bleibt unverändert.
+
+- **Nur diese acht Projekte aus GitHub** im Ordner `tours` zunächst `node install.mjs folios`, dann `node verify-folios.mjs` und anschliessend `node preview.mjs --offline --open` ausführen.
+- **Offline-Paket** enthält den lokalen Starter und die 186 Ressourcen unter `source/folios`. Das Paket separat entpacken. Die Schaltflächen für den Windows- und Mac-Start prüfen vorhandene Dateien. Bei unvollständiger Installation versucht der Installer, die fehlenden Dateien nachzuladen.
+- **Bearbeitung** unter [folios](folios/README.md). Titel, Karten, Sprachtexte und Untertitel sind separat konfigurierbar. Die deutschen Einzelübergaben stehen in [handovers](handovers). Die Projektlinks in der Tabelle öffnen die jeweilige Anleitung.
 
 ## Erweiterung 14–19
 
@@ -17,7 +25,7 @@
 3. Unter Windows `Start-Windows.cmd` doppelklicken. Auf dem Mac `Start-Mac.command` öffnen oder im Terminal `node preview.mjs --install --open` ausführen.
 4. Das Terminal offen lassen. Wenn der Browser nicht automatisch startet, die angezeigte Adresse mit `127.0.0.1` öffnen. Mit Ctrl+C beenden.
 
-Der Installer prüft vorhandene Dateien und lädt fehlende Grunddaten. Das Startpaket holt beim ersten Start rund 2,23 GB von den jeweiligen Originalservern. Die einzelnen Projektpakete enthalten die Grunddaten bereits. Alle können separat laufen. Wer mehrere kombiniert, führt ihre Ordner `Swisseroo` zusammen. Die Steuerdateien sind in jedem Paket identisch. Eine direkt geöffnete HTML-Datei kann die lokale Vorschau nicht ersetzen.
+Der Installer prüft vorhandene Dateien und lädt fehlende Grunddaten. Die vollständige Fassung für alle 27 Projekte holt beim ersten Start rund 2,33 GB von den jeweiligen Originalservern. Die einzelnen Projektpakete enthalten die Grunddaten bereits. Alle können separat laufen. Wer mehrere kombiniert, führt ihre Ordner `Swisseroo` zusammen. Beim Zusammenführen nur die Medienordner unter `source` übernehmen und immer die neuesten Steuerdateien beibehalten. Eine direkt geöffnete HTML-Datei kann die lokale Vorschau nicht ersetzen.
 
 ## Projekte und Pakete
 
@@ -42,14 +50,22 @@ Der Installer prüft vorhandene Dateien und lädt fehlende Grunddaten. Das Start
 | 17 | [Tour Belrive](handovers/17-tour-belrive.md) | Etagenwahl und Wohnungsrundgang | Swisseroo-14-19.zip |
 | 18 | [Villa Rochebrune](handovers/18-villa-rochebrune.md) | Gebäudeplan und separater 360°-Rundgang | Swisseroo-14-19.zip |
 | 19 | [Chalet Arvenlicht](handovers/19-chalet-arvenlicht.md) | Bauablauf und Raumfolge beim Scrollen | Swisseroo-14-19.zip |
+| 20 | [Villa Nériva](handovers/20-villa-neriva.md) | Inselvilla, 13 Motive | Swisseroo-20-27.zip |
+| 21 | [Passage Auriol](handovers/21-passage-auriol.md) | Empfang und Lounge, 5 Motive, 1 Film | Swisseroo-20-27.zip |
+| 22 | [Tour Miralac](handovers/22-tour-miralac.md) | Wohnturm am Hafen, 23 Motive, 1 Film | Swisseroo-20-27.zip |
+| 23 | [Rives de Solane](handovers/23-rives-de-solane.md) | Wohnen an der Lagune, 5 Motive | Swisseroo-20-27.zip |
+| 24 | [Villa Serralba](handovers/24-villa-serralba.md) | Villa am Meer, 8 Motive, 3 Filme | Swisseroo-20-27.zip |
+| 25 | [Casa Vineluce](handovers/25-casa-vineluce.md) | Landhaus im Weinberg, 8 Motive, 1 Film | Swisseroo-20-27.zip |
+| 26 | [Haus Tannenruh](handovers/26-haus-tannenruh.md) | Waldhaus, 8 Motive | Swisseroo-20-27.zip |
+| 27 | [Haus Steinbucht](handovers/27-haus-steinbucht.md) | Haus am Ufer, 7 Motive, 1 Film | Swisseroo-20-27.zip |
 
 Die Kennungen der Sitzplätze sind interne Schlüssel. Nach dem Einlass bis zur Gesamtansicht scrollen, einen Bereich wählen und die goldenen Plätze anklicken. Chrome oder Edge mit WebGL und WebCodecs verwenden. Die 4K-Sequenz von Lumera kann ohne Hardwarebeschleunigung länger dauern.
 
 ## Was sich anpassen lässt
 
-Die Projektliste im Modul [identity.mjs](identity.mjs) steuert die Namen und die automatisch gebildeten Adressen wie `/tour/maison-aureve`. [branding.mjs](branding.mjs) passt Seitentitel, sichtbare Texte, Kontaktfelder, Logos und Tickets beim Ausliefern an. Der originale Player arbeitet weiterhin mit den bisherigen Asset-Pfaden. Die lokale Vorschau trennt die Präsentation von der technischen Herkunft. Die Namen sind fiktiv und die Projekte wurden geografisch nicht verlegt. Ortsdaten, Währungen und reale Architektur in den Medien bleiben erhalten.
+Für die Projekte 20–27 ist [entries.json](folios/entries.json) massgebend. Die bisherige Projektliste im Modul [identity.mjs](identity.mjs) steuert die Namen und die automatisch gebildeten Adressen wie `/tour/maison-aureve`. [branding.mjs](branding.mjs) passt Seitentitel, sichtbare Texte, Kontaktfelder, Logos und Tickets beim Ausliefern an. Der originale Player arbeitet weiterhin mit den bisherigen Asset-Pfaden. Die lokale Vorschau trennt die Präsentation von der technischen Herkunft. Die Namen sind fiktiv und die Projekte wurden geografisch nicht verlegt. Ortsdaten, Währungen und reale Architektur in den Medien bleiben erhalten.
 
-In Bilder, 360°-Panoramen und Filmframes gerenderte Beschriftungen sind Teil des Bildes. Für die Arenaeingänge legt [signs.mjs](signs.mjs) neue Anzeigen perspektivisch über die grossen Tafeln. Insbesondere auf LED-Banden, bei bewegter Kamera und in Panoramen können ursprüngliche Schriftzüge sichtbar bleiben. Dateien unter `source` sowie Quellen- und Lizenzhinweise sind unverändert. Die Mehrsprachigkeit betrifft ausschliesslich 14–19. Die sieben früheren Projekte sind ausgenommen.
+In Bilder, 360°-Panoramen und Filmframes gerenderte Beschriftungen sind Teil des Bildes. Für die Arenaeingänge legt [signs.mjs](signs.mjs) neue Anzeigen perspektivisch über die grossen Tafeln. Insbesondere auf LED-Banden, bei bewegter Kamera und in Panoramen können ursprüngliche Schriftzüge sichtbar bleiben. Die bisherigen Dateien unter `source` sowie Quellen- und Lizenzhinweise bleiben unverändert. Bei 20–27 enthalten die MP4-Dateien nur die Bildspur. Die Mehrsprachigkeit betrifft 14–27. Die sieben früheren Projekte sind ausgenommen.
 
 ## Lokale Funktionen
 
@@ -77,7 +93,11 @@ node install.mjs fisher watsi omnya
 node install.mjs caldera ashdown halden
 node install.mjs apartment ink yacht the-helix the-canyon-house snowline-house
 
-# Nur die sechs neuen Gruppen gegen ihre Prüfsummen und lokalen URLs prüfen
+# Die acht neuen Projektseiten prüfen
+node install.mjs folios
+node verify-folios.mjs
+
+# Die Ausgabe 14–19 prüfen
 node install.mjs --verify apartment ink yacht the-helix the-canyon-house snowline-house
 node verify-collection.mjs
 
@@ -109,7 +129,7 @@ Die lokale Adresse funktioniert auf demselben Gerät. Die HTTP-Anfragen, Videobe
 
 ## Technische Dokumentation
 
-Die sechs eigenständigen Übergaben liegen in [handovers](handovers). Jede nennt Dateibestand, Einstieg, Architektur, Änderungsstellen, Sprachen, Abnahmetests, Wiederherstellung und Referenzen. Die folgende Erstanalyse bezieht sich auf Einträge 01–13.
+Die vierzehn eigenständigen Übergaben für 14–27 liegen in [handovers](handovers). Jede nennt Dateibestand, Einstieg, Architektur, Änderungsstellen, Sprachen, Abnahmetests, Wiederherstellung und Referenzen. Die folgende Erstanalyse bezieht sich auf Einträge 01–13.
 
 [Untersuchung](TECHNICAL-RESEARCH.md) · [Quellen zum Kopieren](SOURCES.txt) · [Videodaten](video-analysis.csv) · [Bildmasse](image-analysis.csv) · [Vergleich der Rückflüge](reversal.csv)
 

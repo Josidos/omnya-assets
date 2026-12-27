@@ -1,3 +1,4 @@
+import { pictureTrack } from './folios/visual.mjs';
 // Fetch only the published resources listed in the manifests. No API keys or npm modules.
 import { readFile, lstat, mkdir, writeFile, unlink, link } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
@@ -6,8 +7,8 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 const here=fileURLToPath(new URL('./',import.meta.url));
 const root=join(here,'source');
-const groups=['residences','fisher','watsi','omnya','caldera','ashdown','halden','apartment','ink','yacht','the-helix','the-canyon-house','snowline-house'];
-const allowed=new Set(['the-residence1.vercel.app','theresidence2.vercel.app','fonts.googleapis.com','fonts.gstatic.com','raw.githubusercontent.com','mansionsonfisher.com','apartment-tours.smartorange.com.ua','tower-explorer-ten.vercel.app','caldera.ascentastudio.com','halden.ascentastudio.com','ashdown.ascentastudio.com',
+const groups=['residences','fisher','watsi','omnya','caldera','ashdown','halden','apartment','ink','yacht','the-helix','the-canyon-house','snowline-house','folios'];
+const allowed=new Set(['the-residence1.vercel.app','theresidence2.vercel.app','fonts.googleapis.com','fonts.gstatic.com','raw.githubusercontent.com','cdn.jsdelivr.net','mansionsonfisher.com','apartment-tours.smartorange.com.ua','tower-explorer-ten.vercel.app','caldera.ascentastudio.com','halden.ascentastudio.com','ashdown.ascentastudio.com',
   'dtwins-upload.netlify.app','apartment-tour.website.yandexcloud.net','tattooshopink.lovable.app','www.jackkymstudio.com','cdnjs.cloudflare.com','odeinteractive.com']);
 const args=process.argv.slice(2);
 const verify=args.includes('--verify');
@@ -31,7 +32,9 @@ async function download(item){
       if(item.read)cfg.body=new URLSearchParams(item.read);
       const res=await fetch(url,cfg);
       if(!res.ok)throw Error('HTTP '+res.status);
-      const file=Buffer.from(await res.arrayBuffer());
+      const payload=Buffer.from(await res.arrayBuffer());
+      if(item.sourceSha256 && sha(payload)!==item.sourceSha256)throw Error('Source file does not match the pinned revision');
+      const file=item.track==='picture'?pictureTrack(payload):payload;
       if(sha(file)===item.sha256)return file;
       last=Error('The publisher changed this file. Use the saved ZIP for this exact version.');
       break;

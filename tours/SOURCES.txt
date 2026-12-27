@@ -198,3 +198,72 @@ https://odeinteractive.com/snowline-house/media/clips/frames/f0001.jpg
 https://odeinteractive.com/snowline-house/media/clips/frames/f0246.jpg
 https://odeinteractive.com/snowline-house/media/clips/phone/f0123.jpg
 https://odeinteractive.com/snowline-house/media/clips/lite/f0123.jpg
+
+
+SWISSEROO · PROJEKTE 20–27 · 27.12.2026
+Eine Adresse pro Zeile. Stand im GitHub-Fork 74c7504939911f956fe5c6589dea05135c1a2293
+
+20 · Villa Nériva
+https://www.omnyalab.com/work/dana
+https://github.com/Josidos/omnya-assets/tree/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana
+https://github.com/Josidos/omnya-assets/blob/property-originals/tours/handovers/20-villa-neriva.md
+
+21 · Passage Auriol
+https://www.omnyalab.com/work/elvira-dubai
+https://github.com/Josidos/omnya-assets/tree/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/07_elvira_dubai
+https://github.com/Josidos/omnya-assets/blob/property-originals/tours/handovers/21-passage-auriol.md
+
+22 · Tour Miralac
+https://www.omnyalab.com/work/samar
+https://github.com/Josidos/omnya-assets/tree/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar
+https://github.com/Josidos/omnya-assets/blob/property-originals/tours/handovers/22-tour-miralac.md
+
+23 · Rives de Solane
+https://www.omnyalab.com/work/burtville
+https://github.com/Josidos/omnya-assets/tree/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/18_residence_77
+https://github.com/Josidos/omnya-assets/blob/property-originals/tours/handovers/23-rives-de-solane.md
+
+24 · Villa Serralba
+https://www.omnyalab.com/work/villa-cape-town
+https://github.com/Josidos/omnya-assets/tree/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town
+https://github.com/Josidos/omnya-assets/blob/property-originals/tours/handovers/24-villa-serralba.md
+
+25 · Casa Vineluce
+https://www.omnyalab.com/work/ca-dei-colli
+https://github.com/Josidos/omnya-assets/tree/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli
+https://github.com/Josidos/omnya-assets/blob/property-originals/tours/handovers/25-casa-vineluce.md
+
+26 · Haus Tannenruh
+https://www.omnyalab.com/work/forest-house
+https://github.com/Josidos/omnya-assets/tree/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/04_forest_house
+https://github.com/Josidos/omnya-assets/blob/property-originals/tours/handovers/26-haus-tannenruh.md
+
+27 · Haus Steinbucht
+https://www.omnyalab.com/work/naoshima-house
+https://github.com/Josidos/omnya-assets/tree/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house
+https://github.com/Josidos/omnya-assets/blob/property-originals/tours/handovers/27-haus-steinbucht.md
+
+GEMEINSAME VORLAGE, ANIMATION UND PRÜFKATALOG
+https://github.com/Josidos/omnya-assets/blob/74c7504939911f956fe5c6589dea05135c1a2293/src/data/projects.json
+https://github.com/Josidos/omnya-assets/blob/74c7504939911f956fe5c6589dea05135c1a2293/src/data/alts.json
+https://github.com/Josidos/omnya-assets/blob/74c7504939911f956fe5c6589dea05135c1a2293/src/views/Project.astro
+https://github.com/Josidos/omnya-assets/blob/74c7504939911f956fe5c6589dea05135c1a2293/src/components/Frame.astro
+https://github.com/Josidos/omnya-assets/blob/74c7504939911f956fe5c6589dea05135c1a2293/src/components/Clip.astro
+https://github.com/Josidos/omnya-assets/blob/74c7504939911f956fe5c6589dea05135c1a2293/src/scripts/anim.ts
+https://github.com/Josidos/omnya-assets/blob/74c7504939911f956fe5c6589dea05135c1a2293/src/scripts/core.ts
+https://github.com/Josidos/omnya-assets/blob/74c7504939911f956fe5c6589dea05135c1a2293/src/scripts/pages.ts
+https://github.com/Josidos/omnya-assets/blob/74c7504939911f956fe5c6589dea05135c1a2293/src/styles/global.css
+https://github.com/Josidos/omnya-assets/tree/property-originals/tours/folios
+https://github.com/Josidos/omnya-assets/blob/74c7504939911f956fe5c6589dea05135c1a2293/src/components/Arrow.astro
+https://github.com/Josidos/omnya-assets/blob/74c7504939911f956fe5c6589dea05135c1a2293/src/lib/media.ts
+https://github.com/Josidos/omnya-assets/blob/74c7504939911f956fe5c6589dea05135c1a2293/src/lib/data.ts
+https://github.com/Josidos/omnya-assets/blob/74c7504939911f956fe5c6589dea05135c1a2293/package-lock.json
+https://github.com/Josidos/omnya-assets/blob/property-originals/tours/manifests/folios.json
+
+GEMEINSAME RESSOURCEN
+https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js
+https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js
+https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/SplitText.min.js
+https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/Flip.min.js
+https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/CustomEase.min.js
+https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js

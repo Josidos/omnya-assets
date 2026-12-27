@@ -1,0 +1,1152 @@
+{
+  "group": "folios",
+  "snapshot": "2026-12-27",
+  "revision": "74c7504939911f956fe5c6589dea05135c1a2293",
+  "bytes": 98248151,
+  "files": [
+    {
+      "path": "folios/fonts/sfprodisplay-bold.woff2",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/fonts/sfprodisplay-bold.woff2",
+      "bytes": 36520,
+      "sha256": "8e76cb7844453c39804d09846d0c23c72064b7e8ce8ce5ba0a2da72eeebf3521"
+    },
+    {
+      "path": "folios/fonts/sfprodisplay-medium.woff2",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/fonts/sfprodisplay-medium.woff2",
+      "bytes": 36544,
+      "sha256": "0cad14db23a946431adf0fb8910ddbed3b02ec7176bdc054edbc57a59b34af3f"
+    },
+    {
+      "path": "folios/fonts/sfprodisplay-regular.woff2",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/fonts/sfprodisplay-regular.woff2",
+      "bytes": 32980,
+      "sha256": "bb7c784bb7bd7941d2c2d4fcf75f013b6ef51d2b9cc3c32bcf0799a8cc350f0b"
+    },
+    {
+      "path": "folios/fonts/sfprodisplay-semibold.woff2",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/fonts/sfprodisplay-semibold.woff2",
+      "bytes": 54380,
+      "sha256": "3b57d654991fe5462671a1ea9d38194a9b90d6d5abe26ba3b73757e0f4ba8f25"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_cover.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_cover.webp",
+      "bytes": 286286,
+      "sha256": "5cd529752494374f5dc83d98bd57729d2c07d69cc3ead8cc357daf46cdc6c76f"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_cover_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_cover_mobile.webp",
+      "bytes": 82452,
+      "sha256": "f047803cec1886390f13167886c4722b11ac062f4248abc397e35e24d65afbab"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_gallery_01.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_gallery_01.webp",
+      "bytes": 290852,
+      "sha256": "93b80f0013e33f92f75a5e6031004f576cc58892f892a6542240b076513b2ba2"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_gallery_01_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_gallery_01_mobile.webp",
+      "bytes": 94090,
+      "sha256": "7e823f8e0cc355a624af8896ca77a2fc69850d7e0c42977fb8d839b17b8a1e61"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_gallery_02.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_gallery_02.webp",
+      "bytes": 179152,
+      "sha256": "df12abfc71820db71fe6445d07350ac5b0cd1644b1e8f6d3d6354106b71e9e39"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_gallery_02_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_gallery_02_mobile.webp",
+      "bytes": 67736,
+      "sha256": "19b50f8ad71fdc6b5ce8d78a090dddf0a9bf7605eb37c0c073b8945907e341ae"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_gallery_03.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_gallery_03.webp",
+      "bytes": 276218,
+      "sha256": "0e5820c58d2a190bfa09cfdc9ce845453eb38c82b6132afd94eacdae9b544dc9"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_gallery_03_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_gallery_03_mobile.webp",
+      "bytes": 78080,
+      "sha256": "03050bb5a8d936a2aae32f023aabfb4573ca406320536fa295379761f98ccfe9"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_gallery_04.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_gallery_04.webp",
+      "bytes": 108800,
+      "sha256": "fab60015fb2d0b100519b1e2ecc8fe4498f42a395f45f1ed74570f6a363d133b"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_gallery_04_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_gallery_04_mobile.webp",
+      "bytes": 41182,
+      "sha256": "e1debb6b296e2bcc4ae8cf524d31c2fa82d5f3c1146444650256029a8327a3ab"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_gallery_05.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_gallery_05.webp",
+      "bytes": 100158,
+      "sha256": "71f654732ae5b22e8850332014c9f14e3090154dc4dacba499470afbf299c693"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_gallery_05_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_gallery_05_mobile.webp",
+      "bytes": 37936,
+      "sha256": "9e13962b26a5e3b93ab447091feba68cfc8c74553c20659526249416951f2fe2"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_gallery_06.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_gallery_06.webp",
+      "bytes": 223476,
+      "sha256": "ff9148734e0f93b2f465bd7ed296fd7d0cd7bdfaebe8233028accc2b55e29c28"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_gallery_06_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_gallery_06_mobile.webp",
+      "bytes": 80026,
+      "sha256": "2e7f09cc18997e7b47cca89d401f0595fee9fa1b840ee4624510ccf77c6cb79f"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_gallery_07.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_gallery_07.webp",
+      "bytes": 324606,
+      "sha256": "397bad652c6480f236c3fb183c2f56738f3d86946638d313de703326e19b3eda"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_gallery_07_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_gallery_07_mobile.webp",
+      "bytes": 92448,
+      "sha256": "4f4e758e3c3e8d176b970c58357dd183ca3c70e08c4355e175471516ca2a4e77"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_video_01_1080.mp4",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_video_01_1080.mp4",
+      "bytes": 467166,
+      "sha256": "772ee13b95af01515bc02447d542590ffe781950906d75583f34394c9f0a8c42",
+      "sourceSha256": "858fe936528e1a68fb92facafc478b59806fbad986dbf8d3ef2c0e09dfc37a70",
+      "track": "picture"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_video_01_720.mp4",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_video_01_720.mp4",
+      "bytes": 168690,
+      "sha256": "ffbbd58d31ab4754e9783518af2d3d8964fb42f9b7b07ae2704f9e424ee9b7a5",
+      "sourceSha256": "73541b37b8f9ed0b4f1a2aba2d47e3f35270a9646073f99fc1f1e6df954c4454",
+      "track": "picture"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_video_01_poster.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_video_01_poster.webp",
+      "bytes": 36016,
+      "sha256": "ed3d81233f02aadb2bc86adc0d21b9bd3cfbfd5d056426320cd13f5e1c41927e"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_video_02_1080.mp4",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_video_02_1080.mp4",
+      "bytes": 723399,
+      "sha256": "c9c01fd2ef3bd2d984f8fc469384860db06d802541ca98411ecce3552ef2fb7d",
+      "sourceSha256": "eaeef791b9ca40999d20cac0e78326bfe46890be3f86f6cd337a28136e7eaef9",
+      "track": "picture"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_video_02_720.mp4",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_video_02_720.mp4",
+      "bytes": 296092,
+      "sha256": "6e12b6bdc6ed4e28cd2ec6e91ad9ed44c13739672c3f411541411607b8980256",
+      "sourceSha256": "2c59539a56ee14bb0874d488300702777f171c9ebd268814b961fe72272210c3",
+      "track": "picture"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_video_02_poster.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_video_02_poster.webp",
+      "bytes": 154256,
+      "sha256": "22a4c3a64ba1d16b7f5b4a19572dfb4c67a80797bdcf43a637170cda47c65354"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_video_03_1080.mp4",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_video_03_1080.mp4",
+      "bytes": 630136,
+      "sha256": "e53219fa0b2bd0db250ff2bb888405ee1aa27304865977a4b1ac0470e32cd745",
+      "sourceSha256": "3d0fa27b7dd77637120b26ad479686a819648599c65d6a539a602bce03ec167c",
+      "track": "picture"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_video_03_720.mp4",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_video_03_720.mp4",
+      "bytes": 255586,
+      "sha256": "1f74cc18e6088b3f097b3518ec5704ffa8e12aacec90efbede9a7c5302a0c544",
+      "sourceSha256": "3f7262bbbf17af4d4a9019d43c94f57abbba9cd2f2b49ffba602f078d296b4c2",
+      "track": "picture"
+    },
+    {
+      "path": "folios/projects/02_villa_cape_town/villa_cape_town_video_03_poster.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/02_villa_cape_town/villa_cape_town_video_03_poster.webp",
+      "bytes": 169850,
+      "sha256": "becb310723a671057898de05f4cb577c15027e6cff5e3bd778548fe4377f2045"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_cover.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_cover.webp",
+      "bytes": 400406,
+      "sha256": "4f86b7e97d9c2926eae317c63f82301c028dc8467f4a8ca66dcb5f3b21567585"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_cover_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_cover_mobile.webp",
+      "bytes": 115894,
+      "sha256": "44d3789ab4123c0b52a4ce2f4aecf322c648eb29891a78e7fd55e431e00159ac"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_gallery_01.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_gallery_01.webp",
+      "bytes": 329096,
+      "sha256": "35bc775827693f67da98509db8db0ee3a85955764a9c9d09d17b7b9f65f98616"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_gallery_01_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_gallery_01_mobile.webp",
+      "bytes": 92872,
+      "sha256": "330c40f80c69aff904b2b825a6ad9fd121802824d15097b4a4dbde51659d05b2"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_gallery_02.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_gallery_02.webp",
+      "bytes": 347658,
+      "sha256": "d163282701923afa60575696c714b32b92f1e98b23102520dd50bcbc946d9887"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_gallery_02_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_gallery_02_mobile.webp",
+      "bytes": 120046,
+      "sha256": "ec4fcafc95dce159ad952c32c26153f4acf6c6b30335c6214fedaccdd6f0d4b4"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_gallery_03.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_gallery_03.webp",
+      "bytes": 135374,
+      "sha256": "361f8a8690b6a49e3e4f65d50eb00b4b6d78c797aad1f12e2483d6a4a66155b8"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_gallery_03_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_gallery_03_mobile.webp",
+      "bytes": 50966,
+      "sha256": "517196cd58901ffbd0ec81572f9a7c4af7d8afad7a8a4728d6fc9f82aa051f22"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_gallery_04.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_gallery_04.webp",
+      "bytes": 358858,
+      "sha256": "7867386116e9281b289a1f13a0cb2ac02b400c3d1e0eb73a9bf1a30e46444a0b"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_gallery_04_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_gallery_04_mobile.webp",
+      "bytes": 108326,
+      "sha256": "042cfbf290578a314540f9253188e29c018269eaa4e4be2e3eb47ca25d83b159"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_gallery_05.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_gallery_05.webp",
+      "bytes": 226722,
+      "sha256": "cb8e054d0f8cfa8afd2bc5e3b363361d37e59e68990aaa1135f8d198dcc9b7bc"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_gallery_05_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_gallery_05_mobile.webp",
+      "bytes": 82528,
+      "sha256": "143f5dad704b50c92ff5b6a5e53c299784c440c34a7904117e3597fc216a3641"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_gallery_06.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_gallery_06.webp",
+      "bytes": 136304,
+      "sha256": "50217fe8b5582285fb6f10959c63b5b93de372270860e2e9a3516ef66a7e1cf5"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_gallery_06_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_gallery_06_mobile.webp",
+      "bytes": 53968,
+      "sha256": "03a0f22b03387980c41881a35c3b04eaeb4c278955a6b0cf2955073e015902d0"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_gallery_07.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_gallery_07.webp",
+      "bytes": 152508,
+      "sha256": "3f51d3be4519f00bc855ec2434ed0bcdb52a64883ee622825da5f69b75d4d41d"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_gallery_07_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_gallery_07_mobile.webp",
+      "bytes": 42252,
+      "sha256": "d47854654bac7c74f134cc0aef4414580717ff7716cdedf68927c40fa2762c97"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_video_01_1080.mp4",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_video_01_1080.mp4",
+      "bytes": 13369898,
+      "sha256": "1c8bb7f7cfbe3ff831aa928b3d33600166b36e94007d927f41c31d676559ae7c",
+      "sourceSha256": "5ddcf8738b948265c92d0e9a92a3e3f0cb73f6e6c774c5587231642eae556148",
+      "track": "picture"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_video_01_720.mp4",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_video_01_720.mp4",
+      "bytes": 5682791,
+      "sha256": "42ca92e8c90b8e4d35fddffa41054d594fa3bc548fa23ebee76757de5df2b3b6",
+      "sourceSha256": "8192be170a8fa94e09469fb756f5627e10abaf9bcd76fcae97bbff3630c12434",
+      "track": "picture"
+    },
+    {
+      "path": "folios/projects/03_ca_dei_colli/ca_dei_colli_video_01_poster.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/03_ca_dei_colli/ca_dei_colli_video_01_poster.webp",
+      "bytes": 170150,
+      "sha256": "2bc098f8847bb53ec5b9973007b393baf083cfb5d4e794dd323d92b1d665c11d"
+    },
+    {
+      "path": "folios/projects/04_forest_house/forest_house_cover.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/04_forest_house/forest_house_cover.webp",
+      "bytes": 782622,
+      "sha256": "0ef8ee1eb783781f3f506c5a775859e732e1267a46cf3a733138cdb52cb7e016"
+    },
+    {
+      "path": "folios/projects/04_forest_house/forest_house_cover_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/04_forest_house/forest_house_cover_mobile.webp",
+      "bytes": 241222,
+      "sha256": "909c2034d08d02c25b352746593231311ebaead30decb6e7a53dca62a6e7a315"
+    },
+    {
+      "path": "folios/projects/04_forest_house/forest_house_gallery_01.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/04_forest_house/forest_house_gallery_01.webp",
+      "bytes": 392042,
+      "sha256": "8bae67cd36c5e6850c77b1c499a46eee589edce740b6651c24f7693e7ba667f2"
+    },
+    {
+      "path": "folios/projects/04_forest_house/forest_house_gallery_01_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/04_forest_house/forest_house_gallery_01_mobile.webp",
+      "bytes": 123504,
+      "sha256": "52e8ff066154548ee4a1c6b055a9e63f06cb809610a0e2e5cd4798fef12dc3ad"
+    },
+    {
+      "path": "folios/projects/04_forest_house/forest_house_gallery_02.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/04_forest_house/forest_house_gallery_02.webp",
+      "bytes": 402618,
+      "sha256": "544132d0258d96bcb2e5cafefb7dcd78bf16144669fd1d31ff7417b212e0eda8"
+    },
+    {
+      "path": "folios/projects/04_forest_house/forest_house_gallery_02_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/04_forest_house/forest_house_gallery_02_mobile.webp",
+      "bytes": 124606,
+      "sha256": "ebfe6249d15eb49b32607dc4f4c3e16f9580b5a33c3358e8f84cb8a0e7f2b2f7"
+    },
+    {
+      "path": "folios/projects/04_forest_house/forest_house_gallery_03.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/04_forest_house/forest_house_gallery_03.webp",
+      "bytes": 392252,
+      "sha256": "fec2dd1aee084928ba9999384588abac4fa678fe792f76ac7caf38b9c526b984"
+    },
+    {
+      "path": "folios/projects/04_forest_house/forest_house_gallery_03_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/04_forest_house/forest_house_gallery_03_mobile.webp",
+      "bytes": 123508,
+      "sha256": "765e0fdad95edaa8ab72abbbd35799c8d1f53a5100804075d18a3b5d7af2c85b"
+    },
+    {
+      "path": "folios/projects/04_forest_house/forest_house_gallery_04.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/04_forest_house/forest_house_gallery_04.webp",
+      "bytes": 384604,
+      "sha256": "11d51449759e0ac90dccf6f0e0b75001c159019d764332a8856fbc98833f5ecc"
+    },
+    {
+      "path": "folios/projects/04_forest_house/forest_house_gallery_04_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/04_forest_house/forest_house_gallery_04_mobile.webp",
+      "bytes": 129720,
+      "sha256": "9b6f8b8c2e301e4564f97932903c86c9910ecc4ad37042e95cdb2e51d7f9d71e"
+    },
+    {
+      "path": "folios/projects/04_forest_house/forest_house_gallery_05.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/04_forest_house/forest_house_gallery_05.webp",
+      "bytes": 168396,
+      "sha256": "697ff56e64be4322600411250a19469c15cacbe23f20f40a0bb78ee025f23b9d"
+    },
+    {
+      "path": "folios/projects/04_forest_house/forest_house_gallery_05_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/04_forest_house/forest_house_gallery_05_mobile.webp",
+      "bytes": 115814,
+      "sha256": "61b4a15e6576eb84b35b9a5232e404d69ff2c694fe213a00b33ac4e244830acb"
+    },
+    {
+      "path": "folios/projects/04_forest_house/forest_house_gallery_06.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/04_forest_house/forest_house_gallery_06.webp",
+      "bytes": 459502,
+      "sha256": "8e0925a4875b59bed0b23816125b605f3597b80f711f9164faff31cd74bc7ddb"
+    },
+    {
+      "path": "folios/projects/04_forest_house/forest_house_gallery_06_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/04_forest_house/forest_house_gallery_06_mobile.webp",
+      "bytes": 145888,
+      "sha256": "29ed98dee64372312dd96fc77da12383b5bd7772569b522b29fc8bdc0a97c94f"
+    },
+    {
+      "path": "folios/projects/04_forest_house/forest_house_gallery_07.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/04_forest_house/forest_house_gallery_07.webp",
+      "bytes": 254044,
+      "sha256": "592c2a3d38e406d3870abf1892ac5479b83d8f466742ed8fffb74ad0ec279107"
+    },
+    {
+      "path": "folios/projects/04_forest_house/forest_house_gallery_07_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/04_forest_house/forest_house_gallery_07_mobile.webp",
+      "bytes": 175130,
+      "sha256": "02c692954ed9e913006509a71347ed6e718faedba8a63184d007ea2dcfb0c180"
+    },
+    {
+      "path": "folios/projects/07_elvira_dubai/elvira_dubai_cover.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/07_elvira_dubai/elvira_dubai_cover.webp",
+      "bytes": 296652,
+      "sha256": "049ca013ddc7b7e6f86e1181871db6ae500d063455ea8776da49652f680a3a53"
+    },
+    {
+      "path": "folios/projects/07_elvira_dubai/elvira_dubai_cover_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/07_elvira_dubai/elvira_dubai_cover_mobile.webp",
+      "bytes": 97582,
+      "sha256": "5594aabce9f288b6b449708aaf64749f56ca5b975eb337dad25e18981daad86f"
+    },
+    {
+      "path": "folios/projects/07_elvira_dubai/elvira_dubai_gallery_01.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/07_elvira_dubai/elvira_dubai_gallery_01.webp",
+      "bytes": 423330,
+      "sha256": "ed73b697db7393fd7911fb53636fa20bb5ecda8aa1685eb474237f81d55fca8d"
+    },
+    {
+      "path": "folios/projects/07_elvira_dubai/elvira_dubai_gallery_01_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/07_elvira_dubai/elvira_dubai_gallery_01_mobile.webp",
+      "bytes": 131344,
+      "sha256": "44b02f7f9351ccb2149d52738ba092b811d64c1fa9cba5368801832fe94b2908"
+    },
+    {
+      "path": "folios/projects/07_elvira_dubai/elvira_dubai_gallery_02.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/07_elvira_dubai/elvira_dubai_gallery_02.webp",
+      "bytes": 287114,
+      "sha256": "c8f53c2f5bcc465cee195029137f23bff644071bf6e59e40817a6a3e017ed64d"
+    },
+    {
+      "path": "folios/projects/07_elvira_dubai/elvira_dubai_gallery_02_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/07_elvira_dubai/elvira_dubai_gallery_02_mobile.webp",
+      "bytes": 86042,
+      "sha256": "2fa543e7e70de8a880e5a59091e276ec6f6ab5305567f208b25e74fd748389d4"
+    },
+    {
+      "path": "folios/projects/07_elvira_dubai/elvira_dubai_gallery_03.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/07_elvira_dubai/elvira_dubai_gallery_03.webp",
+      "bytes": 203822,
+      "sha256": "e6bfe540ffac5b8d503e49ebd8e366501abf54b6a8941680cbb94fe0caf8f08e"
+    },
+    {
+      "path": "folios/projects/07_elvira_dubai/elvira_dubai_gallery_03_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/07_elvira_dubai/elvira_dubai_gallery_03_mobile.webp",
+      "bytes": 70936,
+      "sha256": "ee9b0281cf9f1afb3ebc6a2f5d6ca01e5def52e1e2aac31c31784a314582e3b9"
+    },
+    {
+      "path": "folios/projects/07_elvira_dubai/elvira_dubai_gallery_04.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/07_elvira_dubai/elvira_dubai_gallery_04.webp",
+      "bytes": 269166,
+      "sha256": "b55eaea0bda3fe3149045b8b90c508851536debb70269b846632e6be2824d185"
+    },
+    {
+      "path": "folios/projects/07_elvira_dubai/elvira_dubai_gallery_04_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/07_elvira_dubai/elvira_dubai_gallery_04_mobile.webp",
+      "bytes": 93666,
+      "sha256": "469d406f6c25fdfe84b5676e146daeb74cfdca0a62e5b421394cb6f22e8c8f75"
+    },
+    {
+      "path": "folios/projects/07_elvira_dubai/elvira_dubai_video_01_1080.mp4",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/07_elvira_dubai/elvira_dubai_video_01_1080.mp4",
+      "bytes": 8922031,
+      "sha256": "9651cca39cb5473d74a9594226840a29cb46d84741dfcdefbdc9727f1b604a90",
+      "sourceSha256": "2e4ca1b1eee1c44c4ac898b0576879113405809fa36602334f7d87a7fa485778",
+      "track": "picture"
+    },
+    {
+      "path": "folios/projects/07_elvira_dubai/elvira_dubai_video_01_720.mp4",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/07_elvira_dubai/elvira_dubai_video_01_720.mp4",
+      "bytes": 3717299,
+      "sha256": "239d39e882e29066820ef90d9d4ae7e1ee0f43453244f5439183ad8c726a2dd1",
+      "sourceSha256": "e0949bb85d846601038ccd7afeccf17cf4f37a78fc3d510142fe270aff12e327",
+      "track": "picture"
+    },
+    {
+      "path": "folios/projects/07_elvira_dubai/elvira_dubai_video_01_poster.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/07_elvira_dubai/elvira_dubai_video_01_poster.webp",
+      "bytes": 28642,
+      "sha256": "7763003fdb627c4f5b22091e3b28865656c483ab8c07020f02adb77713b2bbd9"
+    },
+    {
+      "path": "folios/projects/11_naoshima_house/naoshima_house_cover.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house/naoshima_house_cover.webp",
+      "bytes": 364018,
+      "sha256": "f7dfd6a7b94b448ef12349f287c80f08123ebbd8f34e9e401b66d864166459cd"
+    },
+    {
+      "path": "folios/projects/11_naoshima_house/naoshima_house_cover_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house/naoshima_house_cover_mobile.webp",
+      "bytes": 108824,
+      "sha256": "a0e1a2c1163f0ad22763a6ae50e1128b3513cf97523f0602b9ce12e090564baa"
+    },
+    {
+      "path": "folios/projects/11_naoshima_house/naoshima_house_gallery_01.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house/naoshima_house_gallery_01.webp",
+      "bytes": 304594,
+      "sha256": "f20bb1c37660339b503baa2d5ceec59dc07e47de8bdfef1cb9da0e3bd2616c11"
+    },
+    {
+      "path": "folios/projects/11_naoshima_house/naoshima_house_gallery_01_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house/naoshima_house_gallery_01_mobile.webp",
+      "bytes": 96536,
+      "sha256": "9123cdaf570dc8572702e9ad3c8db03ab94a13c32afe3c945213c85fa56b1b73"
+    },
+    {
+      "path": "folios/projects/11_naoshima_house/naoshima_house_gallery_02.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house/naoshima_house_gallery_02.webp",
+      "bytes": 642760,
+      "sha256": "c85d6898db819da86a7eb758532c9b153e41e54119fdab29ac30a7c5fedec71d"
+    },
+    {
+      "path": "folios/projects/11_naoshima_house/naoshima_house_gallery_02_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house/naoshima_house_gallery_02_mobile.webp",
+      "bytes": 186758,
+      "sha256": "1a04f4f32a2894a5e7027d262ff71bddb35c1ec733292d10000e00423b080d72"
+    },
+    {
+      "path": "folios/projects/11_naoshima_house/naoshima_house_gallery_03.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house/naoshima_house_gallery_03.webp",
+      "bytes": 604446,
+      "sha256": "8831171241b555e8f1d3779e103f2e7a60d5a52ae7f44baaa03a051f2c12ddf5"
+    },
+    {
+      "path": "folios/projects/11_naoshima_house/naoshima_house_gallery_03_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house/naoshima_house_gallery_03_mobile.webp",
+      "bytes": 172636,
+      "sha256": "3a62b1467090b49ae3800b85285defe5ad27cd8049faf3552c46094b779bef2e"
+    },
+    {
+      "path": "folios/projects/11_naoshima_house/naoshima_house_gallery_04.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house/naoshima_house_gallery_04.webp",
+      "bytes": 294484,
+      "sha256": "b70122d41376855255257a0dc37b52c1ce8ffa4a10fd946435a4ae3d4570a7ee"
+    },
+    {
+      "path": "folios/projects/11_naoshima_house/naoshima_house_gallery_04_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house/naoshima_house_gallery_04_mobile.webp",
+      "bytes": 67560,
+      "sha256": "41916fb97abde0eb81f5d5bc2144bf66b361bc8645d8d2650ff7418990365de8"
+    },
+    {
+      "path": "folios/projects/11_naoshima_house/naoshima_house_gallery_05.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house/naoshima_house_gallery_05.webp",
+      "bytes": 120028,
+      "sha256": "84c644bddba1f48e038b2226ebae60f779c9404b41dc6e0a4b48ad9781a352b4"
+    },
+    {
+      "path": "folios/projects/11_naoshima_house/naoshima_house_gallery_05_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house/naoshima_house_gallery_05_mobile.webp",
+      "bytes": 37864,
+      "sha256": "555732b1b96062e36aa97bd8154fd1983c8732e48d46a70ba8e2d4e3ce12ed84"
+    },
+    {
+      "path": "folios/projects/11_naoshima_house/naoshima_house_gallery_06.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house/naoshima_house_gallery_06.webp",
+      "bytes": 257892,
+      "sha256": "5abff1efd11e8a97e37c34ba7596adab94429d77016dce48bd11f127a418068d"
+    },
+    {
+      "path": "folios/projects/11_naoshima_house/naoshima_house_gallery_06_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house/naoshima_house_gallery_06_mobile.webp",
+      "bytes": 58042,
+      "sha256": "6efb71a39e9f9713aae98db4f4cafcb47033b89636d3b0d7be605a90818c4812"
+    },
+    {
+      "path": "folios/projects/11_naoshima_house/naoshima_house_video_01_1080.mp4",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house/naoshima_house_video_01_1080.mp4",
+      "bytes": 9813342,
+      "sha256": "75807971c733dc5588cb4d08e2f8c458f5221bc4991f71a6fa2288dc03687c4a",
+      "sourceSha256": "2c0b8656aea37ebb789ba66f600a5d78cba8ae075d22476e781fb29db6ff5b75",
+      "track": "picture"
+    },
+    {
+      "path": "folios/projects/11_naoshima_house/naoshima_house_video_01_720.mp4",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house/naoshima_house_video_01_720.mp4",
+      "bytes": 4014876,
+      "sha256": "b6bc7bd99ffd4d4c2aaf1d53c94ed212e53293f48204170e0abb2775288ee62a",
+      "sourceSha256": "679266baf39955df72db64540581fe8df6c8bb023df2f4c3bed3438f5906df58",
+      "track": "picture"
+    },
+    {
+      "path": "folios/projects/11_naoshima_house/naoshima_house_video_01_poster.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/11_naoshima_house/naoshima_house_video_01_poster.webp",
+      "bytes": 9744,
+      "sha256": "79809a211abcaecc20378922a160268898167b39efb4cc78f57a974682a1c013"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_cover.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_cover.webp",
+      "bytes": 188436,
+      "sha256": "6e9ad727912208e36f8bfa3dc857f5ce9ae89e25b857ff6e821fb70365197ef3"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_cover_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_cover_mobile.webp",
+      "bytes": 64836,
+      "sha256": "41cf121a469314438f7106b971bd44d271a3871606666619cbdc5ffedbd19754"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_01.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_01.webp",
+      "bytes": 147390,
+      "sha256": "c6ebdadd117411ae44b7703a9a679f3eadc131b608cfc416f631799841bf3ec2"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_01_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_01_mobile.webp",
+      "bytes": 56792,
+      "sha256": "b7044ea4015e234b70d4caa2a7849cac6759d2004aae63675bb2c40015ee264e"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_02.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_02.webp",
+      "bytes": 86310,
+      "sha256": "509466e3def7b9cdcba6c3eead1019dbb2c7072d46111d813431879471b4d1d6"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_02_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_02_mobile.webp",
+      "bytes": 28432,
+      "sha256": "6562c2e4e5d3b810ca84d7eb6a773a78e804a0a68ad9794afbbc43d99b69a5c0"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_03.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_03.webp",
+      "bytes": 90418,
+      "sha256": "3c9d9a24285970f6d9fbd76d08abbbf73f90e3d9195794d6e21c4894ee962870"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_03_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_03_mobile.webp",
+      "bytes": 29278,
+      "sha256": "fc6b25a54e294a0140a1ede4807411c664c4546a51131fcc14f59e78b40500b7"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_04.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_04.webp",
+      "bytes": 205518,
+      "sha256": "5c77d794a70fdeb7b2eef6659d202bd5b09fb9e6af5bb07f8455c7bb6928f23d"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_04_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_04_mobile.webp",
+      "bytes": 65476,
+      "sha256": "5ad33b21a6729b82295d12b8520caa86e05251e34a69938f89cddbfa579f5b76"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_05.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_05.webp",
+      "bytes": 166332,
+      "sha256": "9b465aed251433890361d92bf6c4c278d593b3c7efab7d97dd7dc7e730dfacd7"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_05_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_05_mobile.webp",
+      "bytes": 59018,
+      "sha256": "55a2beb0dc64daf64103923f5fbc9dbdf5612259ffa77ebfcad91ac944781073"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_06.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_06.webp",
+      "bytes": 157488,
+      "sha256": "d3f5995ef6d6de3bb9fc7530585c6cfb586d4e00a86493a5bd8a0328d319082c"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_06_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_06_mobile.webp",
+      "bytes": 35008,
+      "sha256": "c2be79b5a4fe59bc0c1fc973e6c91829fd8cce40461a28575476ff7146a0827a"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_07.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_07.webp",
+      "bytes": 122918,
+      "sha256": "6d3a0a3c5cdd6549342cbd9dc0f874ddaa63d9c9eb94d5657db3a8ff4f23dd47"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_07_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_07_mobile.webp",
+      "bytes": 36298,
+      "sha256": "90f6a7614e328de5283015eea7f10b1f5449c8fab335904005a44f56b1d931bc"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_08.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_08.webp",
+      "bytes": 134528,
+      "sha256": "8dc0bed0364be28cd117850e499446ba2dbdf31582395efda53f48ef4ee32ec2"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_08_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_08_mobile.webp",
+      "bytes": 53668,
+      "sha256": "8fccb65a38efd3ab2050164370cd7ca20eb43409d898649362cc13e896422c6a"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_09.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_09.webp",
+      "bytes": 101820,
+      "sha256": "eea9b25a0940ae20f0d487172931e917e7395194b9203ef657f1211a54204670"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_09_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_09_mobile.webp",
+      "bytes": 37478,
+      "sha256": "c7dd5533a5573186b2829983ae0e2f2757dbeff62607c3eb1c3fbedf2ae6dbf4"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_10.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_10.webp",
+      "bytes": 335702,
+      "sha256": "cac936680539980b5f7e804d59b8e9eff41a9429343670fe07d4adc486c76d47"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_10_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_10_mobile.webp",
+      "bytes": 112394,
+      "sha256": "b5d3aca32be16578f4f68025767dc9b9a642738b34da9c7aca0487f832ed1cd2"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_11.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_11.webp",
+      "bytes": 101940,
+      "sha256": "2661baf389bc7f9632beae6dce868153e67ecafd541d5bb35dfec197d0b28231"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_11_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_11_mobile.webp",
+      "bytes": 39890,
+      "sha256": "7c78e88dc53cae151a3219adc31d94a8cf6dc1282e33dc2acc82e5a2280c5704"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_12.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_12.webp",
+      "bytes": 218716,
+      "sha256": "6ad45e6443f3680fd32a83560862f3db52097cb6d46410ae084eaefdbf38331d"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_12_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_12_mobile.webp",
+      "bytes": 74198,
+      "sha256": "bffb7f8bf3d368a412e767dce5956a4bea6e4d751fb3b638bc8f3a0962970270"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_13.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_13.webp",
+      "bytes": 106148,
+      "sha256": "7f7b68ba8586c5a9a11a90729e16e42b7067f4a410e0da7e13a6b2845e080977"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_13_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_13_mobile.webp",
+      "bytes": 32676,
+      "sha256": "332f63229c7a76ad22331a20a964f4c7eec1ec2ba354ac8f8a5813327eaf63dd"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_14.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_14.webp",
+      "bytes": 202792,
+      "sha256": "f87b91aa3a5a386d78131dd0610cba5f4c4180fc53e535ec78ec3e10d8932842"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_14_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_14_mobile.webp",
+      "bytes": 51020,
+      "sha256": "5efc8b53c04733b0253ec4046cf01ff269bc5c95916817e9923d70119e54dfc0"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_15.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_15.webp",
+      "bytes": 165138,
+      "sha256": "2da112c342f2245aa0feb608228a7cc25ba32cf2916107018f4b79a828035334"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_15_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_15_mobile.webp",
+      "bytes": 54740,
+      "sha256": "2793dbcef4ec7d811b645aaf767e754bc6bf9e227a21faea916b8e1391e9935d"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_16.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_16.webp",
+      "bytes": 159712,
+      "sha256": "b13cd7c08aaf8340f19f6a1604074e1a43fd5bf8f53b96622a1b93ce055c5408"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_16_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_16_mobile.webp",
+      "bytes": 37114,
+      "sha256": "7edfe46e5e0013dcdf5c25c98fccbb37722de2547440acf0c29ec813b9ba977b"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_17.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_17.webp",
+      "bytes": 285922,
+      "sha256": "62781af837683c7baf6b575c124c5dfe6d5f63f60888200b0f30f350f3356d2e"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_17_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_17_mobile.webp",
+      "bytes": 96502,
+      "sha256": "a5c420539bfada582fa9e0b50d367080a839fca4082a7c8c9c07a7be829f5ff6"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_18.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_18.webp",
+      "bytes": 164834,
+      "sha256": "48a7519251394e08000a52ae347fb79e3efc981af6334880098db560f13fe55f"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_18_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_18_mobile.webp",
+      "bytes": 46980,
+      "sha256": "1cca9fa6494c1189e4dd0b1def3a7ba4e89d2c69ba356c20d622e4aa1703bb86"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_19.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_19.webp",
+      "bytes": 131906,
+      "sha256": "b474611f23e50b16f67e3a042dfda92a636ff9f337d6ebef23f2a6eee289a8d4"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_19_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_19_mobile.webp",
+      "bytes": 52426,
+      "sha256": "8e08633a2b103998cdc87f6ddc009dcfa71fa86f2c61372bfa386613b57bf06b"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_20.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_20.webp",
+      "bytes": 102710,
+      "sha256": "574e4e65f337fb19fd3a7e3792208a5aea1b5dfd7d457dfb0abcf128598954a8"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_20_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_20_mobile.webp",
+      "bytes": 30660,
+      "sha256": "6df08c69677bf43b7792e356b40a0c2d92e9fe8048cbe82bd76d6f0e058a8a35"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_21.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_21.webp",
+      "bytes": 61936,
+      "sha256": "35dc56a8f42c82d4400260cfe922de691deefd4fc296af1c8a22e3be56e86b4e"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_21_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_21_mobile.webp",
+      "bytes": 21730,
+      "sha256": "d863d9ec904f784a36ca8c5abe827a9053203e00d3aaff07697bd6943a29230e"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_22.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_22.webp",
+      "bytes": 91226,
+      "sha256": "b27d67ea800ff5fbd7ae88d91fa0aaffb3fab265072d6a4071c01c35886dfbd6"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_gallery_22_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_gallery_22_mobile.webp",
+      "bytes": 35444,
+      "sha256": "94a2c2e285d0ec38cc134a75783dd98fc7f71fc30f85da5f53a94fc7e9646409"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_video_01_1080.mp4",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_video_01_1080.mp4",
+      "bytes": 14178046,
+      "sha256": "c306b63a7861b19f24f8c2e857b23eb40c7610bbf7a0ae00fb555c2be696318a",
+      "sourceSha256": "463c5ddfbbf98992bfde0103d287b6d84161e4e5295c7e1760412a1b9908168f",
+      "track": "picture"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_video_01_720.mp4",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_video_01_720.mp4",
+      "bytes": 5177975,
+      "sha256": "3c6558440ee6d4e485e9c1b2374f1ad99e874c0c3d61fb3cb5d37ce4ee7fa09f",
+      "sourceSha256": "8c5ad29a4c342071cfff8d24bb7e1fdf8f4e9a4e22af0f26dfa31f48df0e4224",
+      "track": "picture"
+    },
+    {
+      "path": "folios/projects/16_samar/samar_video_01_poster.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/16_samar/samar_video_01_poster.webp",
+      "bytes": 110546,
+      "sha256": "bb1c5052bade9ca8324778a6db39411a78228d450a392b5bab1422b7f47ff185"
+    },
+    {
+      "path": "folios/projects/18_residence_77/residence_77_cover.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/18_residence_77/residence_77_cover.webp",
+      "bytes": 402036,
+      "sha256": "964bf174fe69ae2eaf3e754d1c57386e9d48bfcae84c683d45dfb10054090c57"
+    },
+    {
+      "path": "folios/projects/18_residence_77/residence_77_cover_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/18_residence_77/residence_77_cover_mobile.webp",
+      "bytes": 129328,
+      "sha256": "328e614047934a2b0fa27cc8e090e5f78ab7b9c90ae11551aa64e6dfadbaec37"
+    },
+    {
+      "path": "folios/projects/18_residence_77/residence_77_gallery_01.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/18_residence_77/residence_77_gallery_01.webp",
+      "bytes": 568366,
+      "sha256": "fc39930aeded7978c3504a0ba0f7c3f9f508450f4d6285ce3ffb4f2598c2ead1"
+    },
+    {
+      "path": "folios/projects/18_residence_77/residence_77_gallery_01_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/18_residence_77/residence_77_gallery_01_mobile.webp",
+      "bytes": 181142,
+      "sha256": "6763b38a2e461c95665ed75b73982094ff23c3a346b61aa56e9d918ca33aa21b"
+    },
+    {
+      "path": "folios/projects/18_residence_77/residence_77_gallery_02.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/18_residence_77/residence_77_gallery_02.webp",
+      "bytes": 476004,
+      "sha256": "4d3a464556a0d32335b8e68de9e4a12c301aec19133d206b480c924e22210feb"
+    },
+    {
+      "path": "folios/projects/18_residence_77/residence_77_gallery_02_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/18_residence_77/residence_77_gallery_02_mobile.webp",
+      "bytes": 157528,
+      "sha256": "5b6c135b19e1f8956e22f4c51cb78250be3d87585db5ce989991db493ef20548"
+    },
+    {
+      "path": "folios/projects/18_residence_77/residence_77_gallery_03.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/18_residence_77/residence_77_gallery_03.webp",
+      "bytes": 356550,
+      "sha256": "781842998ec8dc91d21e50d61757e456dad464c597564c9867613c594e627706"
+    },
+    {
+      "path": "folios/projects/18_residence_77/residence_77_gallery_03_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/18_residence_77/residence_77_gallery_03_mobile.webp",
+      "bytes": 102812,
+      "sha256": "29e39147da58b17e60a4e6cf08e7b52baf3f1fa8f6d25ee2b8d26170a4560314"
+    },
+    {
+      "path": "folios/projects/18_residence_77/residence_77_gallery_04.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/18_residence_77/residence_77_gallery_04.webp",
+      "bytes": 384148,
+      "sha256": "9e25fdcb5e29b945fd7a41ab92b3fad205e2e3152cc9e27fcdd8314cd88b4380"
+    },
+    {
+      "path": "folios/projects/18_residence_77/residence_77_gallery_04_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/18_residence_77/residence_77_gallery_04_mobile.webp",
+      "bytes": 125804,
+      "sha256": "ed1bf8388f9dd0503f3d5a63dfea4f15d77345767b1b84ef270bdec7c99142f5"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_cover.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_cover.webp",
+      "bytes": 706778,
+      "sha256": "e55fcd3577d977db51599d78bac88eb4f76e55365e7e8582a3610bbd4a835194"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_cover_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_cover_mobile.webp",
+      "bytes": 190896,
+      "sha256": "57746b2be7fc706ebccf6fc8c778366b5d4c33cac55aac8a9a37af11e2d7b468"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_01.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_01.webp",
+      "bytes": 702998,
+      "sha256": "24498893161dae5ce3853aafb55fa5866d71bd1be6587daac1e39c75d33c4f4f"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_01_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_01_mobile.webp",
+      "bytes": 173404,
+      "sha256": "ce0896af000705c5a83dc9eceb78632dce2e2b107b445fa6577103deb7ea8813"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_02.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_02.webp",
+      "bytes": 664468,
+      "sha256": "5f4f9d67afff3b8257a85b1c91f42a9e369fd5207c19c087664c54d15a1d052c"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_02_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_02_mobile.webp",
+      "bytes": 175662,
+      "sha256": "82a0b310d3b5e6264f0081505535a3936908cb2728655bbeb421343155d0fbdd"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_03.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_03.webp",
+      "bytes": 475934,
+      "sha256": "086a8123b61ae58bf8f56445419f9a8baddd4d3b04594630ef7f12af460ce913"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_03_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_03_mobile.webp",
+      "bytes": 127252,
+      "sha256": "dad2591aa026d9e0cf94a13d8a482a2245f9bc9bc2439ba801cef3e76c6114e4"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_04.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_04.webp",
+      "bytes": 308206,
+      "sha256": "ee1995920006201bbc806b635e4557993393578f5b79fde040039a845ea6452a"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_04_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_04_mobile.webp",
+      "bytes": 95606,
+      "sha256": "687d69f3682dd6f2b105811b1000640eec224775327d64ce4058a3c3bd5206a4"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_05.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_05.webp",
+      "bytes": 485802,
+      "sha256": "8d03aed6577db9ceb23a8f68603c8abeb9939c549d722bd30afe4975394bb5ab"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_05_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_05_mobile.webp",
+      "bytes": 129376,
+      "sha256": "4b8e6ea62c8daa11d30501d1057cfd858cbda380d2f360b58740c03417a5420a"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_06.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_06.webp",
+      "bytes": 356558,
+      "sha256": "9baf819ce6de58f40e33f10252f3df4f0ba9e1917cb7c4b30ee50c9b451da084"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_06_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_06_mobile.webp",
+      "bytes": 112820,
+      "sha256": "0352fec8b0521692338f94b500bfccd4318a9e5ae1b3c58cabcbb705f8d20625"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_07.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_07.webp",
+      "bytes": 148424,
+      "sha256": "d0dc018217a50231a1f6bb6a06f5783a136464800172f9ec7e6ac46e19b0ba79"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_07_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_07_mobile.webp",
+      "bytes": 54042,
+      "sha256": "e25048481ba9a8f2eb612553bc9cb6793cf04f2f00af5170eeea5f3cfa041098"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_08.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_08.webp",
+      "bytes": 433338,
+      "sha256": "fdecbe631b50b416ab0392d3a0d9641c7bc35ce6fabb3c3993fdaf0839c5b252"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_08_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_08_mobile.webp",
+      "bytes": 122056,
+      "sha256": "d5adb98b542f8a27d4dcecda364869a90d68ece15ecfa664152c84f723772681"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_09.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_09.webp",
+      "bytes": 324872,
+      "sha256": "36c3aa8f0b37858b909dde3486e01c05d4a659b641168b67edff9c8568242b78"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_09_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_09_mobile.webp",
+      "bytes": 92938,
+      "sha256": "9c5ce79657fa749a5428e28840acfa85f08e1c2d83608674b88624f0406273e4"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_10.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_10.webp",
+      "bytes": 315528,
+      "sha256": "10e7080431167c86750797442ad4ea3647f662ffe2533b4dafa884f7c310e248"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_10_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_10_mobile.webp",
+      "bytes": 87124,
+      "sha256": "44d12b401e9fad3796676ef96749a0a7cb7dfc3a4ebcaf79801739840b4ef1ff"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_11.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_11.webp",
+      "bytes": 555502,
+      "sha256": "45c74f0b8a885f8b81df2b18e641a58b83404499caec2391981c3aaab565ffde"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_11_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_11_mobile.webp",
+      "bytes": 155148,
+      "sha256": "3d859aadf6adfb82ca758eadddc820e709c9bd0bff0be7f14468cbff00de7ce1"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_12.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_12.webp",
+      "bytes": 168986,
+      "sha256": "2f64f0add87037b1ffbb3ef0d16099da05f8496b800817512b832141adf40ad6"
+    },
+    {
+      "path": "folios/projects/24_dana/dana_gallery_12_mobile.webp",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/public/projects/24_dana/dana_gallery_12_mobile.webp",
+      "bytes": 61054,
+      "sha256": "e934e371e39c5e28585e2a875397fefa65f587fb1930611cd55a145c3a731d1c"
+    },
+    {
+      "path": "folios/style.css",
+      "url": "https://raw.githubusercontent.com/Josidos/omnya-assets/74c7504939911f956fe5c6589dea05135c1a2293/src/styles/global.css",
+      "bytes": 215331,
+      "sha256": "083ddb5bd52e24b5afc18cdf238303a61c731940bef33f86d2b19983d0c77b4c"
+    },
+    {
+      "path": "folios/vendor/gsap.min.js",
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js",
+      "bytes": 72927,
+      "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    {
+      "path": "folios/vendor/ScrollTrigger.min.js",
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js",
+      "bytes": 44575,
+      "sha256": "b0b14d67b55b0c43c756ac0b106cfcb09d0879945f6ead64451065b0672916a2"
+    },
+    {
+      "path": "folios/vendor/SplitText.min.js",
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/SplitText.min.js",
+      "bytes": 7732,
+      "sha256": "419f7027a5f086a12cb7988736d8fdd3a6ed2200229661de25b6628ca7ced344"
+    },
+    {
+      "path": "folios/vendor/Flip.min.js",
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/Flip.min.js",
+      "bytes": 25534,
+      "sha256": "cbe3ca726350f8d230da38a14ce2384e7772e05a45cee6144dd7fe6dde868c2f"
+    },
+    {
+      "path": "folios/vendor/CustomEase.min.js",
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/CustomEase.min.js",
+      "bytes": 7143,
+      "sha256": "466e426a5c60c21c94b15a30a3dffacac9bb39ce8f4e07d071d7d4bb1be43390"
+    },
+    {
+      "path": "folios/vendor/lenis.min.js",
+      "url": "https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js",
+      "bytes": 18722,
+      "sha256": "53195c9797e7ce7bf9d7fa9242b08209e57f46de4c9dac126a6494fa780e3346"
+    }
+  ]
+}

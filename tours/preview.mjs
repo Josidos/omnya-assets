@@ -1,3 +1,4 @@
+import { rawPlayer, shellFor, innerPage, extraLabels, words } from './folios/routes.mjs';
 import { extensionMounts, localPage, localScript, localFont, editionPage } from './collection.mjs';
 import { framePage, brandedHTML, brandedScript, brandFisher, logoFor } from './branding.mjs';
 // Read-only local edition. No credentials required. All paths stay inside source/.
@@ -22,6 +23,7 @@ const has = path => existsSync(resolve(root,path));
 const present = projects.filter(p=>has(p.entry));
 const pages = present.concat(has('tour5.html')?interiors:[]);
 const dictionary=JSON.parse(readFileSync(local('./locales.json'),'utf8'));
+const seriesDictionary={...dictionary,...extraLabels()};
 const types = {
  '.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8',
  '.sog':'application/octet-stream','.ply':'application/octet-stream','.webm':'video/webm','.bin':'application/octet-stream','.json':'application/json','.svg':'image/svg+xml','.woff':'font/woff','.woff2':'font/woff2','.ttf':'font/ttf','.otf':'font/otf',
@@ -80,12 +82,21 @@ const server = createServer(async (req,res)=>{
   }
   if(!['GET','HEAD'].includes(req.method))return fail(405,{Allow:'GET, HEAD'});
   if(route==='/')return send(await readFile(local('./index.html'),'utf8'));
+  if(route==='/swisseroo/language.js' && url.searchParams.has('folios')){
+    const program=(await readFile(local('./language.js'),'utf8')).replace('swisseroo.14-19.language','swisseroo.20-27.language');
+    return send('window.SwLabels='+JSON.stringify(seriesDictionary)+';\n'+program,'.js');
+  }
+  if(route==='/swisseroo/folio.js')return send(rawPlayer,'.js');
+  if(route==='/folio-media/style.css')return send((await raw('folios/style.css')).replaceAll("url('/fonts/","url('/folio-media/fonts/"),'.css');
+  const work=present.find(x=>x.group==='folios'&&x.path===route);
+  if(work)return send(innerPage(work,projects));
   if(route==='/swisseroo/language.js')return send('window.SwLabels='+await readFile(local('./locales.json'),'utf8')+';\n'+await readFile(local('./language.js'),'utf8'),'.js');
   if(route==='/swisseroo/toolbar.css')return send(await readFile(local('./toolbar.css'),'utf8'),'.css');
-  if(route==='/projects.json')return send(JSON.stringify(present.map(({title,subtitle,publicPath,image,index,group})=>({title,subtitle,path:publicPath,image,index,...(Object.hasOwn(extensionMounts,group)?{localized:dictionary[subtitle],open:dictionary['Open tour']}:{}),interiors:group==='fisher'?interiors.map(i=>i.publicPath):null}))),'.json');
+  if(route==='/projects.json')return send(JSON.stringify(present.map(({title,subtitle,publicPath,image,index,group})=>({title,subtitle,path:publicPath,image,index,...(group==='folios'?{localized:words[subtitle],open:words['Explore project'],folio:true}:Object.hasOwn(extensionMounts,group)?{localized:dictionary[subtitle],open:dictionary['Open tour']}:{}),interiors:group==='fisher'?interiors.map(i=>i.publicPath):null}))),'.json');
   if(route.startsWith('/tour/')){
     const page=pages.find(p=>p.publicPath===route.replace(/\/$/,''));
     if(!page)return fail(404);
+    if(page.group==='folios')return send(shellFor(page,url.searchParams,editionPage));
     if(Object.hasOwn(extensionMounts,page.group))return send(editionPage(page,url.searchParams));
     return send(framePage(page));
   }
@@ -123,7 +134,7 @@ const server = createServer(async (req,res)=>{
   const slug=route.split('/')[1];
   if(route==='/ink/')return fail(302,{Location:projects.find(p=>p.group==='ink').publicPath});
   if(route==='/the-canyon-house/tour'||route==='/the-canyon-house/tour.html')return send(await raw('the-canyon-house/tour.html'));
-  const mounts={...extensionMounts,'residence-1':'one','residence-2':'two','localfonts':'fonts','visits':'visits'};
+  const mounts={...extensionMounts,'folio-media':'folios','residence-1':'one','residence-2':'two','localfonts':'fonts','visits':'visits'};
   let relative;
   if(slugs.includes(slug))relative='www/'+slug+'/index.html';
   else if(Object.hasOwn(mounts,slug))relative=mounts[slug]+route.slice(1+slug.length);

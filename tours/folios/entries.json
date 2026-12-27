@@ -1,0 +1,110 @@
+[
+  {
+    "index": 20,
+    "id": "24_dana",
+    "original": "https://www.omnyalab.com/work/dana",
+    "title": "Villa Nériva",
+    "subtitle": "Island retreat",
+    "description": "From the white shore, a curved pool leads into a villa of coral stone. Inside, the blue floor and quartzite island catch the light from above.",
+    "cover": "/projects/24_dana/dana_cover_mobile.webp",
+    "images": 13,
+    "clips": 0,
+    "titleCard": null
+  },
+  {
+    "index": 21,
+    "id": "07_elvira_dubai",
+    "original": "https://www.omnyalab.com/work/elvira-dubai",
+    "title": "Passage Auriol",
+    "subtitle": "Lobby & lounge",
+    "description": "",
+    "cover": "/projects/07_elvira_dubai/elvira_dubai_cover_mobile.webp",
+    "images": 5,
+    "clips": 1,
+    "titleCard": [
+      3.15,
+      46.76
+    ]
+  },
+  {
+    "index": 22,
+    "id": "16_samar",
+    "original": "https://www.omnyalab.com/work/samar",
+    "title": "Tour Miralac",
+    "subtitle": "Marina tower",
+    "description": "Follow the path from the boat to the apartment. By dusk, the curve of the waterfront reappears in the line of the terrace.",
+    "cover": "/projects/16_samar/samar_cover_mobile.webp",
+    "images": 23,
+    "clips": 1,
+    "titleCard": [
+      0,
+      39.7
+    ]
+  },
+  {
+    "index": 23,
+    "id": "18_residence_77",
+    "original": "https://www.omnyalab.com/work/burtville",
+    "title": "Rives de Solane",
+    "subtitle": "Lagoon residences",
+    "description": "Three stepped towers face the lagoon. The views follow the light from the entrance under the palms to the pool after dark.",
+    "cover": "/projects/18_residence_77/residence_77_cover_mobile.webp",
+    "images": 5,
+    "clips": 0,
+    "titleCard": null
+  },
+  {
+    "index": 24,
+    "id": "02_villa_cape_town",
+    "original": "https://www.omnyalab.com/work/villa-cape-town",
+    "title": "Villa Serralba",
+    "subtitle": "Oceanfront villa",
+    "description": "",
+    "cover": "/projects/02_villa_cape_town/villa_cape_town_cover_mobile.webp",
+    "images": 8,
+    "clips": 3,
+    "titleCard": null
+  },
+  {
+    "index": 25,
+    "id": "03_ca_dei_colli",
+    "original": "https://www.omnyalab.com/work/ca-dei-colli",
+    "title": "Casa Vineluce",
+    "subtitle": "Vineyard retreat",
+    "description": "",
+    "cover": "/projects/03_ca_dei_colli/ca_dei_colli_cover_mobile.webp",
+    "images": 8,
+    "clips": 1,
+    "titleCard": [
+      0,
+      46.85
+    ]
+  },
+  {
+    "index": 26,
+    "id": "04_forest_house",
+    "original": "https://www.omnyalab.com/work/forest-house",
+    "title": "Haus Tannenruh",
+    "subtitle": "Woodland house",
+    "description": "",
+    "cover": "/projects/04_forest_house/forest_house_cover_mobile.webp",
+    "images": 8,
+    "clips": 0,
+    "titleCard": null
+  },
+  {
+    "index": 27,
+    "id": "11_naoshima_house",
+    "original": "https://www.omnyalab.com/work/naoshima-house",
+    "title": "Haus Steinbucht",
+    "subtitle": "House on the shore",
+    "description": "",
+    "cover": "/projects/11_naoshima_house/naoshima_house_cover_mobile.webp",
+    "images": 7,
+    "clips": 1,
+    "titleCard": [
+      3.3,
+      37.33
+    ]
+  }
+]

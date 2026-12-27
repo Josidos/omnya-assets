@@ -33,6 +33,7 @@ footer{margin-top:auto;padding-top:19px;display:flex;justify-content:space-betwe
 @media(max-width:760px){main{display:block}.hero{position:relative;height:46svh;min-height:310px}.top{top:22px}.top svg{width:28px}.caption{bottom:22px}h1{font-size:clamp(35px,9.8vw,58px);margin:10px 0 16px}.launch{padding-top:12px}.panel{min-height:0;padding:26px 23px}.head{padding-bottom:15px}nav a{gap:15px;padding:12px 0}nav img{width:60px;height:43px}.name{font-size:19px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .word{font:normal 25px/1 Georgia,serif;letter-spacing:-.04em;text-transform:none}.word span{display:block;font:500 10px/1.3 system-ui;letter-spacing:.1em;margin-top:5px}.top.label{gap:12px}.top svg{height:36px}.name{overflow-wrap:anywhere}
+.lang{display:flex;gap:6px;margin-bottom:15px;justify-content:flex-end}.lang a{font:600 11px Arial;letter-spacing:.06em;border-radius:3px;padding:9px 11px}.lang a:hover{background:#dcddd4}.lang a[aria-current=page]{color:#fff;background:#233b31}
 </style>
 </head>
 <body>
@@ -52,6 +53,8 @@ footer{margin-top:auto;padding-top:19px;display:flex;justify-content:space-betwe
 <script type="module">
 const get=q=>document.querySelector(q);
 const page=await fetch('/projects.json').then(r=>r.json());
+const edition=page.length>0 && page.every(p=>p.folio);
+const show=Number(new URL(location.href).searchParams.get('show'));
 const pad=n=>String(n).padStart(2,'0');
 get('#total').textContent=pad(page.length)+' / '+(page.length===1?'TOUR':'TOURS');
 const interiors=page.find(p=>p.interiors)?.interiors;
@@ -62,10 +65,30 @@ let preference='de';
 try{preference=localStorage.getItem('swisseroo.14-19.language')||'de'}catch{}
 const ui=['de','fr','it','en'].includes(choice)?choice:preference;
 const column=['de','fr','it'].indexOf(ui);
+let folioPreference='de';
+try {folioPreference=localStorage.getItem('swisseroo.20-27.language')||'de'}catch{}
+const languages=['de','fr','it','en'];
+const selection=languages.includes(choice)?choice:languages.includes(folioPreference)?folioPreference:'de';
+const languageIndex=languages.indexOf(selection);
+if(edition){
+  document.documentElement.lang=selection==='de'?'de-CH':selection;
+  get('#total').textContent=pad(page.length)+' / '+['Projekte','Projets','Progetti','Projects'][languageIndex].toUpperCase();
+  get('nav').setAttribute('aria-label',['Projekt in neuem Tab öffnen','Ouvrir le projet dans un nouvel onglet','Apri il progetto in una nuova scheda','Open project in a new tab'][languageIndex]);
+  const bar=document.createElement('div');bar.className='lang';
+  languages.forEach((lang,i)=>{
+    const a=document.createElement('a');a.lang=lang;a.textContent=lang.toUpperCase();a.title=['Deutsch','Français','Italiano','English'][i];
+    a.href='?lang='+lang+(show?'&show='+show:'');
+    a.setAttribute('aria-current',lang===selection?'page':'false');
+    a.onclick=()=>{try{localStorage.setItem('swisseroo.20-27.language',lang)}catch{}};
+    bar.append(a)
+  });
+  get('.head').before(bar);
+}
 let active;
 for(const [i,p] of page.entries()){
-  if(p.localized&&column>=0)p.subtitle=p.localized[column];
-  if(p.localized&&choice)p.path+='?lang='+encodeURIComponent(ui);
+  const idx=p.folio?(languageIndex===3?-1:languageIndex):column;
+  if(p.localized&&idx>=0)p.subtitle=p.localized[idx];
+  if(p.folio)p.path+='?lang='+selection;else if(p.localized&&choice)p.path+='?lang='+encodeURIComponent(ui);
   const link=document.createElement('a');
   link.target='_blank';link.rel='noopener';link.href=p.path;
   const img=new Image();img.alt='';img.decoding='async';img.src=p.image;
@@ -76,7 +99,7 @@ for(const [i,p] of page.entries()){
   function show(){
     if(active===link)return;
     active?.removeAttribute('data-active');active=link;link.dataset.active='';
-    get('.launch').firstChild.data=(p.localized&&column>=0?p.open[column]:'Open tour');get('#hero').href=p.path;get('#sub').textContent=pad(p.index)+'   /   '+p.subtitle;get('#title').textContent=p.title;
+    get('.launch').firstChild.data=(p.localized&&idx>=0?p.open[idx]:p.folio?'Explore project':'Open tour');get('#hero').href=p.path;get('#sub').textContent=pad(p.index)+'   /   '+p.subtitle;get('#title').textContent=p.title;
     const photo=img.cloneNode();
     const ready=()=>{
       if(active!==link)return;
@@ -88,7 +111,7 @@ for(const [i,p] of page.entries()){
   }
   link.addEventListener('focus',show);
   link.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')show()});
-  if(!i)show();
+  if(!i||p.index===Number(new URL(location.href).searchParams.get('show')))show();
 }
 if(!page.length)get('#title').textContent='No local tours installed';
 </script>
