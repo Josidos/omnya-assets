@@ -1,0 +1,390 @@
+[
+  {
+    "id": "17_the_townhall",
+    "title": "The Townhall",
+    "slug": "the-townhall",
+    "category": "luxury",
+    "film": true,
+    "featured": true,
+    "cover": {
+      "src": "/projects/17_the_townhall/the_townhall_cover.webp",
+      "mobile": "/projects/17_the_townhall/the_townhall_cover_mobile.webp",
+      "w": 2400,
+      "h": 1600,
+      "orientation": "horizontal"
+    },
+    "gallery": [
+      {
+        "src": "/projects/17_the_townhall/the_townhall_gallery_01.webp",
+        "mobile": "/projects/17_the_townhall/the_townhall_gallery_01_mobile.webp",
+        "w": 2400,
+        "h": 1600,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/17_the_townhall/the_townhall_gallery_02.webp",
+        "mobile": "/projects/17_the_townhall/the_townhall_gallery_02_mobile.webp",
+        "w": 2400,
+        "h": 1610,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/17_the_townhall/the_townhall_gallery_03.webp",
+        "mobile": "/projects/17_the_townhall/the_townhall_gallery_03_mobile.webp",
+        "w": 2400,
+        "h": 1610,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/17_the_townhall/the_townhall_gallery_04.webp",
+        "mobile": "/projects/17_the_townhall/the_townhall_gallery_04_mobile.webp",
+        "w": 2048,
+        "h": 1360,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/17_the_townhall/the_townhall_gallery_05.webp",
+        "mobile": "/projects/17_the_townhall/the_townhall_gallery_05_mobile.webp",
+        "w": 2048,
+        "h": 1360,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/17_the_townhall/the_townhall_gallery_06.webp",
+        "mobile": "/projects/17_the_townhall/the_townhall_gallery_06_mobile.webp",
+        "w": 2400,
+        "h": 1610,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/17_the_townhall/the_townhall_gallery_07.webp",
+        "mobile": "/projects/17_the_townhall/the_townhall_gallery_07_mobile.webp",
+        "w": 2400,
+        "h": 1610,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/17_the_townhall/the_townhall_gallery_08.webp",
+        "mobile": "/projects/17_the_townhall/the_townhall_gallery_08_mobile.webp",
+        "w": 2048,
+        "h": 1360,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/17_the_townhall/the_townhall_gallery_09.webp",
+        "mobile": "/projects/17_the_townhall/the_townhall_gallery_09_mobile.webp",
+        "w": 2048,
+        "h": 1360,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/17_the_townhall/the_townhall_gallery_10.webp",
+        "mobile": "/projects/17_the_townhall/the_townhall_gallery_10_mobile.webp",
+        "w": 2400,
+        "h": 1610,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/17_the_townhall/the_townhall_gallery_11.webp",
+        "mobile": "/projects/17_the_townhall/the_townhall_gallery_11_mobile.webp",
+        "w": 2400,
+        "h": 1610,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/17_the_townhall/the_townhall_gallery_12.webp",
+        "mobile": "/projects/17_the_townhall/the_townhall_gallery_12_mobile.webp",
+        "w": 2400,
+        "h": 1610,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/17_the_townhall/the_townhall_gallery_13.webp",
+        "mobile": "/projects/17_the_townhall/the_townhall_gallery_13_mobile.webp",
+        "w": 2048,
+        "h": 1360,
+        "orientation": "horizontal"
+      }
+    ],
+    "videos": [
+      {
+        "desktop": "/projects/17_the_townhall/the_townhall_video_01_1080.mp4",
+        "mobile": "/projects/17_the_townhall/the_townhall_video_01_720.mp4",
+        "poster": "/projects/17_the_townhall/the_townhall_video_01_poster.webp"
+      }
+    ],
+    "description": "The old town hall of Vidor, in the Prosecco hills, is becoming a five-star boutique hotel, and we made 14 images and a film that show it already finished.",
+    "descriptionIt": "L’ex municipio di Vidor, sulle colline del Prosecco, sta diventando un boutique hotel cinque stelle, e abbiamo fatto 14 immagini e un video che lo mostrano già finito."
+  },
+  {
+    "id": "01_penthouse_dubai",
+    "title": "Penthouse Dubai",
+    "category": "luxury",
+    "cover": {
+      "src": "/projects/01_penthouse_dubai/penthouse_dubai_cover.webp",
+      "mobile": "/projects/01_penthouse_dubai/penthouse_dubai_cover_mobile.webp",
+      "w": 1536,
+      "h": 2752,
+      "orientation": "vertical"
+    },
+    "gallery": [
+      {
+        "src": "/projects/01_penthouse_dubai/penthouse_dubai_gallery_01.webp",
+        "mobile": "/projects/01_penthouse_dubai/penthouse_dubai_gallery_01_mobile.webp",
+        "w": 5504,
+        "h": 3072,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/01_penthouse_dubai/penthouse_dubai_gallery_02.webp",
+        "mobile": "/projects/01_penthouse_dubai/penthouse_dubai_gallery_02_mobile.webp",
+        "w": 5504,
+        "h": 3072,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/01_penthouse_dubai/penthouse_dubai_gallery_03.webp",
+        "mobile": "/projects/01_penthouse_dubai/penthouse_dubai_gallery_03_mobile.webp",
+        "w": 3840,
+        "h": 2160,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/01_penthouse_dubai/penthouse_dubai_gallery_04.webp",
+        "mobile": "/projects/01_penthouse_dubai/penthouse_dubai_gallery_04_mobile.webp",
+        "w": 3840,
+        "h": 2160,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/01_penthouse_dubai/penthouse_dubai_gallery_05.webp",
+        "mobile": "/projects/01_penthouse_dubai/penthouse_dubai_gallery_05_mobile.webp",
+        "w": 5504,
+        "h": 3072,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/01_penthouse_dubai/penthouse_dubai_gallery_06.webp",
+        "mobile": "/projects/01_penthouse_dubai/penthouse_dubai_gallery_06_mobile.webp",
+        "w": 3840,
+        "h": 2160,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/01_penthouse_dubai/penthouse_dubai_gallery_07.webp",
+        "mobile": "/projects/01_penthouse_dubai/penthouse_dubai_gallery_07_mobile.webp",
+        "w": 5504,
+        "h": 3072,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/01_penthouse_dubai/penthouse_dubai_gallery_08.webp",
+        "mobile": "/projects/01_penthouse_dubai/penthouse_dubai_gallery_08_mobile.webp",
+        "w": 3840,
+        "h": 2160,
+        "orientation": "horizontal"
+      }
+    ],
+    "videos": [
+      {
+        "desktop": "/projects/01_penthouse_dubai/penthouse_dubai_video_01_1080.mp4",
+        "mobile": "/projects/01_penthouse_dubai/penthouse_dubai_video_01_720.mp4",
+        "poster": "/projects/01_penthouse_dubai/penthouse_dubai_video_01_poster.webp"
+      },
+      {
+        "desktop": "/projects/01_penthouse_dubai/penthouse_dubai_video_02_1080.mp4",
+        "mobile": "/projects/01_penthouse_dubai/penthouse_dubai_video_02_720.mp4",
+        "poster": "/projects/01_penthouse_dubai/penthouse_dubai_video_02_poster.webp"
+      }
+    ],
+    "featured": true,
+    "description": "A penthouse in Dubai designed by Davide Algranti, whose renders still looked like renders, so in two days we turned them into 9 images and 2 films that look photographed.",
+    "descriptionIt": "Un attico a Dubai progettato da Davide Algranti, i cui render sembravano ancora render, così in due giorni li abbiamo trasformati in 9 immagini e 2 video che sembrano fotografie."
+  },
+  {
+    "id": "05_corfu_resort",
+    "title": "Hygeia Grove",
+    "slug": "hygeia-grove",
+    "category": "luxury",
+    "cover": {
+      "src": "/projects/05_corfu_resort/corfu_resort_cover.webp",
+      "mobile": "/projects/05_corfu_resort/corfu_resort_cover_mobile.webp",
+      "w": 1344,
+      "h": 752,
+      "orientation": "horizontal"
+    },
+    "gallery": [
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_01.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_01_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_02.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_02_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_03.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_03_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_04.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_04_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_05.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_05_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_06.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_06_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_07.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_07_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_08.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_08_mobile.webp",
+        "w": 1920,
+        "h": 1074,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_09.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_09_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_10.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_10_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_11.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_11_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_12.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_12_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_13.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_13_mobile.webp",
+        "w": 1920,
+        "h": 1072,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_14.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_14_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_15.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_15_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_16.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_16_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_17.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_17_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_18.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_18_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_19.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_19_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_20.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_20_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_21.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_21_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_22.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_22_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      },
+      {
+        "src": "/projects/05_corfu_resort/corfu_resort_gallery_23.webp",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_gallery_23_mobile.webp",
+        "w": 1344,
+        "h": 752,
+        "orientation": "horizontal"
+      }
+    ],
+    "videos": [
+      {
+        "desktop": "/projects/05_corfu_resort/corfu_resort_video_01_1080.mp4",
+        "mobile": "/projects/05_corfu_resort/corfu_resort_video_01_720.mp4",
+        "poster": "/projects/05_corfu_resort/corfu_resort_video_01_poster.webp"
+      }
+    ],
+    "featured": true,
+    "description": "A resort on Corfu that existed only on paper, which the architect presented with 24 images and a 90-second film before the first stone was laid, and now the works have started.",
+    "descriptionIt": "Un resort a Corfù che esisteva solo sulla carta, che l’architetto ha presentato con 24 immagini e un video di 90 secondi prima di posare la prima pietra, e ora il cantiere è partito."
+  }
+]

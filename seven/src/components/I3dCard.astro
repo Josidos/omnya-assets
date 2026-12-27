@@ -1,0 +1,71 @@
+---
+// An interactive 3D in the work grids (8/11): looks like a project card, but the
+// picture is a moving preview, it carries an "Interactive 3D" badge and opens the live 3D.
+import Arrow from './Arrow.astro';
+import { t, langFromPath } from '../i18n';
+import type { I3Id } from '../lib/data';
+
+interface Props {
+  id: I3Id;
+  slot: number;
+  kind?: 'pcard' | 'wcard';
+  shape?: string;
+  ar?: string;
+  badge?: 'pill' | 'round';
+  /** First card on screen: its picture loads right away; the others only when you scroll near them (9/12). */
+  eager?: boolean;
+}
+const { id, slot, kind = 'pcard', shape, ar = '16 / 10', badge = 'round', eager = false } = Astro.props;
+const lang = langFromPath(Astro.url.pathname);
+const T = t(lang);
+const I = T.i3d;
+const it = I.items[id];
+const media = {
+  house: { href: `${lang === 'it' ? '/it' : ''}/demo/hold-to-build/`, video: '/interactive/house.mp4', videoM: '/interactive/house-m.mp4', pic: '/interactive/house', cat: 'luxury' },
+  tower: { href: `${lang === 'it' ? '/it' : ''}/demo/choose-your-floor/`, video: '/interactive/tower.mp4', videoM: '/interactive/tower-m.mp4', pic: '/interactive/tower', cat: 'real-estate' },
+  towers: { href: `${lang === 'it' ? '/it' : ''}/demo/choose-your-view/`, video: '/interactive/towers.mp4', videoM: '/interactive/towers-m.mp4', pic: '/interactive/towers', cat: 'real-estate' },
+  stadium: { href: `${lang === 'it' ? '/it' : ''}/demo/choose-your-seat/`, video: '/interactive/stadium.mp4', videoM: '/interactive/stadium-m.mp4', pic: '/interactive/stadium', cat: 'real-estate' },
+  // 25/11 (Nico): the two new towers, Burj Al Waha (glass, Dubai Hills golf) and Æther (the split tower of the ads)
+  waha: { href: `${lang === 'it' ? '/it' : ''}/demo/burj-al-waha/`, video: '/interactive/waha.mp4', videoM: '/interactive/waha-m.mp4', pic: '/interactive/waha', cat: 'real-estate' },
+  aether: { href: `${lang === 'it' ? '/it' : ''}/demo/aether/`, video: '/interactive/aether.mp4', videoM: '/interactive/aether-m.mp4', pic: '/interactive/aether', cat: 'real-estate' },
+  // 25/11 (Nico): the Riyadh mega project, Burj Al Ballur (views page like the three towers, purple)
+  ballur: { href: `${lang === 'it' ? '/it' : ''}/demo/burj-al-ballur/`, video: '/interactive/ballur.mp4', videoM: '/interactive/ballur-m.mp4', pic: '/interactive/ballur', cat: 'real-estate' },
+  // 9/12 (Nico): the two newest, Alta Selva (the forest tower with the penthouses) and Marina Wave (the condo that opens)
+  altaselva: { href: `${lang === 'it' ? '/it' : ''}/demo/alta-selva/`, video: '/interactive/altaselva.mp4', videoM: '/interactive/altaselva-m.mp4', pic: '/interactive/altaselva', cat: 'real-estate' },
+  marina: { href: `${lang === 'it' ? '/it' : ''}/demo/marina-wave/`, video: '/interactive/marina.mp4', videoM: '/interactive/marina-m.mp4', pic: '/interactive/marina', cat: 'real-estate' },
+  // 10/12 (Nico): Casa Cresta, live like Marina Wave, in the stadium's place on the home
+  cresta: { href: `${lang === 'it' ? '/it' : ''}/demo/casa-cresta/`, video: '/interactive/cresta.mp4', videoM: '/interactive/cresta-m.mp4', pic: '/interactive/cresta', cat: 'luxury' },
+}[id];
+---
+
+<a href={media.href} data-astro-reload class:list={['pcard', kind, 'i3card']} data-slot={slot} data-o="horizontal" data-cat={media.cat} data-shape={shape} data-cursor={I.try}>
+  <div class="pcard__media">
+    <div class="frame pcard__frame" style={`--ar: ${ar}`}>
+      <div class="frame__in">
+        {/* 9/11: like the hero, a sharp picture is always there underneath, and the moving preview fades in on top once it plays */}
+        <img class="i3card__pic" src={`${media.pic}-1600.webp`} srcset={`${media.pic}-800.webp 800w, ${media.pic}-1600.webp 1600w`} sizes="(min-width: 900px) 58vw, 100vw" width="1600" height="900" alt={it.alt} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+        <video class="i3card__vid" muted playsinline loop preload="none" aria-hidden="true" data-lazyvideo>
+          <source src={media.videoM} type="video/mp4" media="(max-width: 899px)" />
+          <source src={media.video} type="video/mp4" />
+        </video>
+      </div>
+    </div>
+    {badge === 'pill' ? (
+      <span class="i3badge i3badge--pill"><i aria-hidden="true"></i>{I.badge}</span>
+    ) : (
+      <span class="i3badge i3badge--round" aria-label={I.badge}>
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <defs><path id={`i3c-${id}-${slot}`} d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0" /></defs>
+          <text><textPath href={`#i3c-${id}-${slot}`} textLength="236" lengthAdjust="spacing">{I.ring}</textPath></text>
+        </svg>
+        <b>3D</b>
+      </span>
+    )}
+    {/* like "View" on the other cards: the desktop cursor says it, on phones the circle shows mid-screen */}
+    <span class="pcard__view i3card__view" aria-hidden="true"><span>{I.try}</span></span>
+  </div>
+  <div class="pcard__cap">
+    <span class="pcard__title">{it.name}<Arrow diag class="pcard__arrow" /></span>
+    <span class="i3card__text">{it.text}</span>
+  </div>
+</a>

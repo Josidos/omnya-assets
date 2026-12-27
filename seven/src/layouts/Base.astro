@@ -1,0 +1,186 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import Preloader from '../components/Preloader.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { sampleLinks } from '../lib/contact';
+import { t, langFromPath, localize, langs } from '../i18n';
+import { alt } from '../lib/alts';
+import { projects } from '../lib/data';
+import { contact } from '../lib/contact';
+import '../styles/global.css';
+
+interface Props {
+  page: string;
+  title?: string;
+  /** Full <title> for search, used as is (keyword-led); the visible page titles stay untouched. */
+  seoTitle?: string;
+  description?: string;
+  /** Social preview, 1200x630 (generated in public/og by scripts/make-og.mjs). */
+  og?: string;
+  ogAlt?: string;
+  footer?: boolean;
+  /** The funnel pages from the reels (5/11: /the-tower-blueprint) open without the site header. */
+  header?: boolean;
+  /** Pages people reach only after paying (thank-you pages) stay out of search. */
+  noindex?: boolean;
+  /** Where the WhatsApp button and the WhatsApp link in the footer go on this page, when it is not the plain project
+      message (10/11: after a payment they open a help message about what was bought, see views/Thanks.astro). */
+  wa?: string;
+  /** 6/12 (Nico, ID): pages written for one market only (the Dubai search pages) exist in English alone: no Italian
+      alternate in the head, and the IT link in the header goes to the Italian home instead of a missing page. */
+  onlyLang?: 'en' | 'it';
+}
+const lang = langFromPath(Astro.url.pathname);
+const T = t(lang);
+const defaultOgAlt = `Omnya Lab, ${alt(projects.find((p) => p.id === '01_penthouse_dubai')!, lang)}`;
+// 9/11: the main pages each have their own share image (made by scripts/make-og-pages.py), the rest keep the general one
+const sectionOg = (() => {
+  const m = Astro.url.pathname.replace(/\/$/, '').match(/^(?:\/it)?\/(work|pricing|studio|learn|contact)$/);
+  return m ? `/og/page-${m[1]}${lang === 'it' ? '-it' : ''}.jpg` : '/og/omnya-lab.jpg';
+})();
+const { page, title, seoTitle, description = T.siteDescription, og = sectionOg, ogAlt = defaultOgAlt, footer = true, header = true, noindex = false, wa, onlyLang } = Astro.props;
+const fullTitle = seoTitle ?? (title ? `${title} | Omnya Lab` : T.siteTitle);
+const path = Astro.url.pathname;
+const canonical = new URL(localize(path, lang), Astro.site);
+const ogImage = new URL(og, Astro.site);
+const links = sampleLinks(lang);
+// Structured data: who the studio is, for Google's knowledge panel and rich results (8/11)
+const site = Astro.site!.origin;
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'ProfessionalService',
+      '@id': `${site}/#studio`,
+      name: 'Omnya Lab',
+      alternateName: 'Omnya',
+      url: `${site}/`,
+      logo: `${site}/apple-touch-icon.png`,
+      image: `${site}/og/omnya-lab.jpg`,
+      description: T.siteDescription,
+      email: contact.email,
+      telephone: contact.phoneHref.replace('tel:', ''),
+      vatID: `IT${contact.vat}`,
+      priceRange: '€€',
+      areaServed: 'Worldwide',
+      knowsAbout: T.seo.knowsAbout,
+      founder: { '@type': 'Person', name: 'Nicola Ghizzo', jobTitle: 'Founder and Creative Director', sameAs: [contact.linkedin] },
+      sameAs: [contact.instagram, contact.linkedinCompany, contact.facebook, contact.threads],
+      // 6/12 (Nico): one studio in Venice, no office or studio in Dubai
+      address: { '@type': 'PostalAddress', addressLocality: 'Venezia', addressRegion: 'Veneto', addressCountry: 'IT' },
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${site}/#website`,
+      url: `${site}/`,
+      name: 'Omnya Lab',
+      inLanguage: ['en', 'it'],
+      publisher: { '@id': `${site}/#studio` },
+    },
+  ],
+};
+---
+
+<!doctype html>
+<html lang={T.htmlLang} dir={lang === 'ar' ? 'rtl' : undefined} data-page={page} data-lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="facebook-domain-verification" content="e3c04dv00p4hy9fk3oea0l7lgfgqtt" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {page !== '404' && <link rel="canonical" href={canonical} />}
+    <meta name="theme-color" content="#EDEAE4" />
+    {page !== '404' && lang !== 'ar' && langs.filter((l) => !onlyLang || l === onlyLang).map((l) => <link rel="alternate" hreflang={l} href={new URL(localize(path, l), Astro.site)} />)}
+    {page !== '404' && lang !== 'ar' && <link rel="alternate" hreflang="x-default" href={new URL(localize(path, 'en'), Astro.site)} />}
+    <!-- browsers take the last icon that fits: SVG after PNG, the dark tab variant last -->
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon-dark.svg" media="(prefers-color-scheme: dark)" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Omnya Lab" />
+    <meta property="og:locale" content={T.ogLocale} />
+    <meta property="og:locale:alternate" content={lang === 'en' ? 'it_IT' : 'en_US'} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:secure_url" content={ogImage} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={ogAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={ogAlt} />
+    <script is:inline>
+      // 10/11 (Nico): which reel brought this visit. The bot's links carry the reel's code (?ig=<code>; ?reel=<code> or
+      // #ig=<code> are read too). It is kept in this browser (localStorage omnya-ig,
+      // with the day in omnya-ig-at) and /go/<product> adds it to the Stripe link as client_reference_id=ig_<code>.
+      // 10/12 (Nico, euro per reel): also a cookie omnya_ig for 30 days, so the checkout inside the watch pages
+      // (api/embed-checkout.js) and the opt-in (api/optin.js) see it too: Stripe keeps it on the payment as metadata.reel.
+      (function () { try { var q = new URLSearchParams(location.search), c = q.get('ig') || q.get('reel') || (location.hash.match(/[#&]ig=([^&]+)/) || [])[1] || ''; c = c.replace(/[^A-Za-z0-9_-]/g, '').slice(0, 60); if (c) { localStorage.setItem('omnya-ig', c); localStorage.setItem('omnya-ig-at', String(Date.now())); document.cookie = 'omnya_ig=' + c + '; max-age=2592000; path=/; samesite=lax' + (location.protocol === 'https:' ? '; secure' : ''); } } catch (e) {} })();
+      document.documentElement.classList.add('js');
+      // 6/12 (Nico, S3): the Arabic pages open by themselves only for phones set to Arabic, never for anyone else. The
+      // language links remember a choice (omnya-lang), so «EN» on an Arabic page keeps the visitor in English.
+      (function () { try {
+        var h = document.documentElement, p = location.pathname.replace(/\/$/, '') || '/', l = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase(), pick = localStorage.getItem('omnya-lang');
+        document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('[data-lang-link]'); if (a) try { localStorage.setItem('omnya-lang', a.getAttribute('hreflang') || 'en'); } catch (x) {} }, true);
+        if (l.slice(0, 2) !== 'ar') return;
+        h.classList.add('ar-phone');
+        if (/^\/(it|ar)(\/|$)/.test(p) || (pick && pick !== 'ar') || !/^\/(work(\/.*)?|studio|pricing|contact)?$/.test(p)) return;
+        location.replace((p === '/' ? '/ar' : '/ar' + p) + location.search + location.hash);
+      } catch (e) {} })();
+      // 20/11 (Nico): sale prices on the prices page. Black Friday until Sunday 29/11 23:59 Rome (html.px-bf), normal on
+      // Monday 30/11, Christmas look with the same prices from 1/12 to 31/12 (html.px-bf.px-xmas). ?xs=X1…X6 previews a
+      // Christmas style for the board (kept for the visit). Same rules in pages.ts (saleMode) for the page swaps.
+      (function () { try { var h = document.documentElement, n = Date.now(), xs = new URLSearchParams(location.search).get('xs'); if (xs) sessionStorage.setItem('omnya-xs', xs); xs = xs || sessionStorage.getItem('omnya-xs'); var xm = !!xs || (n >= Date.parse('2026-12-01T00:00:00+01:00') && n < Date.parse('2026-12-31T23:59:59+01:00')); if (xm || n < Date.parse('2026-11-29T23:59:59+01:00')) h.classList.add('px-bf'); if (xm) h.classList.add('px-xmas'); if (xs) h.setAttribute('data-xs', xs); } catch (e) {} })();
+      // Safety net: never leave content hidden if the app script fails.
+      setTimeout(function () { if (!window.__omApp) document.documentElement.classList.remove('js'); }, 5000);
+    </script>
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/sfprodisplay-regular.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/sfprodisplay-semibold.woff2" crossorigin />
+    <link rel="preload" as="image" href="/brand/OmnyaLab_Logo_Black.svg" fetchpriority="high" />
+    {page !== '404' && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
+    <slot name="head" />
+    <ClientRouter fallback="none" />
+  </head>
+  <body>
+    {/* 7/11, Nico: the funnel pages from the reels (no header) open straight away, without the house intro */}
+    {header && <Preloader />}
+    <div class="grain" aria-hidden="true" transition:persist="grain"></div>
+
+    {header && <Header page={page} onlyLang={onlyLang} />}
+    <main id="main">
+      <slot />
+    </main>
+    {footer && <Footer wa={wa} />}
+
+    {/* 10/11 (Nico): the free image sheet is no longer in the pages: "Get a free image" became "Try the free demo", a link
+        to the live demo, so nothing opens it (components/SampleSheet.astro is kept, unused) */}
+    {/* a page with its own message gets its own button: the one kept across pages (transition:persist) would carry the wrong message along */}
+    <a class="wa-fab" href={wa || links.whatsapp} target="_blank" rel="noopener" aria-label="WhatsApp" transition:persist={`fab-${lang}${wa ? '-help' : ''}`} data-fab>
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.23 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z" /></svg>
+    </a>
+    <div class="tlayer" aria-hidden="true" transition:persist="tlayer" data-tlayer></div>
+    <div class="sbar" aria-hidden="true" transition:persist="sbar" data-sbar><div class="sbar__thumb" data-sbar-thumb></div></div>
+    <div class="curtain" aria-hidden="true" transition:persist="curtain" data-curtain><div class="curtain__in"><p class="curtain__title" data-curtain-label></p><span class="curtain__line" data-curtain-line></span></div></div>
+    <div class="cursor" aria-hidden="true" transition:persist="cursor" data-cursor-el>
+      <span class="cursor__dot"></span>
+      <span class="cursor__bub"><span data-cursor-label>{T.cursor.view}</span></span>
+    </div>
+
+    <script>
+      import '../scripts/app';
+    </script>
+
+  </body>
+</html>

@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import I3dCard from '../components/I3dCard.astro';
+import { homeMix } from '../lib/data';
+import { t, langFromPath, localize } from '../i18n';
+import Duo from '../components/Duo.astro';
+import EndCta from '../components/EndCta.astro';
+
+const lang = langFromPath(Astro.url.pathname);
+const T = t(lang);
+const filters = [{ key: 'all', label: T.work.all }, ...Object.entries(T.categories).map(([key, label]) => ({ key, label }))];
+const shape = (i: number, o: string) => (o === 'vertical' || i % 4 === 1 || i % 4 === 2 ? 'tall' : i % 4 === 3 ? 'wide' : '');
+const ar = (s: string) => (s === 'tall' ? '4 / 5' : s === 'wide' ? '3 / 2' : '16 / 10');
+// 9/12 (Nico): a mix, one interactive 3D then one project, in the order of workMix (src/lib/data.ts)
+const badge = 'round';
+const items = homeMix();
+const sizes = ['(min-width: 900px) 58vw, calc(100vw - 32px)', '(min-width: 900px) 34vw, 84vw', '(min-width: 900px) 34vw, 84vw', '(min-width: 900px) 50vw, calc(100vw - 32px)'];
+---
+
+<Base page="work" title={T.work.title} seoTitle={T.seo.work.title} description={T.seo.work.description}>
+  <section class="phead wrap">
+    <div class="work__head">
+      <h1 class="t-display work__title" data-split="intro">{T.work.titleA}{' '}<span class="mute">{T.work.titleB}</span></h1>
+      <span class="pill" data-fade="0.2" data-intro>{T.work.pill}</span>
+    </div>
+    <div class="phead__meta">
+      <div class="filters" role="group" aria-label={T.work.filterLabel} data-fade data-intro>
+        {
+          filters.map((f, i) => (
+            <button type="button" data-filter={f.key} aria-pressed={i === 0 ? 'true' : 'false'}>
+              {f.label}
+            </button>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label={T.work.title}>
+    <div class="wgrid" data-wgrid>
+      {
+        items.map((it, i) => {
+          const s = shape(i, it.p ? it.p.cover.orientation : 'horizontal');
+          return it.i3 ? <I3dCard id={it.i3} slot={i % 4} kind="wcard" shape={s} ar={ar(s)} badge={badge} eager={i === 0} /> : <ProjectCard project={it.p!} slot={i % 4} sizes={sizes[i % 4]} kind="wcard" shape={s} ar={ar(s)} eager={i === 0} />;
+        })
+      }
+    </div>
+  </section>
+
+  <EndCta />
+</Base>

@@ -1,0 +1,92 @@
+---
+// F5 (6/12, Nico): one big door for projects (info@, the free demo, WhatsApp; no call: nobody booked it) and support as one small line above the legal
+// notes, because who reaches the bottom of the site almost always has a project. "Get your files again" opens the resend
+// form (api/resend.js: the files go back only to the inbox that paid). The big logo closes the page.
+import { contact, sampleLinks, demoHref } from '../lib/contact';
+import Arrow from './Arrow.astro';
+import { t, langFromPath, localize } from '../i18n';
+const lang = langFromPath(Astro.url.pathname);
+const T = t(lang);
+const F = T.footer;
+interface Props {
+  /** 10/11: a page can give its own WhatsApp message (after a payment: help with what was bought, not the free image request) */
+  wa?: string;
+}
+const wa = Astro.props.wa || sampleLinks(lang).whatsapp;
+const year = new Date().getFullYear();
+const pages = [
+  ['/work', T.nav.work],
+  ['/studio', T.nav.studio],
+  ['/pricing', T.nav.pricing],
+  ['/learn', T.nav.learn],
+  ['/contact', T.nav.contact],
+] as const;
+---
+
+<footer class="ftr" data-header="light">
+  <div class="ftr__in" data-ftr>
+    <p class="ftr__kicker"><span>{F.kickerA}</span> <span>{F.kickerB}</span></p>
+
+    <div class="ftr__top">
+      <section class="ftr__proj">
+        <h2 class="ftr__label">{F.projectQ}</h2>
+        <a class="ftr__mail" href={`mailto:${contact.email}`}><span class="u">{contact.email}</span></a>
+        <p class="ftr__lead">{F.projectP}</p>
+        <div class="ftr__acts">
+          <a class="btn btn--fill" href={demoHref(lang)} data-astro-reload>{T.cta} <Arrow /></a>
+          <a class="btn btn--light" href={wa} target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </section>
+      <div class="ftr__cols">
+        <div>
+          <h2>{F.pages}</h2>
+          <ul>{pages.map(([h, n]) => <li><a class="u" href={localize(h, lang)}>{n}</a></li>)}</ul>
+        </div>
+        <div>
+          <h2>{F.follow}</h2>
+          <ul>
+            <li><a class="u" href={contact.instagram} target="_blank" rel="noopener">Instagram</a></li>
+            <li><a class="u" href={contact.linkedin} target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>{F.studio}</h2>
+          <ul>
+            <li>{F.place}</li>
+            <li><span class="ftr__clock" data-ftr-clock></span> {F.inVenice}</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <img class="ftr__word" src="/brand/OmnyaLab_Logo_White.svg" alt="Omnya Lab" width="831" height="175" loading="lazy" decoding="async" />
+
+    <div class="ftr__bottom">
+      <span>© {year} Omnya Lab® · {F.vat} IT{contact.vat}</span>
+      <span class="ftr__legal">
+        <a class="u" href="/the-3d-future" data-astro-reload>{T.nav.club}</a>
+        <a class="u" href="/withdraw">{F.withdraw}</a>
+        <a class="u" href={localize('/privacy-policy', lang)}>{F.privacy}</a>
+        <a class="u" href={localize('/terms', lang)}>{F.terms}</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // the time in Venice
+  const venice = () => {
+    try {
+      return new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Rome', hour: '2-digit', minute: '2-digit' }).format(new Date());
+    } catch {
+      return '';
+    }
+  };
+  let timer = 0;
+  document.addEventListener('astro:page-load', () => {
+    const tick = () => document.querySelectorAll<HTMLElement>('[data-ftr-clock]').forEach((el) => (el.textContent = venice()));
+    tick();
+    window.clearInterval(timer);
+    timer = window.setInterval(tick, 20000);
+  });
+</script>

@@ -1,0 +1,162 @@
+---
+import EndCta from '../components/EndCta.astro';
+import Base from '../layouts/Base.astro';
+import Frame from '../components/Frame.astro';
+import Clip from '../components/Clip.astro';
+import Duo from '../components/Duo.astro';
+import Arrow from '../components/Arrow.astro';
+import Num from '../components/Num.astro';
+import SampleCta from '../components/SampleCta.astro';
+import { projects, slug, pad, isFilm, deliverables, href, type Project, type Still, type Clip as ClipT } from '../lib/data';
+import { t, langFromPath, localize, arOf } from '../i18n';
+import { alt } from '../lib/alts';
+import { srcset, sizes as dims } from '../lib/media';
+
+interface Props {
+  p: Project;
+}
+const { p } = Astro.props;
+const lang = langFromPath(Astro.url.pathname);
+const T = t(lang);
+const P = T.project;
+const cat = T.categories[p.category];
+const desc = lang === 'it' ? (p.descriptionIt ?? p.description) : lang === 'ar' ? arOf(p.description) : p.description;
+const altOf = (s: Still) => alt(p, lang, p.gallery.indexOf(s));
+const idx = projects.indexOf(p);
+const next = projects[(idx + 1) % projects.length];
+const film = isFilm(p);
+const filmNote = p.subtitles === false ? T.project.filmNoteMusic : T.project.filmNote;
+const { stills, films } = deliverables(p);
+const { dw, dh } = dims(p.cover);
+const nd = dims(next.cover);
+// Search snippet: the project's own description, cut at a word near 158 characters
+const snippet = (() => {
+  const d = desc ?? '';
+  if (!d) return P.description(p.title, cat);
+  if (d.length <= 158) return d;
+  const cut = d.slice(0, 158);
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:.]$/, '') + '…';
+})();
+const crumbs = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: T.seo.breadcrumbHome, item: new URL(localize('/', lang), Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: T.seo.breadcrumbWork, item: new URL(localize('/work', lang), Astro.site).href },
+    { '@type': 'ListItem', position: 3, name: p.title, item: new URL(localize(href(p), lang), Astro.site).href },
+  ],
+};
+
+// Build the page rhythm: big stills alternated with films, verticals paired.
+type Block =
+  | { kind: 'still'; still: Still; layout: string }
+  | { kind: 'pair'; stills: [Still, Still] }
+  | { kind: 'clip'; clip: ClipT };
+
+const blocks: Block[] = [];
+const layouts = ['bleed', 'right', 'inset', 'left'];
+const queue = [...p.gallery];
+const clips = [...p.videos];
+let h = 0;
+let sinceClip = 0;
+while (queue.length) {
+  const s = queue.shift()!;
+  if (s.orientation === 'vertical' && queue[0]?.orientation === 'vertical') {
+    blocks.push({ kind: 'pair', stills: [s, queue.shift()!] });
+  } else if (s.orientation === 'vertical') {
+    blocks.push({ kind: 'still', still: s, layout: 'right' });
+  } else {
+    blocks.push({ kind: 'still', still: s, layout: layouts[h++ % layouts.length] });
+  }
+  sinceClip++;
+  if (sinceClip >= 2 && clips.length) {
+    blocks.push({ kind: 'clip', clip: clips.shift()! });
+    sinceClip = 0;
+  }
+}
+clips.forEach((clip) => blocks.push({ kind: 'clip', clip }));
+
+const stillSizes: Record<string, string> = {
+  bleed: '100vw',
+  inset: '(min-width: 900px) 94vw, 92vw',
+  right: '(min-width: 900px) 56vw, 78vw',
+  left: '(min-width: 900px) 64vw, 78vw',
+};
+// Phones (9/11, Nico): horizontal stills are cut to different shapes like the home cards
+// (bleed 4:5, right 1:1, inset 3:2, left 3:4), so they need the bigger file to stay sharp
+const cropSizes: Record<string, string> = {
+  bleed: '(min-width: 900px) 100vw, 222vw',
+  inset: '(min-width: 900px) 94vw, 109vw',
+  right: '(min-width: 900px) 56vw, 139vw',
+  left: '(min-width: 900px) 64vw, 185vw',
+};
+---
+
+<Base page="project" title={p.title} seoTitle={T.seo.project(p.title)} description={snippet} og={`/og/${slug(p)}.jpg`} ogAlt={alt(p, lang)}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(crumbs)} />
+    <link rel="preload" as="image" imagesrcset={srcset(p.cover)} imagesizes="(max-width: 899px) 75vw, 100vw" fetchpriority="high" />
+  </Fragment>
+
+  <section class="phero" data-phero data-header="light" data-header-media>
+    <div class="phero__media">
+      <img src={p.cover.mobile} srcset={srcset(p.cover)} sizes="(max-width: 899px) 75vw, 100vw" width={dw} height={dh} alt={alt(p, lang)} fetchpriority="high" data-hero-img />
+    </div>
+    <div class="phero__shade"></div>
+    <div class="phero__txt">
+      <div class="phero__top">
+        <span data-fade data-intro>{cat}</span>
+      </div>
+      <h1 class="t-display phero__title" data-split="intro">{p.title}</h1>
+    </div>
+  </section>
+
+  {desc && (
+    <section class="pinfo wrap">
+      <p class="pinfo__desc t-sub" data-fade>{desc}</p>
+    </section>
+  )}
+
+  <section class="pmedia" aria-label={P.media}>
+    {
+      blocks.map((b) => {
+        if (b.kind === 'pair')
+          return (
+            <div class="pm pm--pair">
+              {b.stills.map((s) => (
+                <Frame still={s} alt={altOf(s)} sizes="(min-width: 900px) 46vw, 92vw" />
+              ))}
+            </div>
+          );
+        if (b.kind === 'clip')
+          return (
+            <div class:list={['pm', 'pm--video', film ? 'pm--inset' : 'pm--bleed']}>
+              <Clip clip={b.clip} label={`${p.title}, ${P.film}`} film={film} note={filmNote} autoplay={p.autoplay === true} />
+            </div>
+          );
+        return (
+          <div class:list={['pm', `pm--${b.layout}`]} data-crop={b.still.orientation !== 'vertical' ? '' : undefined}>
+            <Frame still={b.still} alt={altOf(b.still)} sizes={b.still.orientation !== 'vertical' ? cropSizes[b.layout] : stillSizes[b.layout]} />
+          </div>
+        );
+      })
+    }
+  </section>
+
+  <EndCta />
+
+  <a href={localize(href(next), lang)} class="next" data-plink data-cursor={T.cursor.view} aria-label={`${P.next}: ${next.title}`}>
+    <div class="frame" data-cover data-reveal>
+      <div class="frame__in">
+        <img data-src={next.cover.mobile} data-srcset={srcset(next.cover)} sizes="100vw" width={nd.dw} height={nd.dh} alt={alt(next, lang)} loading="lazy" decoding="async" />
+      </div>
+    </div>
+    <div class="next__txt">
+      <span class="t-h2 next__label" aria-hidden="true">{P.next}</span>
+      <div class="next__row">
+        <span class="t-display next__title" data-split aria-hidden="true">{next.title}</span>
+        <span class="next__arrow" aria-hidden="true"><Arrow class="next__arrow-svg" /></span>
+      </div>
+    </div>
+  </a>
+</Base>
