@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#182620">
+<title>%%TITLE%% · Swisseroo</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#182620;color:#f8f6ee;font:14px/1.25 system-ui,sans-serif;display:flex;height:100vh;height:100dvh;flex-direction:column}
+header{padding:6px clamp(8px,2vw,28px);display:flex;align-items:center;gap:clamp(7px,1.6vw,22px);background:#182620;min-height:48px}
+a,button{font:500 11px/1.15 system-ui;color:inherit;text-decoration:none;letter-spacing:.04em;cursor:pointer;border:0;background:none;padding:10px}
+header>a{display:flex;align-items:center;gap:10px;padding-left:2px}
+svg{width:18px;fill:none;stroke:currentColor;stroke-width:1.4px}
+b{font:normal 19px/1 Georgia,serif}small{color:#c3cdc6;font:500 10px/1.2 system-ui;letter-spacing:.09em}
+header>span{font:16px/1.05 Georgia,serif;flex:1}
+nav{display:flex;align-items:center}nav button{border-radius:3px;min-width:32px}
+button[aria-pressed=true],button:hover{background:#efede6;color:#182620}
+button:focus-visible,a:focus-visible{outline:2px solid #debc91}
+iframe{display:block;border:0;width:100%;flex:1;min-height:0;background:#111;opacity:0;transition:opacity 180ms}
+iframe.ready{opacity:1}
+#notice{position:absolute;z-index:2;top:62px;right:16px;max-width:min(440px,90vw);padding:16px 22px;border-radius:5px;background:#f7f5ef;color:#1b3129;box-shadow:0 2px 16px #0004}
+#status{font-size:10px;letter-spacing:.05em;padding:8px;border:1px solid #a4b9ac70;border-radius:3px}
+@media(max-width:650px){header b,header small{display:none}nav button{padding:10px 5px;min-width:29px}header{min-height:44px;padding:4px 8px}header>span{font-size:14px}#status{padding:7px 5px;letter-spacing:0;font-size:9px}}
+@media(max-width:365px){header>span{font-size:12px}header{gap:3px}}
+@media(prefers-reduced-motion:reduce){iframe{transition:none}}
+</style>
+</head>
+<body>
+<header><a id="home" href="%%BACK%%"><svg viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></svg><b>Swisseroo</b></a><small>%%ID%%</small><span>%%TITLE%%</span><button id="status">Demo</button><nav>
+<button lang="de" title="Deutsch">DE</button><button lang="fr" title="Français">FR</button><button lang="it" title="Italiano">IT</button><button lang="en" title="English">EN</button>
+</nav></header>
+<iframe title="%%TITLE%%" sandbox="allow-scripts allow-same-origin allow-forms allow-pointer-lock" allow="fullscreen; autoplay"></iframe>
+<aside id="notice" hidden role="status"></aside>
+<script src="/local/adapter.js"></script>
+</body></html>

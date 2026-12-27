@@ -2,6 +2,10 @@
 
 **Joss Schürmann** · 27 Portfolioeinträge · 26 lokal bereitgestellte Ansichten und eine externe 3D-Anprobe
 
+## Erweiterung 28–39
+
+Die [zwölf weiteren Projekte](editions/README.md) haben einen eigenen Starter, vier Sprachen und je eine technische Übergabe. Die Daten der Vorführfassung liegen separat in der privaten Ablage. Die bestehende Sammlung öffnet weiterhin die Projekte 01–27.
+
 ## Erweiterung 20–27
 
 Acht Architekturprojekte aus der vorhandenen Astro-Website mit 77 Bildmotiven und sieben Filmen. Die Projektseiten sind in Deutsch, Französisch, Italienisch und Englisch verfügbar. Deutsch öffnet sich zuerst. Die lokalen Filme verwenden die unveränderten H.264-Bildspuren ohne Ton. Die vier Präsentationen mit alten Titeln erhalten im lokalen Player eigene Titelkarten. Casa Vineluce enthält zusätzlich 19 zeitlich abgestimmte Untertitel. Der Bestand von Villa Lärchenrain bleibt unverändert.

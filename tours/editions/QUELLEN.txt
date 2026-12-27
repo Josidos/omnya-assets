@@ -1,0 +1,33 @@
+Swisseroo · Joss Schürmann
+Ausgabe 28–39 · 27.12.2026
+
+Projektseiten zum Kopieren
+
+28 · Hagwerk Seeland
+https://larkspur-fence-demo.vercel.app/
+29 · Klimaura
+https://emberline-hvac-demo.vercel.app/
+30 · Folia Noir
+https://blackline-tint-wrap-demo.vercel.app/
+31 · Lac Brillant
+https://mirrorline-detail-demo.vercel.app/
+32 · Firsthöhe
+https://halyard-roofing-demo.vercel.app/
+33 · Alpenwirbel
+https://thrillwood-park-demo.vercel.app/
+34 · Golfpark Lindenried
+https://larkhaven-golf-demo.vercel.app/
+35 · Maison Optique
+https://realestate.lynamupmedia.com/
+36 · Stromtal
+https://copperline-electric-demo.vercel.app/
+37 · Acquaviva
+https://saltmeadow-pool-demo.vercel.app/
+38 · Golfhöhe Waldrain
+https://whitlock-ridge-golf-demo.vercel.app/
+39 · Tour Auralis
+https://solenne-tower-demo.vercel.app/
+
+Begleitcode und Übergaben
+https://github.com/Josidos/omnya-assets/tree/property-originals/tours/editions
+

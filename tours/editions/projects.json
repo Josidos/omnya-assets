@@ -1,0 +1,802 @@
+[
+  {
+    "index": 28,
+    "title": "Hagwerk Seeland",
+    "slug": "hagwerk-seeland",
+    "labels": [
+      "Zaunbau und Reparatur",
+      "Clôtures et réparation",
+      "Recinzioni e riparazioni",
+      "Fences and repairs"
+    ],
+    "cover": "build/build/lg/0246.jpg",
+    "url": "https://larkspur-fence-demo.vercel.app/",
+    "sequences": [
+      {
+        "count": 246,
+        "src": "/build/build/lg/{i}.jpg?v=1791894471",
+        "stops": [
+          0,
+          62,
+          123,
+          184,
+          245
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 246,
+        "src": "/build/build/sm/{i}.jpg?v=1791894471",
+        "stops": [
+          0,
+          62,
+          123,
+          184,
+          245
+        ],
+        "w": 720,
+        "h": 1280
+      },
+      {
+        "count": 246,
+        "src": "/build/selector/lg/{i}.jpg?v=1791868686",
+        "stops": [
+          0,
+          62,
+          123,
+          184,
+          245
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 246,
+        "src": "/build/selector/sm/{i}.jpg?v=1791868686",
+        "stops": [
+          0,
+          62,
+          123,
+          184,
+          245
+        ],
+        "w": 720,
+        "h": 1280
+      },
+      {
+        "count": 185,
+        "src": "/build/repair/lg/{i}.jpg?v=1791868686",
+        "stops": [
+          0,
+          62,
+          123,
+          184
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 185,
+        "src": "/build/repair/sm/{i}.jpg?v=1791868686",
+        "stops": [
+          0,
+          62,
+          123,
+          184
+        ],
+        "w": 720,
+        "h": 1280
+      }
+    ]
+  },
+  {
+    "index": 29,
+    "title": "Klimaura",
+    "slug": "klimaura",
+    "labels": [
+      "Heizung und Raumklima",
+      "Chauffage et climatisation",
+      "Riscaldamento e clima",
+      "Heating and cooling"
+    ],
+    "cover": "img/sysHeatpump.jpg",
+    "url": "https://emberline-hvac-demo.vercel.app/",
+    "sequences": [
+      {
+        "count": 62,
+        "src": "/build/dial/{i}.jpg?v=1792161368",
+        "stops": [],
+        "w": 1280,
+        "h": 720
+      },
+      {
+        "count": 308,
+        "src": "/build/hero/lg/{i}.jpg?v=1792161401",
+        "stops": [
+          0,
+          62,
+          123,
+          184,
+          246,
+          307
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 308,
+        "src": "/build/hero/sm/{i}.jpg?v=1792161401",
+        "stops": [
+          0,
+          62,
+          123,
+          184,
+          246,
+          307
+        ],
+        "w": 720,
+        "h": 1280
+      },
+      {
+        "count": 123,
+        "src": "/build/xray/lg/{i}.jpg?v=1792159350",
+        "stops": [
+          0,
+          62,
+          122
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 123,
+        "src": "/build/xray/sm/{i}.jpg?v=1792159350",
+        "stops": [
+          0,
+          62,
+          122
+        ],
+        "w": 720,
+        "h": 1280
+      }
+    ]
+  },
+  {
+    "index": 30,
+    "title": "Folia Noir",
+    "slug": "folia-noir",
+    "labels": [
+      "Scheibentönung und Folierung",
+      "Vitres teintées et covering",
+      "Vetri oscurati e pellicole",
+      "Tint and wrap studio"
+    ],
+    "cover": "img/w3.jpg",
+    "url": "https://blackline-tint-wrap-demo.vercel.app/",
+    "sequences": [
+      {
+        "count": 308,
+        "src": "/build/wrap/lg/{i}.jpg?v=1792300179",
+        "stops": [
+          0,
+          62,
+          123,
+          184,
+          246,
+          307
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 308,
+        "src": "/build/wrap/sm/{i}.jpg?v=1792300179",
+        "stops": [
+          0,
+          62,
+          123,
+          184,
+          246,
+          307
+        ],
+        "w": 720,
+        "h": 1280
+      },
+      {
+        "count": 431,
+        "src": "/build/tint/lg/{i}.jpg?v=1792300396",
+        "stops": [
+          0,
+          62,
+          123,
+          184,
+          246,
+          308,
+          369,
+          430
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 431,
+        "src": "/build/tint/sm/{i}.jpg?v=1792300396",
+        "stops": [
+          0,
+          62,
+          123,
+          184,
+          246,
+          308,
+          369,
+          430
+        ],
+        "w": 720,
+        "h": 1280
+      }
+    ]
+  },
+  {
+    "index": 31,
+    "title": "Lac Brillant",
+    "slug": "lac-brillant",
+    "labels": [
+      "Fahrzeugpflege und Versiegelung",
+      "Soins et protection automobile",
+      "Cura e protezione auto",
+      "Car care and coating"
+    ],
+    "cover": "img/after.webp",
+    "url": "https://mirrorline-detail-demo.vercel.app/",
+    "sequences": [
+      {
+        "count": 662,
+        "src": "/build/hero/lg/{i}.webp?v=1790762512",
+        "stops": [
+          0,
+          62,
+          122,
+          182,
+          242,
+          302,
+          362,
+          422,
+          482,
+          542,
+          602,
+          661
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 662,
+        "src": "/build/hero/sm/{i}.webp?v=1790762512",
+        "stops": [
+          0,
+          62,
+          122,
+          182,
+          242,
+          302,
+          362,
+          422,
+          482,
+          542,
+          602,
+          661
+        ],
+        "w": 720,
+        "h": 1280
+      }
+    ]
+  },
+  {
+    "index": 32,
+    "title": "Firsthöhe",
+    "slug": "firsthohe",
+    "labels": [
+      "Dachsanierung in Etappen",
+      "Rénovation de toiture",
+      "Rifacimento del tetto",
+      "Roof restoration"
+    ],
+    "cover": "img/ba_after_lg.webp",
+    "url": "https://halyard-roofing-demo.vercel.app/",
+    "sequences": [
+      {
+        "count": 62,
+        "src": "/build/storm/lg/{i}.jpg?v=1790766564",
+        "stops": [
+          0,
+          61
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 62,
+        "src": "/build/storm/sm/{i}.jpg?v=1790766564",
+        "stops": [
+          0,
+          61
+        ],
+        "w": 720,
+        "h": 1280
+      },
+      {
+        "count": 236,
+        "src": "/build/tearoff/lg/{i}.jpg?v=1790766564",
+        "stops": [
+          0,
+          78,
+          157,
+          235
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 236,
+        "src": "/build/tearoff/sm/{i}.jpg?v=1790766564",
+        "stops": [
+          0,
+          78,
+          157,
+          235
+        ],
+        "w": 720,
+        "h": 1280
+      },
+      {
+        "count": 332,
+        "src": "/build/shingles/lg/{i}.jpg?v=1790790378",
+        "stops": [
+          0,
+          78,
+          130,
+          191,
+          270,
+          331
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 325,
+        "src": "/build/shingles/sm/{i}.jpg?v=1790790378",
+        "stops": [
+          0,
+          78,
+          122,
+          184,
+          262,
+          324
+        ],
+        "w": 720,
+        "h": 1280
+      },
+      {
+        "count": 79,
+        "src": "/build/reveal/lg/{i}.jpg?v=1790766564",
+        "stops": [
+          0,
+          78
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 79,
+        "src": "/build/reveal/sm/{i}.jpg?v=1790766564",
+        "stops": [
+          0,
+          78
+        ],
+        "w": 720,
+        "h": 1280
+      },
+      {
+        "count": 281,
+        "src": "/build/layers/lg/{i}.jpg?v=1790766564",
+        "stops": [
+          0,
+          62,
+          140,
+          218,
+          280
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 281,
+        "src": "/build/layers/sm/{i}.jpg?v=1790766564",
+        "stops": [
+          0,
+          62,
+          140,
+          218,
+          280
+        ],
+        "w": 720,
+        "h": 1280
+      }
+    ]
+  },
+  {
+    "index": 33,
+    "title": "Alpenwirbel",
+    "slug": "alpenwirbel",
+    "labels": [
+      "Freizeitpark und Fahrten",
+      "Parc et attractions",
+      "Parco e attrazioni",
+      "Park and rides"
+    ],
+    "cover": "rides/red-fury.jpg",
+    "url": "https://thrillwood-park-demo.vercel.app/",
+    "sequences": [
+      {
+        "count": 216,
+        "src": "/build/coaster/lg/{i}.jpg?v=1791599633",
+        "stops": [
+          0,
+          40,
+          80,
+          120,
+          168,
+          215
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 216,
+        "src": "/build/coaster/sm/{i}.jpg?v=1791599633",
+        "stops": [
+          0,
+          40,
+          80,
+          120,
+          168,
+          215
+        ],
+        "w": 720,
+        "h": 1280
+      },
+      {
+        "count": 199,
+        "src": "/build/slide/lg/{i}.jpg?v=1791599633",
+        "stops": [
+          0,
+          78,
+          118,
+          158,
+          198
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 199,
+        "src": "/build/slide/sm/{i}.jpg?v=1791599633",
+        "stops": [
+          0,
+          78,
+          118,
+          158,
+          198
+        ],
+        "w": 720,
+        "h": 1280
+      },
+      {
+        "count": 122,
+        "src": "/build/finale/lg/{i}.jpg?v=1791599633",
+        "stops": [
+          0,
+          60,
+          121
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 122,
+        "src": "/build/finale/sm/{i}.jpg?v=1791599633",
+        "stops": [
+          0,
+          60,
+          121
+        ],
+        "w": 720,
+        "h": 1280
+      },
+      {
+        "count": 121,
+        "src": "/build/arrival/lg/{i}.jpg?v=1791599633",
+        "stops": [
+          0,
+          40,
+          80,
+          120
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 121,
+        "src": "/build/arrival/sm/{i}.jpg?v=1791599633",
+        "stops": [
+          0,
+          40,
+          80,
+          120
+        ],
+        "w": 720,
+        "h": 1280
+      }
+    ]
+  },
+  {
+    "index": 34,
+    "title": "Golfpark Lindenried",
+    "slug": "golfpark-lindenried",
+    "labels": [
+      "Platzrundflug und Startzeiten",
+      "Survol et départs",
+      "Sorvolo e partenze",
+      "Course flyover and tee times"
+    ],
+    "cover": "img/aerial.jpg",
+    "url": "https://larkhaven-golf-demo.vercel.app/",
+    "sequences": [
+      {
+        "count": 595,
+        "src": "/build/arrival/lg/{i}.jpg?v=1790996068",
+        "stops": [
+          0,
+          78,
+          157,
+          236,
+          314,
+          376,
+          437,
+          516,
+          594
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 707,
+        "src": "/build/run/lg/{i}.jpg?v=1790996068",
+        "stops": [
+          0,
+          78,
+          157,
+          236,
+          314,
+          392,
+          471,
+          550,
+          628,
+          706
+        ],
+        "w": 1440,
+        "h": 810
+      }
+    ]
+  },
+  {
+    "index": 35,
+    "title": "Maison Optique",
+    "slug": "maison-optique",
+    "labels": [
+      "Immobilienfotografie",
+      "Photographie immobilière",
+      "Fotografia immobiliare",
+      "Real estate photography"
+    ],
+    "cover": "hero/living.jpg",
+    "url": "https://realestate.lynamupmedia.com/",
+    "sequences": [
+      {
+        "src": "/tour/lg/{i}.webp?v=1790650494",
+        "count": 707,
+        "stops": [
+          0,
+          78,
+          157,
+          236,
+          314,
+          392,
+          471,
+          550,
+          628,
+          706
+        ],
+        "w": 1600,
+        "h": 900
+      },
+      {
+        "src": "/tour/sm/{i}.webp?v=1790650494",
+        "count": 707,
+        "stops": [
+          0,
+          78,
+          157,
+          236,
+          314,
+          392,
+          471,
+          550,
+          628,
+          706
+        ],
+        "w": 720,
+        "h": 1280
+      }
+    ]
+  },
+  {
+    "index": 36,
+    "title": "Stromtal",
+    "slug": "stromtal",
+    "labels": [
+      "Elektroinstallationen und E-Mobilität",
+      "Électricité et mobilité",
+      "Elettricità e mobilità",
+      "Power and EV charging"
+    ],
+    "cover": "img/house_lit.jpg",
+    "url": "https://copperline-electric-demo.vercel.app/",
+    "sequences": [
+      {
+        "count": 180,
+        "src": "/build/storm/lg/{i}.jpg?v=1792976857",
+        "stops": [
+          0,
+          60,
+          120,
+          179
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 158,
+        "src": "/build/ev/lg/{i}.jpg?v=1792976857",
+        "stops": [
+          0,
+          50,
+          110,
+          157
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 468,
+        "src": "/build/hero/lg/{i}.jpg?v=1792976917",
+        "stops": [
+          0,
+          48,
+          108,
+          168,
+          228,
+          288,
+          348,
+          408,
+          467
+        ],
+        "w": 1440,
+        "h": 810
+      }
+    ]
+  },
+  {
+    "index": 37,
+    "title": "Acquaviva",
+    "slug": "acquaviva",
+    "labels": [
+      "Poolbau und Lichtplanung",
+      "Piscines et éclairage",
+      "Piscine e illuminazione",
+      "Pool and lighting design"
+    ],
+    "cover": "img/td-day.jpg",
+    "url": "https://saltmeadow-pool-demo.vercel.app/",
+    "sequences": [
+      {
+        "count": 480,
+        "src": "/build/hero/lg/{i}.jpg?v=1793220114",
+        "stops": [
+          0,
+          60,
+          120,
+          180,
+          240,
+          300,
+          360,
+          420,
+          479
+        ],
+        "w": 1440,
+        "h": 810
+      },
+      {
+        "count": 240,
+        "src": "/build/pad/lg/{i}.jpg?v=1793223448",
+        "stops": [
+          0,
+          60,
+          120,
+          180,
+          239
+        ],
+        "w": 1440,
+        "h": 810
+      }
+    ]
+  },
+  {
+    "index": 38,
+    "title": "Golfhöhe Waldrain",
+    "slug": "golfhohe-waldrain",
+    "labels": [
+      "Drohnenflug und Clubhaus",
+      "Survol et club-house",
+      "Volo e club house",
+      "Drone flight and clubhouse"
+    ],
+    "cover": "img/hole7.jpg",
+    "url": "https://whitlock-ridge-golf-demo.vercel.app/",
+    "sequences": [
+      {
+        "count": 1000,
+        "src": "/build/flight/lg/{i}.jpg?v=1793246583",
+        "stops": [
+          0,
+          60,
+          120,
+          161,
+          198,
+          208,
+          268,
+          328,
+          388,
+          448,
+          508,
+          560,
+          594,
+          639,
+          699,
+          759,
+          819,
+          879,
+          939,
+          999
+        ],
+        "w": 1440,
+        "h": 810
+      }
+    ]
+  },
+  {
+    "index": 39,
+    "title": "Tour Auralis",
+    "slug": "tour-auralis",
+    "labels": [
+      "Etagen und Wohnungsrundgänge",
+      "Étages et visites",
+      "Piani e visite degli interni",
+      "Floors and apartment tours"
+    ],
+    "cover": "assets/tower.jpg",
+    "url": "https://solenne-tower-demo.vercel.app/",
+    "sequences": []
+  }
+]

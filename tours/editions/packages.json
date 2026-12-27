@@ -1,0 +1,137 @@
+[
+ {
+  "name": "Swisseroo-Medien-28-1.zip",
+  "index": 28,
+  "count": 763,
+  "size": 97117804,
+  "sha256": "c2d653f886673b54b2ab297ed0a0a346d56dc2cc95d1cdbc74088ed81d4059cf",
+  "first": "28/build/build/lg/0002.jpg",
+  "last": "28/build/repair/sm/0093.jpg"
+ },
+ {
+  "name": "Swisseroo-Medien-28-2.zip",
+  "index": 28,
+  "count": 579,
+  "size": 57478568,
+  "sha256": "d712b5140fb5caa05bf53a2091ca8f688ebcb7812ff636efa7a4d4fc6b65ee6d",
+  "first": "28/build/repair/sm/0094.jpg",
+  "last": "28/build/selector/sm/0245.jpg"
+ },
+ {
+  "name": "Swisseroo-Medien-29-1.zip",
+  "index": 29,
+  "count": 914,
+  "size": 54389453,
+  "sha256": "a5ff6461a15af3d539f2ec6b3bdb93dc3b827d3a44a63a39004ed8d205babddf",
+  "first": "29/build/dial/0002.jpg",
+  "last": "29/build/xray/sm/0122.jpg"
+ },
+ {
+  "name": "Swisseroo-Medien-30-1.zip",
+  "index": 30,
+  "count": 1123,
+  "size": 97104174,
+  "sha256": "c5a65f0b9e9bc226586ae20bf1696cd1ab839a44ec815cef92243df8f7bade2b",
+  "first": "30/build/tint/lg/0002.jpg",
+  "last": "30/build/wrap/lg/0266.jpg"
+ },
+ {
+  "name": "Swisseroo-Medien-30-2.zip",
+  "index": 30,
+  "count": 347,
+  "size": 23358116,
+  "sha256": "0f2dae4c3d103771680160525e3d5165efb487d5f9bd6c5f503496cdc8561af3",
+  "first": "30/build/wrap/lg/0267.jpg",
+  "last": "30/build/wrap/sm/0307.jpg"
+ },
+ {
+  "name": "Swisseroo-Medien-31-1.zip",
+  "index": 31,
+  "count": 1320,
+  "size": 58578526,
+  "sha256": "56cf83b4b9418f16a16df34ab45ccd85dc34081e6ae13cc926fe94d8903f340c",
+  "first": "31/build/hero/lg/0002.webp",
+  "last": "31/build/hero/sm/0661.webp"
+ },
+ {
+  "name": "Swisseroo-Medien-32-1.zip",
+  "index": 32,
+  "count": 1011,
+  "size": 97046626,
+  "sha256": "be2c181c3c9bb7d08308b7c2cc584e448572526df1325a4cc919da4ed594723c",
+  "first": "32/build/layers/lg/0002.jpg",
+  "last": "32/build/shingles/lg/0300.jpg"
+ },
+ {
+  "name": "Swisseroo-Medien-32-2.zip",
+  "index": 32,
+  "count": 942,
+  "size": 95433775,
+  "sha256": "d7691ebefdf9c51a5499bb9ff7657403662665086cd323c10f786bfb98083448",
+  "first": "32/build/shingles/lg/0301.jpg",
+  "last": "32/build/tearoff/sm/0235.jpg"
+ },
+ {
+  "name": "Swisseroo-Medien-33-1.zip",
+  "index": 33,
+  "count": 1300,
+  "size": 73446828,
+  "sha256": "469708c12577af7e51f44a35af72998c25bc0b39b2946423abb5b0345ace1fc9",
+  "first": "33/build/arrival/lg/0002.jpg",
+  "last": "33/build/slide/sm/0198.jpg"
+ },
+ {
+  "name": "Swisseroo-Medien-34-1.zip",
+  "index": 34,
+  "count": 1298,
+  "size": 92183922,
+  "sha256": "390c5b1de58812a9896888fed26364ce73e9867b695517dbb4e43d7a69188f55",
+  "first": "34/build/arrival/lg/0002.jpg",
+  "last": "34/build/run/lg/0706.jpg"
+ },
+ {
+  "name": "Swisseroo-Medien-35-1.zip",
+  "index": 35,
+  "count": 211,
+  "size": 63448114,
+  "sha256": "cbba484f7f927918110960882e0f4b1d984b8ddb318c417afbbcee688101b952",
+  "first": "35/portfolio/full/00b134fc87.webp",
+  "last": "35/portfolio/full/fbc36ef244.webp"
+ },
+ {
+  "name": "Swisseroo-Medien-35-2.zip",
+  "index": 35,
+  "count": 1410,
+  "size": 66453766,
+  "sha256": "8ccba567f09ef4f557458922cdb287284b9df2db689336796d034973ab5e4a66",
+  "first": "35/tour/lg/0002.webp",
+  "last": "35/tour/sm/0706.webp"
+ },
+ {
+  "name": "Swisseroo-Medien-36-1.zip",
+  "index": 36,
+  "count": 800,
+  "size": 40277418,
+  "sha256": "85b193f5dedd0718dd49cf136169de5928242c60174b8a44e8adefa19e9955ac",
+  "first": "36/build/ev/lg/0002.jpg",
+  "last": "36/build/storm/lg/0179.jpg"
+ },
+ {
+  "name": "Swisseroo-Medien-37-1.zip",
+  "index": 37,
+  "count": 716,
+  "size": 95827710,
+  "sha256": "30c0901fa080d3c3cf906f33b4d9b9e0827a11ce245f47caae52e124e11bf231",
+  "first": "37/build/hero/lg/0002.jpg",
+  "last": "37/build/pad/lg/0239.jpg"
+ },
+ {
+  "name": "Swisseroo-Medien-38-1.zip",
+  "index": 38,
+  "count": 998,
+  "size": 74225526,
+  "sha256": "5df068f0d2ab53e35c4c09a6ee0af1b22fae5253e3ffcb795141a03e3fea089a",
+  "first": "38/build/flight/lg/0002.jpg",
+  "last": "38/build/flight/lg/0999.jpg"
+ }
+]
