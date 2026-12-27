@@ -57,8 +57,15 @@ get('#total').textContent=pad(page.length)+' / '+(page.length===1?'TOUR':'TOURS'
 const interiors=page.find(p=>p.interiors)?.interiors;
 get('.extras').hidden=!interiors;
 if(interiors)document.querySelectorAll('.extras a').forEach((a,i)=>a.href=interiors[i]);
+const choice=new URL(location.href).searchParams.get('lang');
+let preference='de';
+try{preference=localStorage.getItem('swisseroo.14-19.language')||'de'}catch{}
+const ui=['de','fr','it','en'].includes(choice)?choice:preference;
+const column=['de','fr','it'].indexOf(ui);
 let active;
 for(const [i,p] of page.entries()){
+  if(p.localized&&column>=0)p.subtitle=p.localized[column];
+  if(p.localized&&choice)p.path+='?lang='+encodeURIComponent(ui);
   const link=document.createElement('a');
   link.target='_blank';link.rel='noopener';link.href=p.path;
   const img=new Image();img.alt='';img.decoding='async';img.src=p.image;
@@ -69,7 +76,7 @@ for(const [i,p] of page.entries()){
   function show(){
     if(active===link)return;
     active?.removeAttribute('data-active');active=link;link.dataset.active='';
-    get('#hero').href=p.path;get('#sub').textContent=pad(p.index)+'   /   '+p.subtitle;get('#title').textContent=p.title;
+    get('.launch').firstChild.data=(p.localized&&column>=0?p.open[column]:'Open tour');get('#hero').href=p.path;get('#sub').textContent=pad(p.index)+'   /   '+p.subtitle;get('#title').textContent=p.title;
     const photo=img.cloneNode();
     const ready=()=>{
       if(active!==link)return;

@@ -17,7 +17,13 @@ export const projects = [
     ['Stadium seating','Construction sequence','Seven viewpoints'][i],'/demo/'+k+'/','/demo/'+k+'/'+['assets/s1.jpg','d/0840.avif','assets/poster.jpg'][i],
     'omnya/demo/'+k+'/index.html']),
   ...venues.map((k,i)=>['ascenta',['Concert seating','Football seating','Arena seating'][i],
-    '/ascenta/'+k+'/','/ascenta/'+k+'/esc/base.webp','ascenta/'+k+'/index.html'])
+    '/ascenta/'+k+'/','/ascenta/'+k+'/esc/base.webp','ascenta/'+k+'/index.html']),
+  ['apartment','Walk freely · 3D tour','/apartment/?lang=en','/apartment/dining.jpg','apartment/index.html'],
+  ['ink','Tattoo try-on · online ↗','/ink/','/ink/cover.jpg','ink/cover.jpg'],
+  ['yacht','Yacht & 360° cabin','/yacht/','/yacht/views/thumb_bay.webp','yacht/index.html'],
+  ['the-helix','Tower · levels & 360°','/the-helix/','/the-helix/media/hero_day_hd.jpg','the-helix/index.html'],
+  ['the-canyon-house','House · 3D plan & 360°','/the-canyon-house/','/the-canyon-house/media/hero_day_hd.jpg','the-canyon-house/index.html'],
+  ['snowline-house','Scroll to build','/snowline-house/','/snowline-house/media/06_finished.jpg','snowline-house/index.html']
 ].map(([group,subtitle,path,image,entry],i)=>{
   const title=names[displayKey(path)];
   return {group,title,subtitle,path,publicPath:publicPath(title),image,entry,index:i+1};

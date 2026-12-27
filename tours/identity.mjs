@@ -14,7 +14,13 @@ export const names = Object.freeze({
   'burj-al-ballur':'Tour de Cristal',
   'caldera':'Lumera Arena',
   'ashdown':'Stadion Auenfels',
-  'halden':'Valdorin Arena'
+  'halden':'Valdorin Arena',
+  'apartment':'Maison Riveclaire',
+  'ink':'Atelier Encre',
+  'yacht':'Lacora 12',
+  'the-helix':'Tour Belrive',
+  'the-canyon-house':'Villa Rochebrune',
+  'snowline-house':'Chalet Arvenlicht'
 });
 export const displayKey = path => {
   const parts = path.split('?')[0].split('/').filter(Boolean);

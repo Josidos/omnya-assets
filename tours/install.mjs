@@ -6,8 +6,9 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 const here=fileURLToPath(new URL('./',import.meta.url));
 const root=join(here,'source');
-const groups=['residences','fisher','watsi','omnya','caldera','ashdown','halden'];
-const allowed=new Set(['the-residence1.vercel.app','theresidence2.vercel.app','fonts.googleapis.com','fonts.gstatic.com','raw.githubusercontent.com','mansionsonfisher.com','apartment-tours.smartorange.com.ua','tower-explorer-ten.vercel.app','caldera.ascentastudio.com','halden.ascentastudio.com','ashdown.ascentastudio.com']);
+const groups=['residences','fisher','watsi','omnya','caldera','ashdown','halden','apartment','ink','yacht','the-helix','the-canyon-house','snowline-house'];
+const allowed=new Set(['the-residence1.vercel.app','theresidence2.vercel.app','fonts.googleapis.com','fonts.gstatic.com','raw.githubusercontent.com','mansionsonfisher.com','apartment-tours.smartorange.com.ua','tower-explorer-ten.vercel.app','caldera.ascentastudio.com','halden.ascentastudio.com','ashdown.ascentastudio.com',
+  'dtwins-upload.netlify.app','apartment-tour.website.yandexcloud.net','tattooshopink.lovable.app','www.jackkymstudio.com','cdnjs.cloudflare.com','odeinteractive.com']);
 const args=process.argv.slice(2);
 const verify=args.includes('--verify');
 const requested=args.filter(s=>!s.startsWith('-'));

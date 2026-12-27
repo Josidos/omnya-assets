@@ -1,6 +1,14 @@
 # Swisseroo
 
-**Joss Schürmann** · 13 interaktive Projekte
+**Joss Schürmann** · 19 Portfolioeinträge · 18 lokal bereitgestellte Ansichten und eine externe 3D-Anprobe
+
+## Erweiterung 14–19
+
+**Deutsch ist die Startsprache dieser sechs Ansichten.** Oben lässt sich die Sprache während des Rundgangs auf Französisch, Italienisch oder Englisch umstellen. Über die Links in der Tabelle öffnet sich die jeweilige Übergabedokumentation. Die ersten 13 Projekte behalten ihre Sprache. Die sieben früheren Einzelprojekte sind von der Erweiterung ausgenommen.
+
+- **Swisseroo-14-19.zip** enthält 1’183 lokale Dateien und alle sechs Übergaben. Atelier Encre öffnet die englische 3D-Anprobe extern.
+- **Swisseroo-19.zip** enthält den Starter und die Prüfkataloge für 19 Einträge. Er kann die Grunddaten der gesamten Sammlung laden. Alternativ nur die gewünschten Gruppen über das Terminal installieren.
+- **Zusammenführen** zuerst die neue Version in einen eigenen Ordner entpacken. Vorhandene Medien aus den alten Paketen in dessen Unterordner `source` kopieren. Die neuen Startdateien beibehalten. Zum Öffnen ohne weitere Downloads `node preview.mjs --offline --open` ausführen. Die frühere Installation kann parallel bestehen bleiben.
 
 ## Schnellstart
 
@@ -9,7 +17,7 @@
 3. Unter Windows `Start-Windows.cmd` doppelklicken. Auf dem Mac `Start-Mac.command` öffnen oder im Terminal `node preview.mjs --install --open` ausführen.
 4. Das Terminal offen lassen. Wenn der Browser nicht automatisch startet, die angezeigte Adresse mit `127.0.0.1` öffnen. Mit Ctrl+C beenden.
 
-Der Installer prüft vorhandene Dateien und lädt fehlende Grunddaten. Das Startpaket holt beim ersten Start rund 1,96 GB von den jeweiligen Originalservern. Die einzelnen Projektpakete enthalten die Grunddaten bereits. Alle können separat laufen. Wer mehrere kombiniert, führt ihre Ordner `Swisseroo` zusammen. Die Steuerdateien sind in jedem Paket identisch. Eine direkt geöffnete HTML-Datei kann die lokale Vorschau nicht ersetzen.
+Der Installer prüft vorhandene Dateien und lädt fehlende Grunddaten. Das Startpaket holt beim ersten Start rund 2,23 GB von den jeweiligen Originalservern. Die einzelnen Projektpakete enthalten die Grunddaten bereits. Alle können separat laufen. Wer mehrere kombiniert, führt ihre Ordner `Swisseroo` zusammen. Die Steuerdateien sind in jedem Paket identisch. Eine direkt geöffnete HTML-Datei kann die lokale Vorschau nicht ersetzen.
 
 ## Projekte und Pakete
 
@@ -28,6 +36,12 @@ Der Installer prüft vorhandene Dateien und lädt fehlende Grunddaten. Das Start
 | 11 | Lumera Arena | Konzert, Bereich 107, Beispielplatz-ID 213 | Lumera-Arena.zip |
 | 12 | Stadion Auenfels | Fussball, Bereich 107, Beispielplatz-ID 870 | Stadion-Auenfels.zip |
 | 13 | Valdorin Arena | Arena, Bereich 105, Beispielplatz-ID 592 | Valdorin-Arena.zip |
+| 14 | [Maison Riveclaire](handovers/14-maison-riveclaire.md) | 3D-Wohnung mit freiem Gang | Swisseroo-14-19.zip |
+| 15 | [Atelier Encre](handovers/15-atelier-encre.md) | Mehrsprachiger Einstieg zur externen 3D-Anprobe | Swisseroo-14-19.zip |
+| 16 | [Lacora 12](handovers/16-lacora-12.md) | Yacht-Konfigurator und 360°-Kabine | Swisseroo-14-19.zip |
+| 17 | [Tour Belrive](handovers/17-tour-belrive.md) | Etagenwahl und Wohnungsrundgang | Swisseroo-14-19.zip |
+| 18 | [Villa Rochebrune](handovers/18-villa-rochebrune.md) | Gebäudeplan und separater 360°-Rundgang | Swisseroo-14-19.zip |
+| 19 | [Chalet Arvenlicht](handovers/19-chalet-arvenlicht.md) | Bauablauf und Raumfolge beim Scrollen | Swisseroo-14-19.zip |
 
 Die Kennungen der Sitzplätze sind interne Schlüssel. Nach dem Einlass bis zur Gesamtansicht scrollen, einen Bereich wählen und die goldenen Plätze anklicken. Chrome oder Edge mit WebGL und WebCodecs verwenden. Die 4K-Sequenz von Lumera kann ohne Hardwarebeschleunigung länger dauern.
 
@@ -35,7 +49,7 @@ Die Kennungen der Sitzplätze sind interne Schlüssel. Nach dem Einlass bis zur 
 
 Die Projektliste im Modul [identity.mjs](identity.mjs) steuert die Namen und die automatisch gebildeten Adressen wie `/tour/maison-aureve`. [branding.mjs](branding.mjs) passt Seitentitel, sichtbare Texte, Kontaktfelder, Logos und Tickets beim Ausliefern an. Der originale Player arbeitet weiterhin mit den bisherigen Asset-Pfaden. Die lokale Vorschau trennt die Präsentation von der technischen Herkunft. Die Namen sind fiktiv und die Projekte wurden geografisch nicht verlegt. Ortsdaten, Währungen und reale Architektur in den Medien bleiben erhalten.
 
-In Bilder, 360°-Panoramen und Filmframes gerenderte Beschriftungen sind Teil des Bildes. Für die Arenaeingänge legt [signs.mjs](signs.mjs) neue Anzeigen perspektivisch über die grossen Tafeln. Insbesondere auf LED-Banden, bei bewegter Kamera und in Panoramen können ursprüngliche Schriftzüge sichtbar bleiben. Dateien unter `source` sowie Quellen- und Lizenzhinweise sind unverändert. Nur die 13 Einträge dieser Liste werden für die Präsentation angepasst. Die sieben früheren Projekte sind ausgenommen.
+In Bilder, 360°-Panoramen und Filmframes gerenderte Beschriftungen sind Teil des Bildes. Für die Arenaeingänge legt [signs.mjs](signs.mjs) neue Anzeigen perspektivisch über die grossen Tafeln. Insbesondere auf LED-Banden, bei bewegter Kamera und in Panoramen können ursprüngliche Schriftzüge sichtbar bleiben. Dateien unter `source` sowie Quellen- und Lizenzhinweise sind unverändert. Die Mehrsprachigkeit betrifft ausschliesslich 14–19. Die sieben früheren Projekte sind ausgenommen.
 
 ## Lokale Funktionen
 
@@ -45,7 +59,14 @@ In Bilder, 360°-Panoramen und Filmframes gerenderte Beschriftungen sind Teil de
 - **08–10** verwenden die Browserdateien des veröffentlichten Standes vom 21. Dezember 2026. Die lokale Vorschau lässt das optionale zentrale Logo und das Vertriebswidget weg. Eine dort referenzierte optionale Audiodatei liegt in der Veröffentlichung nicht vor.
 - **11–13** enthalten Einstieg, Hoch- und Querformat, Abschnittskarten und je eine geprüfte Sitzplatzroute. Weitere Sitzplatzflüge und Panoramakacheln werden bei der ersten Auswahl vom jeweiligen Originalserver abgerufen und lokal gespeichert. Die zusätzliche Liste enthält 2’128 Medienpfade. Deren fortdauernde Verfügbarkeit ist nicht garantiert. Die ältere Einzelbildvariante ohne WebCodecs ist nicht enthalten.
 
-Die Vorschau versendet keine Anfragen an ein Verkaufsbüro und nimmt keine verbindlichen Buchungen an. Kontakte zeigen die lokale Identität. Der Ordner enthält keine privaten Bearbeitungsdateien, 3D-Modellszenen oder Kontozugänge. Nutzungsrechte für eine öffentliche oder kommerzielle Weiterverwendung sind nicht bestätigt.
+- **14** bietet eine frei begehbare 3D-Wohnung, eine Kameraführung und 21 Infopunkte.
+- **15** enthält eine lokale Anleitung. Der Anbieter stellt die eigentliche Anprobe auf Englisch bereit. Die kostenpflichtige Vorlage ist nicht enthalten.
+- **16** enthält die Yacht mit fünf Ansichten, Innenraumpanorama, PNG und PDF. Die drei weiteren Portfoliotouren sind als externe Quellen dokumentiert.
+- **17** bietet 29 anwählbare Ebenen mit derselben Musterwohnung.
+- **18** öffnet die Objektseite mit 3D-Plan und die separate 360°-Tour.
+- **19** zeigt den Bau in 246 Desktopbildern sowie zwei leichteren Serien.
+
+Die lokale Vorschau versendet keine Anfragen an ein Verkaufsbüro und nimmt keine verbindlichen Buchungen an. Kontakte zeigen die lokale Identität. Der Ordner enthält keine privaten Bearbeitungsdateien, 3D-Modellszenen oder Kontozugänge. Nutzungsrechte für eine öffentliche oder kommerzielle Weiterverwendung sind nicht bestätigt.
 
 ## Terminal
 
@@ -54,6 +75,11 @@ Die Vorschau versendet keine Anfragen an ein Verkaufsbüro und nimmt keine verbi
 node install.mjs residences
 node install.mjs fisher watsi omnya
 node install.mjs caldera ashdown halden
+node install.mjs apartment ink yacht the-helix the-canyon-house snowline-house
+
+# Nur die sechs neuen Gruppen gegen ihre Prüfsummen und lokalen URLs prüfen
+node install.mjs --verify apartment ink yacht the-helix the-canyon-house snowline-house
+node verify-collection.mjs
 
 # Installierte Dateien im Browser anzeigen
 node preview.mjs --open
@@ -82,6 +108,8 @@ Bei einem unterbrochenen Download den gleichen Startbefehl erneut ausführen. Ge
 Die lokale Adresse funktioniert auf demselben Gerät. Die HTTP-Anfragen, Videobereiche und der Sitzplatzspeicher benötigen den mitgelieferten Server. Eine öffentliche Instanz wurde nicht eingerichtet.
 
 ## Technische Dokumentation
+
+Die sechs eigenständigen Übergaben liegen in [handovers](handovers). Jede nennt Dateibestand, Einstieg, Architektur, Änderungsstellen, Sprachen, Abnahmetests, Wiederherstellung und Referenzen. Die folgende Erstanalyse bezieht sich auf Einträge 01–13.
 
 [Untersuchung](TECHNICAL-RESEARCH.md) · [Quellen zum Kopieren](SOURCES.txt) · [Videodaten](video-analysis.csv) · [Bildmasse](image-analysis.csv) · [Vergleich der Rückflüge](reversal.csv)
 

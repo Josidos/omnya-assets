@@ -1,3 +1,4 @@
+import { extensionMounts, localPage, localScript, localFont, editionPage } from './collection.mjs';
 import { framePage, brandedHTML, brandedScript, brandFisher, logoFor } from './branding.mjs';
 // Read-only local edition. No credentials required. All paths stay inside source/.
 import { createServer } from 'node:http';
@@ -20,9 +21,10 @@ const root = realpathSync(local('./source/'));
 const has = path => existsSync(resolve(root,path));
 const present = projects.filter(p=>has(p.entry));
 const pages = present.concat(has('tour5.html')?interiors:[]);
+const dictionary=JSON.parse(readFileSync(local('./locales.json'),'utf8'));
 const types = {
  '.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8',
- '.bin':'application/octet-stream','.json':'application/json','.svg':'image/svg+xml','.woff':'font/woff','.woff2':'font/woff2','.ttf':'font/ttf','.otf':'font/otf',
+ '.sog':'application/octet-stream','.ply':'application/octet-stream','.webm':'video/webm','.bin':'application/octet-stream','.json':'application/json','.svg':'image/svg+xml','.woff':'font/woff','.woff2':'font/woff2','.ttf':'font/ttf','.otf':'font/otf',
  '.mp4':'video/mp4','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.gif':'image/gif','.avif':'image/avif','.webp':'image/webp','.ico':'image/x-icon'
 };
 const raw = name => readFile(resolve(root,name),'utf8');
@@ -57,7 +59,7 @@ const server = createServer(async (req,res)=>{
  const fail = (status, headers={}) => res.writeHead(status,headers).end();
  let currentPath='/';
  const send = (s,extension='.html')=>{
-   if(extension==='.html')s=brandedHTML(s,currentPath);
+   if(extension==='.html')s=brandedHTML(localPage(s,currentPath),currentPath);
    res.writeHead(200,{'Content-Type':types[extension],'Content-Length':Buffer.byteLength(s),'Cache-Control':'no-store'});
    res.end(req.method==='HEAD'?undefined:s);
  };
@@ -78,10 +80,14 @@ const server = createServer(async (req,res)=>{
   }
   if(!['GET','HEAD'].includes(req.method))return fail(405,{Allow:'GET, HEAD'});
   if(route==='/')return send(await readFile(local('./index.html'),'utf8'));
-  if(route==='/projects.json')return send(JSON.stringify(present.map(({title,subtitle,publicPath,image,index,group})=>({title,subtitle,path:publicPath,image,index,interiors:group==='fisher'?interiors.map(i=>i.publicPath):null}))),'.json');
+  if(route==='/swisseroo/language.js')return send('window.SwLabels='+await readFile(local('./locales.json'),'utf8')+';\n'+await readFile(local('./language.js'),'utf8'),'.js');
+  if(route==='/swisseroo/toolbar.css')return send(await readFile(local('./toolbar.css'),'utf8'),'.css');
+  if(route==='/projects.json')return send(JSON.stringify(present.map(({title,subtitle,publicPath,image,index,group})=>({title,subtitle,path:publicPath,image,index,...(Object.hasOwn(extensionMounts,group)?{localized:dictionary[subtitle],open:dictionary['Open tour']}:{}),interiors:group==='fisher'?interiors.map(i=>i.publicPath):null}))),'.json');
   if(route.startsWith('/tour/')){
     const page=pages.find(p=>p.publicPath===route.replace(/\/$/,''));
-    return page ? send(framePage(page)) : fail(404);
+    if(!page)return fail(404);
+    if(Object.hasOwn(extensionMounts,page.group))return send(editionPage(page,url.searchParams));
+    return send(framePage(page));
   }
   const logo=logoFor(route);
   if(logo)return send(logo,'.svg');
@@ -115,7 +121,9 @@ const server = createServer(async (req,res)=>{
     return send(html);
   }
   const slug=route.split('/')[1];
-  const mounts={'residence-1':'one','residence-2':'two','localfonts':'fonts','visits':'visits'};
+  if(route==='/ink/')return fail(302,{Location:projects.find(p=>p.group==='ink').publicPath});
+  if(route==='/the-canyon-house/tour'||route==='/the-canyon-house/tour.html')return send(await raw('the-canyon-house/tour.html'));
+  const mounts={...extensionMounts,'residence-1':'one','residence-2':'two','localfonts':'fonts','visits':'visits'};
   let relative;
   if(slugs.includes(slug))relative='www/'+slug+'/index.html';
   else if(Object.hasOwn(mounts,slug))relative=mounts[slug]+route.slice(1+slug.length);
@@ -139,6 +147,10 @@ const server = createServer(async (req,res)=>{
       info = await stat(file);
     }
     if (!info.isFile()) return fail(404);
+    if(Object.hasOwn(extensionMounts,slug)){
+      if(route==='/apartment/index.js'||route==='/apartment/gart-viewer.js')return send(localScript(await readFile(file,'utf8'),route),'.js');
+      if(/\/(archivo|fonts)\.css$/.test(route))return send(localFont(await readFile(file,'utf8')),'.css');
+    }
     if(file.endsWith('.html')) return send(await readFile(file,'utf8'));
     if(['/residence-1/content.js','/residence-2/assets/index-DNyPpxqG.js','/assets/index-Cnv_pQpt.js'].includes(route)){
       return send(brandedScript(await readFile(file,'utf8'),route),'.js');
