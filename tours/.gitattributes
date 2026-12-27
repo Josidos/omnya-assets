@@ -1,0 +1,3 @@
+source/omnya/** -text
+*.cmd -text
+*.command text eol=lf

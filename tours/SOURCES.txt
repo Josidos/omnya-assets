@@ -1,0 +1,141 @@
+ARCHITECTURAL TOURS · 27 DECEMBER 2026
+Primary pages, data and example media. One URL per line.
+For the complete file-by-file index and hashes see the JSON manifests.
+
+01 · THE RESIDENCE
+https://the-residence1.vercel.app/
+https://the-residence1.vercel.app/app.js
+https://the-residence1.vercel.app/assets/optimized/entry-3-1080.mp4
+https://the-residence1.vercel.app/assets/optimized/intro-transition-1080.mp4
+https://the-residence1.vercel.app/assets/optimized/room-sejour-cuisine-1080.mp4
+https://the-residence1.vercel.app/content.js
+https://the-residence1.vercel.app/floors.config.js
+https://the-residence1.vercel.app/interior.config.js
+https://the-residence1.vercel.app/style.css
+
+02 · RÉSIDENCE II
+https://theresidence2.vercel.app/
+https://theresidence2.vercel.app/assets/Pano-y6IfHLBr.js
+https://theresidence2.vercel.app/assets/index-BAgWOExn.css
+https://theresidence2.vercel.app/assets/index-DNyPpxqG.js
+https://theresidence2.vercel.app/media/chambre-360.jpg
+https://theresidence2.vercel.app/media/plan-a.jpg
+https://theresidence2.vercel.app/media/plan-b.jpg
+https://theresidence2.vercel.app/media/r1.mp4
+https://theresidence2.vercel.app/media/r1r.mp4
+https://theresidence2.vercel.app/media/sejour-360.jpg
+
+03 · MANSIONS ON FISHER · PROJECT, VEXOS AND VIEWER
+https://mansionsonfisher.com/3d/?&favourites=&type=flyby&flyby=1&side=outside&controlPoint=85
+https://therenderpros.com/works/mansions-on-fisher-island
+https://therenderpros.com/vexos
+https://mansionsonfisher.com/wp-content/themes/3d/assets/s3d/images/flyby/masterplan/day/85.jpg
+https://mansionsonfisher.com/wp-content/themes/3d/assets/s3d/images/flyby/masterplan/day/87.jpg
+https://mansionsonfisher.com/wp-content/themes/3d/assets/s3d/images/flyby/masterplan/night/85.jpg
+https://mansionsonfisher.com/wp-content/themes/3d/assets/s3d/scripts/index.bundle.js
+https://mansionsonfisher.com/wp-content/themes/3d/assets/s3d/settings.json
+https://mansionsonfisher.com/wp-content/themes/3d/assets/svg3d/svg_134_2026-06-22_13-56-53.svg
+
+03 · LINKED INTERIORS
+https://apartment-tours.smartorange.com.ua/en/tour/mansion-5/
+https://apartment-tours.smartorange.com.ua/en/english-mension-fisher-island-lot7/?scene=0
+https://apartment-tours.smartorange.com.ua/wp-content/themes/3d/assets/pannellum/pannellum.js?ver=1796706141
+https://apartment-tours.smartorange.com.ua/wp-content/themes/3d/assets/tour-v2/scripts/aframe.min.js?ver=1796706147
+https://apartment-tours.smartorange.com.ua/wp-content/themes/3d/assets/tour-v2/scripts/tour-v2.js?ver=1797433102
+
+04–07 · WATSI · PRODUCT GUIDE AND SHARED APPLICATION
+https://watsi.ai/desarrollos/maqueta-virtual
+https://tower-explorer-ten.vercel.app/assets/index-Cnv_pQpt.js
+https://tower-explorer-ten.vercel.app/assets/index-DXtiZKZF.css
+https://tower-explorer-ten.vercel.app/assets/maplibre-gl-GH8dKuJT.js
+
+04 · THE LANDMARK RESERVE
+https://watsi.ai/en/desarrollos/demos/the-landmark-reserve
+https://tower-explorer-ten.vercel.app/the-landmark-reserve?lang=en
+https://tower-explorer-ten.vercel.app/buildings/the-landmark-reserve/flight/dive-back.mp4
+https://tower-explorer-ten.vercel.app/buildings/the-landmark-reserve/flight/dive.mp4
+
+05 · SOLENNE
+https://watsi.ai/en/desarrollos/demos/solenne
+https://tower-explorer-ten.vercel.app/solenne?lang=en
+https://tower-explorer-ten.vercel.app/buildings/solenne/flight/dive-back.mp4
+https://tower-explorer-ten.vercel.app/buildings/solenne/flight/dive.mp4
+https://tower-explorer-ten.vercel.app/buildings/solenne/orbit/day/000.webp
+https://tower-explorer-ten.vercel.app/buildings/solenne/orbit/night/000.webp
+
+06 · THE PARK TOREO
+https://watsi.ai/en/desarrollos/demos/the-park-toreo
+https://tower-explorer-ten.vercel.app/the-park-toreo?lang=en
+https://tower-explorer-ten.vercel.app/buildings/the-park-toreo/flight/dive-back.mp4
+https://tower-explorer-ten.vercel.app/buildings/the-park-toreo/flight/dive.mp4
+
+07 · TRES60 HIPODROMO
+https://watsi.ai/en/desarrollos/demos/tres60-hipodromo
+https://tower-explorer-ten.vercel.app/tres60-hipodromo?lang=en
+https://tower-explorer-ten.vercel.app/buildings/tres60-hipodromo/flight/dive-back.mp4
+https://tower-explorer-ten.vercel.app/buildings/tres60-hipodromo/flight/dive.mp4
+
+08–10 · OMNYA LAB · PUBLIC SOURCE, 21 DECEMBER REVISION
+https://www.omnyalab.com/
+https://github.com/omnyalab/omnya-assets/
+https://github.com/omnyalab/omnya-assets/tree/ecb51868fe6e438591e57268a97ee520dbd8b575/public/demo
+https://github.com/omnyalab/omnya-assets/blob/ecb51868fe6e438591e57268a97ee520dbd8b575/public/demo/loadguard.js
+
+08 · CHOOSE YOUR SEAT
+https://www.omnyalab.com/demo/choose-your-seat/
+https://github.com/omnyalab/omnya-assets/blob/ecb51868fe6e438591e57268a97ee520dbd8b575/public/demo/choose-your-seat/index.html
+https://raw.githubusercontent.com/omnyalab/omnya-assets/ecb51868fe6e438591e57268a97ee520dbd8b575/public/demo/choose-your-seat/assets/meta.json
+
+09 · HOLD TO BUILD
+https://www.omnyalab.com/demo/hold-to-build/
+https://github.com/omnyalab/omnya-assets/blob/ecb51868fe6e438591e57268a97ee520dbd8b575/public/demo/hold-to-build/index.html
+https://raw.githubusercontent.com/omnyalab/omnya-assets/ecb51868fe6e438591e57268a97ee520dbd8b575/public/demo/hold-to-build/d/0000.avif
+https://raw.githubusercontent.com/omnyalab/omnya-assets/ecb51868fe6e438591e57268a97ee520dbd8b575/public/demo/hold-to-build/d/0959.avif
+
+10 · BURJ AL BALLUR
+https://www.omnyalab.com/demo/burj-al-ballur/
+https://github.com/omnyalab/omnya-assets/blob/ecb51868fe6e438591e57268a97ee520dbd8b575/public/demo/burj-al-ballur/index.html
+https://raw.githubusercontent.com/omnyalab/omnya-assets/ecb51868fe6e438591e57268a97ee520dbd8b575/public/demo/burj-al-ballur/assets/giro.mp4
+https://raw.githubusercontent.com/omnyalab/omnya-assets/ecb51868fe6e438591e57268a97ee520dbd8b575/public/demo/burj-al-ballur/assets/giro_rev.mp4
+
+11–13 · ASCENTA STUDIO · PORTFOLIO
+https://ascentastudio.com/work
+
+11 · CALDERA
+https://caldera.ascentastudio.com/
+https://caldera.ascentastudio.com/butacas.json?v=dd88df
+https://caldera.ascentastudio.com/esc/geo.json?v=f054e3
+https://caldera.ascentastudio.com/esc/info.json?v=970426
+https://caldera.ascentastudio.com/esc/va_213.mp4?v=bb6321
+https://caldera.ascentastudio.com/esc/vid/intro.json?v=b101ba115f
+https://caldera.ascentastudio.com/esc/vz_l107.mp4?v=f6f150
+https://caldera.ascentastudio.com/intro_w5.js?v=1
+
+12 · ASHDOWN
+https://ashdown.ascentastudio.com/
+https://ashdown.ascentastudio.com/butacas.json?v=6
+https://ashdown.ascentastudio.com/esc/geo.json?v=6
+https://ashdown.ascentastudio.com/esc/info.json?v=5
+https://ashdown.ascentastudio.com/esc/va_870.mp4?v=6
+https://ashdown.ascentastudio.com/esc/vid/intro.json?v=ec28c29a3c
+https://ashdown.ascentastudio.com/esc/vz_l107.mp4?v=6
+https://ashdown.ascentastudio.com/intro_w.js?v=4
+
+13 · HALDEN
+https://halden.ascentastudio.com/
+https://halden.ascentastudio.com/butacas.json?v=5
+https://halden.ascentastudio.com/esc/geo.json?v=5
+https://halden.ascentastudio.com/esc/info.json?v=5
+https://halden.ascentastudio.com/esc/va_592.mp4?v=7
+https://halden.ascentastudio.com/esc/vid/intro.json?v=fe86181edb
+https://halden.ascentastudio.com/esc/vz_l105.mp4?v=7
+
+LOCAL SETUP AND ANALYSIS TOOLS
+https://nodejs.org/
+https://ffmpeg.org/ffprobe.html
+https://ffmpeg.org/ffmpeg-filters.html
+https://playwright.dev/
+
+JOSIDOS · COLLECTION AND EARLIER BRANCH
+https://github.com/Josidos/omnya-assets/tree/property-originals/tours
+https://github.com/Josidos/omnya-assets/tree/tower-originals/seven
